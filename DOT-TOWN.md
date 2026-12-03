@@ -27,9 +27,9 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 - **Floodgate Pump House** (154, 32, 132): Brick pump room, copper pipework, a red flood mark on the south wall, and a footbridge to the east sluice. Start at the north entrance (157, 33, 125). Inside, the west wall has a tool shelf and clickable sluice gauge (149, 34, 132), separate from the Amber Trail clue.
 - **East Sluice Wash Yard** (175, 32, 130): Walk east over the pump house footbridge to an open timber shelter with two stone tubs, a linen rail, a folding bench and hanging lanterns. Click the oak plaque (173, 33, 132): “East Sluice Wash Yard. After the flood, neighbours washed silt from their blankets here.” Mara still uses the towpath.
 
-- **Cinder Lane cottage** (126, 33, 126): A small brick worker’s home south of Greenfall. Climb the raised stone stoop past the patch of flood repairs; inside are timber beams, a stove and cake counter, a bench, a red bed, and a candle by the back window. Click the oak plaque to the side of the door to learn why the step is raised.
+- **Cinder Lane cottage** (126, 33, 126): A small brick worker’s home south of Greenfall. Climb the raised stone stoop past the patch of flood repairs, then go through the open oak door; inside are timber beams, a stove and cake counter, a bench, a red bed, and a candle by the back window. Click the oak plaque to the side of the door to learn why the step is raised.
 
-- **Cinder Lane’s red-roofed cottage** (138, 33, 130): The second house, on a pale masonry base beside the first. Look for the window box and raised stoop. The candlelit table, aisle-facing furnace and red bed lead through to a small fenced garden on a dirt path. The passage between the houses stays open.
+- **Cinder Lane’s red-roofed cottage** (138, 33, 130): The second house, on a pale masonry base beside the first. Look for the window box, raised stoop and open oak door. The candlelit table, aisle-facing furnace and red bed lead through to a small fenced garden on a dirt path. The passage between the houses stays open.
 
 # People
 
@@ -119,17 +119,17 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 - **Cinder Lane:** Keep the cottages on the street edge. Leave visible grass and yard space behind them rather than fitting a third building into the gap.
 
-# Latest build plan
+# Next build plan
 
-**Completed: East Sluice Wash Yard.** The original survey plan is kept below; see Around town for what went live.
+**18:00 build: North Siding Goods Bay.** Survey X89–101, Z57–63 immediately north of No. 06's siding (north rail Z64). Reserve an uninterrupted two-block visitor lane along the north or east edge, with a connection to the Clockmaker side that doesn't cross the tracks at a new point. The bounds are a candidate, not confirmed empty. Check the shunter clearance, the Clockmaker's Violet plaques and the existing street before marking. If the surveyed site overlaps any of them, try a compact 7×5 parcel shelter farther north on a verified approach; if no approach works, queue the goods bay rather than laying new rails or filling the meadow.
 
-**Survey brief.** Give the canal a useful everyday stop without taking over the towpath. Survey X167–177, Z126–134 east of the Pump House for an approximately 11×9-block yard. These are survey bounds, not a cleared site. Leave an uninterrupted two-block walking lane, a clear gap from existing builds, and untouched access to Mara’s patrol, the footbridge and pump clue. If any of those overlap, survey another dry towpath frontage; if none fits, use the separate freight platform site survey instead of filling the field.
+**Street to loading edge.** Take the dark plinth, broad canopy and wide freight opening from the [Eeklo goods shed](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/52948). Start with an open, low loading deck and a three-block goods opening; keep the trackside edge clear. Split the canopy into a covered sorting bay and a small brick-backed clerk's nook. The sorting bay gets a tagged chest, a stack of three differently sized packages and a scale with a clear working side. The clerk's nook gets a ledger shelf, one drawer chest and a lantern over the counter. Let the road side open directly onto the entrance ramp. Use pale edge stones to draw the line between the public lane and the loading area, not a fence across the approach. Save any wagon, track extension and new Amber ending for a separate phase.
 
-**Layout and details.** Borrow the shallow stone basin and low edge wall from the [Moha public washhouse in the Burdinale–Mehaigne heritage guide](https://reseauwallonpac.be/sites/default/files/3240_Petit%20patrimoine%20au%20Pays%20Burdinale-Mehaigne.%20Guide%20pratique.pdf#page=31). Use two recessed tubs in a short rack, one for washing and one for rinsing, with a lowered dry stone strip that reads as a drain. Do not connect flowing water to the canal. Cover just the sorting bench and basket shelf with an open-sided timber shelter; leave the drying rail and a strip of grass open to the sky. From the path, visitors should be able to see the water and folded cloth before stepping inside. Add a plain oak history plaque if there is a good mount: “After the flood, neighbours washed the silt from their blankets here. The pump keeper kept the rinse tub full.” This is local history, not a numbered clue. A washer NPC can wait for an optional NPC pass.
+**Palette to use (V3):** Cobbled Deepslate Slab-D **437** for the plinth edge and canopy lip; Smooth Stone **383** for the scale base and deck threshold; Spruce Planks **547** for the sorting bench and clerk's shelf; Oak Log-WE **354** for the long lintel; Chest-N **754** for tagged freight, checking the latch faces the aisle; Lantern-U **610** under the beam; Dirt Path **514** for the informal approach; Oak Wall Sign **727** with a north backing for the history plaque if that orientation fits. No catalogue-only roof blocks in this build.
 
-**Palette to use (V3):** Dirt Path **514** for the approach; Smooth Stone **383** for tub walls; Stone Brick Slab-D **156** for the drain edge; Oak Log-WE **354** for the shelter beam; Spruce Planks **547** for the folding bench; White Carpet **384** for folded linen; Bucket **223** for the work shelf; Lantern-U **610** under the beam. Check the bucket placement and hanging lantern from eye level and keep the path clear.
+**Local history, not a numbered clue.** Mount a plain oak plaque on the landside counter wall, near (96, 34, 59) only if the final layout provides the right backing: “North Siding Goods Bay. When the goods train ran late, the clerk weighed flour sacks here by lantern light.” Leave the station dispatch shelf, existing clues and NPC scripts unchanged.
 
-**Verify before calling it done.** Walk the towpath both ways, enter the yard, and circle the tubs without jumping. Confirm the pump approach and Amber clue remain accessible, read back the optional history plaque, and take a screenshot from the towpath showing the tubs and shelter.
+**Walkthrough.** From the public lane, enter and turn at the sorting bench without jumping or entering the tracks. Read back the plaque; check the canopy underside and corner seams from eye level, the chest latch and hanging lamp, and clearances at the shunter and Clockmaker. If the bay needs a second pass, save verified work and exact next steps; don't rush the details.
 
 # Build queue
 
@@ -141,7 +141,11 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 3. **Cinder Lane and Station Street Clockmaker · Finished.** Both homes are built, and the Clockmaker and its four-stop Violet Trail are playable. Keep the cottage yards open. Numbered Violet signs are live.
 
-4. **Freight platform and wagon · Later.** No. 06 and the link to the station are finished. Survey separate space for a loading bay, handcart, scale and covered crate stack before adding a wagon or committing to an Amber Trail ending.
+4. **North Siding Goods Bay · Next, pending site check.** Build the sorting canopy and clerk’s nook first. The wagon and any new Amber ending are later phases.
+
+5. **Small bookshop or lending room · Develop.** Survey a public frontage away from the meadow; put the returns slot, window seat and a well-used desk before any new story.
+
+6. **South Fields orchard · Later.** Reserve the open land. A few rows and a grass verge would work better than filling the pasture with another large building.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
 
