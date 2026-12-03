@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 3 December 2026
 
+- 18:38 | Refinement (NPC pass) | Pieter’s Greenfall pause now faces the crystal. Verified he stopped in the same spot, turned east toward the crystal, then followed the same route home and sat in his chair. The five-minute chair timer and all other stops were left unchanged.
+
 - **18:01 · Build:** Opened the North Siding Goods Bay (91, 32, 56), north of No. 06. Added a deepslate canopy, raised loading lip, scale, stacked freight and a lantern-lit clerk’s counter. Walked the path around the east end of the siding, through the sorting bay and into the clerk’s nook. Read back the oak history plaque (87, 34, 54). The rails, shunter and story clues stayed as they were.
 
 - **17:42 · Refinement (NPC pass):** Extended Pieter’s chair break from one to five minutes at (128, 33, 127). Added an intermediate facing angle on the approach and departure. Watched him stay seated and then stand, clear the doorway and resume his walk. Kept the outdoor stops and dialogue unchanged.
