@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 3 December 2026
 
+- **16:39 · Direct request:** Fixed Wanneshey’s skin in the browser game by serving the unchanged ClassiCube PNG from the preview site and pointing his Z800 server skin at it. Verified the blue-and-pink model in game. His ClassiCube account skin was not changed.
+
 - **16:22 · Direct request:** Moved Pieter’s minute-long stop onto the wooden chair in his Cinder Lane cottage (128, 33, 127). He faces into the room; his street route and outdoor pauses are unchanged.
 
 - **16:13 · Direct request:** Pieter now sits by the bookshelf at the back of his Cinder Lane cottage for about a minute, then stands and resumes his usual street loop. Verified the seated pose indoors and his departure in-game. The reusable pose plugin is live.
