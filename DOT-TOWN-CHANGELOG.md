@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 3 December 2026
 
+- **17:42 · Refinement (NPC pass):** Extended Pieter’s chair break from one to five minutes at (128, 33, 127). Added an intermediate facing angle on the approach and departure. Watched him stay seated and then stand, clear the doorway and resume his walk. Kept the outdoor stops and dialogue unchanged.
+
 - **17:21 · Refinement:** Fitted both Cinder Lane front entrances with two-piece oak doors fixed open, at X126 Z124 and X136 Z125. Walked through both doorways in both directions and watched Pieter leave his cottage and reach the lane. The original thresholds, lanterns and signs stayed in place.
 
 - **17:07 · Build:** Opened the East Sluice Wash Yard beside the Floodgate Pump House (175, 32, 130). Added an open timber shelter, two stone wash tubs, a linen drying rail, hanging lanterns and a folding bench. Walked the dirt path across the footbridge and verified the flood-history plaque (173, 33, 132). Mara’s route stayed clear.
