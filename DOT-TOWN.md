@@ -122,15 +122,13 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-**18:00 build: North Siding Goods Bay.** Survey X89–101, Z57–63 immediately north of No. 06's siding (north rail Z64). Reserve an uninterrupted two-block visitor lane along the north or east edge, with a connection to the Clockmaker side that doesn't cross the tracks at a new point. The bounds are a candidate, not confirmed empty. Check the shunter clearance, the Clockmaker's Violet plaques and the existing street before marking. If the surveyed site overlaps any of them, try a compact 7×5 parcel shelter farther north on a verified approach; if no approach works, queue the goods bay rather than laying new rails or filling the meadow.
+**Goods Bay delivery wagon · Phase 1.** Build a small stationary road wagon by the North Siding Goods Bay. Inspect X78–84, Z54–59 west of the existing loading lip first; it is a candidate, not confirmed empty. Plan roughly 6×3 for the wagon plus a two-block pedestrian lane and a separate handoff square. Keep the two bay entrances, the east dirt approach, and the tracks at Z64/Z68 clear. If the west approach cannot connect to the existing public lane without crossing tracks or crowding the apron, use a clear landside spot north of the bay or defer rather than occupying the rails.
 
-**Street to loading edge.** Take the dark plinth, broad canopy and wide freight opening from the [Eeklo goods shed](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/52948). Start with an open, low loading deck and a three-block goods opening; keep the trackside edge clear. Split the canopy into a covered sorting bay and a small brick-backed clerk's nook. The sorting bay gets a tagged chest, a stack of three differently sized packages and a scale with a clear working side. The clerk's nook gets a ledger shelf, one drawer chest and a lantern over the counter. Let the road side open directly onto the entrance ramp. Use pale edge stones to draw the line between the public lane and the loading area, not a fence across the approach. Save any wagon, track extension and new Amber ending for a separate phase.
+**Details.** Use a low timber deck with paired wheels, a drawbar or hitch, low side rails and a short rear step. Put a tied flour sack or spare cargo at one end and leave one clearly readable crate space empty for the later loop. The loading square is outside the pedestrian path, not inside the wagon or the doorway. Before expanding toward the bakery, walk the candidate route without flying, using the existing level crossing only, and check a receiving bench and pantry chest position that leave the bakery entry and service aisle open.
 
-**Palette to use (V3):** Cobbled Deepslate Slab-D **437** for the plinth edge and canopy lip; Smooth Stone **383** for the scale base and deck threshold; Spruce Planks **547** for the sorting bench and clerk's shelf; Oak Log-WE **354** for the long lintel; Chest-N **754** for tagged freight, checking the latch faces the aisle; Lantern-U **610** under the beam; Dirt Path **514** for the informal approach; Oak Wall Sign **727** with a north backing for the history plaque if that orientation fits. No catalogue-only roof blocks in this build.
+**Palette to use.** Try 354 east–west horizontal logs for axle or drawbar, 353 north–south logs for support beams (swap to match direction), spruce 547 for the deck after checking its face, 567/568 matching straight fences for side rails and the corresponding end posts where needed, 64 crate for stationary freight, 437 lower deepslate slab for the step, and 514 Dirt Path only to join a missing pedestrian segment. Verify the wheel block and its orientation in the palette before placement.
 
-**Local history, not a numbered clue.** Mount a plain oak plaque on the landside counter wall, near (96, 34, 59) only if the final layout provides the right backing: “North Siding Goods Bay. When the goods train ran late, the clerk weighed flour sacks here by lantern light.” Leave the station dispatch shelf, existing clues and NPC scripts unchanged.
-
-**Walkthrough.** From the public lane, enter and turn at the sorting bench without jumping or entering the tracks. Read back the plaque; check the canopy underside and corner seams from eye level, the chest latch and hanging lamp, and clearances at the shunter and Clockmaker. If the bay needs a second pass, save verified work and exact next steps; don't rush the details.
+**Verification and story.** Walk from the dirt lane to the wagon and into both bays; check the sides and axle at street level. Make sure a delivery worker can stand at the handoff without obstructing visitors. The existing flour-sack plaque already explains why the wagon belongs here; don't add a numbered clue. Phase 1 is static; no automated crate changes or new NPC scripts until the separate loop is tested off the live map.
 
 # Build queue
 
@@ -142,11 +140,13 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 3. **Cinder Lane and Station Street Clockmaker · Finished.** Both homes are built, and the Clockmaker and its four-stop Violet Trail are playable. Keep the cottage yards open. Numbered Violet signs are live.
 
-4. **North Siding Goods Bay · Next, pending site check.** Build the sorting canopy and clerk’s nook first. The wagon and any new Amber ending are later phases.
+4. **North Siding Goods Bay · Built.** The sorting canopy, clerk’s nook and dirt-lane approach are live.
 
-5. **Small bookshop or lending room · Develop.** Survey a public frontage away from the meadow; put the returns slot, window seat and a well-used desk before any new story.
+5. **Freight-to-bakery delivery loop · Next, phased.** First build the wagon and clear handoff; then check the walk to Red Oven Bakery and reserve a receiving bench and pantry chest. In the scripted phase, a yard worker unloads one crate and a separate delivery worker picks it up, sets it on the bakery bench, opens it, and puts the supplies in the pantry chest. Clear the empty crate and wait for the worker to return before spawning another. Stage the transfer visually if there is no working chest inventory. Limit changes to designated spots, pause if a spot is unexpectedly occupied, and verify multiple clean cycles on a disposable map before touching the live scripts.
 
-6. **South Fields orchard · Later.** Reserve the open land. A few rows and a grass verge would work better than filling the pasture with another large building.
+6. **Small bookshop or lending room · Develop.** Survey a public frontage away from the meadow; put the returns slot, window seat and a well-used desk before any new story.
+
+7. **South Fields orchard · Later.** Reserve the open land. A few rows and a grass verge would work better than filling the pasture with another large building.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
 
