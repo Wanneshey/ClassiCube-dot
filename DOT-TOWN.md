@@ -120,13 +120,19 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-**Next candidate: Canal wash yard.** Survey a free stretch of towpath before committing. Start with one modest working yard, two wash tubs, a drain, a drying rail, a folding bench, and space to carry baskets. Keep the towpath continuous and the canal approach open. Palette to verify on-site: Dirt Path 514, smooth stone 383 for troughs, spruce 547 for the bench, hanging lantern 610, and chest 754 for baskets. A second yard can wait.
+**Next build: East Sluice Wash Yard.** Give the canal a useful everyday stop without taking over the towpath. Survey X167–177, Z126–134 east of the Pump House for an approximately 11×9-block yard. These are survey bounds, not a cleared site. Leave an uninterrupted two-block walking lane, a clear gap from existing builds, and untouched access to Mara’s patrol, the footbridge and pump clue. If any of those overlap, survey another dry towpath frontage; if none fits, use the separate freight platform site survey instead of filling the field.
+
+**Layout and details.** Borrow the shallow stone basin and low edge wall from the [Moha public washhouse in the Burdinale–Mehaigne heritage guide](https://reseauwallonpac.be/sites/default/files/3240_Petit%20patrimoine%20au%20Pays%20Burdinale-Mehaigne.%20Guide%20pratique.pdf#page=31). Use two recessed tubs in a short rack, one for washing and one for rinsing, with a lowered dry stone strip that reads as a drain. Do not connect flowing water to the canal. Cover just the sorting bench and basket shelf with an open-sided timber shelter; leave the drying rail and a strip of grass open to the sky. From the path, visitors should be able to see the water and folded cloth before stepping inside. Add a plain oak history plaque if there is a good mount: “After the flood, neighbours washed the silt from their blankets here. The pump keeper kept the rinse tub full.” This is local history, not a numbered clue. A washer NPC can wait for an optional NPC pass.
+
+**Palette to use (V3):** Dirt Path **514** for the approach; Smooth Stone **383** for tub walls; Stone Brick Slab-D **156** for the drain edge; Oak Log-WE **354** for the shelter beam; Spruce Planks **547** for the folding bench; White Carpet **384** for folded linen; Bucket **223** for the work shelf; Lantern-U **610** under the beam. Check the bucket placement and hanging lantern from eye level and keep the path clear.
+
+**Verify before calling it done.** Walk the towpath both ways, enter the yard, and circle the tubs without jumping. Confirm the pump approach and Amber clue remain accessible, read back the optional history plaque, and take a screenshot from the towpath showing the tubs and shelter.
 
 # Build queue
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
 
-1. **Canal wash yard · Next to survey.** Start with one yard and keep the towpath open.
+1. **East Sluice Wash Yard · Ready to survey.** Start with one yard, preserve the towpath and defer a second yard or a washer NPC.
 
 2. **South Fields Farm · Built.** Barn, lane, well, wheat rows, and Nele’s route are live. Keep the pasture open; a kitchen wing or orchard can wait.
 
