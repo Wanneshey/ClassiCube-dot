@@ -6,12 +6,18 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 # Around town
 
+The live map is 256 × 64 × 256. The original town coordinates did not move. On **main**, left-click the white tile between the wooden posts at spawn to visit Dot Town.
+
+- **East Bank Cottage** (180, 34, 151): Follow the dirt lane south from the wash yard. The brick cottage sits on a stone plinth with walkable steps, a lit stove, mending table and red bed. The side yard has a linen rack, trough and folding bench. Click the history sign (181, 33, 146).
+- **Lenswood Duck Pond** (200, 31, 93): Follow the dirt path east from Lenswood’s cobblestone edge at X169, Z95–96. The meadow stays open, with a low grassy bank, a sandy shelf, reeds and a log seat. Click the sign (190, 32, 92). This is separate from the older park pond by Mira’s desk.
+- **South Fields Orchard** (111, 32, 156): Four fruit trees, a staked sapling, a compost bay and a clear aisle west of the barn. The dirt path joins the barn approach at X132, Z145. The history sign is at (121, 33, 149). Orchard Rise lies southwest, with a seat at (101, 35, 173).
+- **Siding crossing** (72, 32, 80): Two lantern posts mark the unobstructed crossing. The oak sign (70, 33, 81) tells who lights the lamps.
 - **Railway Lending Room** (69, 32, 102): On the west side of the cobblestone street southwest of the station. Look for the sheltered timber returns hatch, staggered shelves, green window cushion and lantern-lit lending desk. Click the oak plaque (70, 34, 104): “The station porter lent the first six books. Leave one for the next reader.” [Photos](images/railway-lending-room).
 - **Railway Station** (83, 32, 84): Brick station with a platform canopy, a line that curves west to the north siding, and a furnished waiting room. The town’s stories often begin with a delivery here. Look for the dispatch shelf with a ledger and cargo chest under the west end of the canopy. The waiting room has a left-luggage rack under the east window (89, 32, 84–85); click its oak tag for the collection rule.
 
 - **No. 06 and the north siding** (84, 35, 66): Green steam shunter with coupled wheels, a lit smokebox lamp, and a cab with controls and a coal bunker. Click its nameplate (85, 36, 69). Follow the rails around the west return to the station; the flush crossing is at X71–73.
 - **North Siding Goods Bay** (91, 32, 56): Follow the dirt lane around the east end of No. 06’s siding to a two-bay brick and timber shelter. Under the deepslate canopy are a raised loading lip, stacked freight and a scale to the east, and a clerk’s desk with a chest, ledger and candle to the west. Click the oak sign (87, 34, 54): “North Siding Goods Bay. When the goods train ran late, the clerk weighed flour sacks here by lantern light.” No numbered clue.
-- **Goods Bay delivery wagon** (79, 34, 56): A stationary spruce wagon with deepslate wheels and copper hubs, just west of the Goods Bay. Follow the dirt lane along the north side of the tracks. The pale handoff stone is at (79, 31, 59), and the clickable oak sign is at (82, 34, 55). [Wagon photos](images/goods-bay-delivery-wagon). Watch Tuur unload a crate onto the pale stone. Sofie takes it to Red Oven Bakery and returns to the wagon.
+- **Goods Bay delivery wagon** (79, 34, 56): A stationary spruce wagon with deepslate wheels and copper hubs, just west of the Goods Bay. Follow the dirt lane along the north side of the tracks. The pale handoff stone is at (79, 31, 59), and the clickable oak sign is at (82, 34, 55). [Wagon photos](images/goods-bay-delivery-wagon). Watch Tuur stack three crates by the handoff stone. Sofie makes separate deliveries to the Red Oven, station and Goods Bay. Els collects the bakery crate from the doorstep. The live batch repeats after a ten-minute rest; the moving carriage is a test preview only.
 
 - **Station Street Clockmaker** (107, 32, 68): Brick storefront east of No. 06. Look for the clock above the door, then step inside to see the repair bench, glass display and tall regulator with its copper-and-gold pendulum.
 
@@ -41,13 +47,13 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 - **Nele, farmhand:** Walks between the wheat rows and the well at South Fields Farm, with pauses at both. Look for her straw hat and teal overalls. [Farm portrait](images/nele/2026-12-03-nele-at-the-well.jpg). No numbered clue.
 
 - **Tuur, wagon loader:** Moves flour from the wagon to the handoff stone by the north siding.
-- **Sofie, delivery worker:** Takes the flour crate to the Red Oven, unpacks it by the pantry chest, then returns to the wagon.
+- **Sofie, delivery worker:** Delivers the three crates one at a time: Red Oven doorstep, station and Goods Bay.
 
 Mira and Mara have custom skins.
 
 - **Mira, park keeper** (140, 32, 93): A stationary character by the Lenswood bridge. She planted three trees, one for the Green Comet and two for wishes it missed. She also sketched the green ripples in the pond; look for her map desk just east of the bridge.
 
-- **The Red Oven baker**: Unnamed so far. The baker found the green shard at dawn after the comet. Mentioned in the clues, not yet a placed character.
+- **The Red Oven baker**: Els handles the bakery doorstep pickup, takes the crate inside and unpacks it at the pantry. The baker also appears in the Green Comet story.
 
 - **Copper Sky observers**: An unnamed group who fitted the telescope lens and took a small chip from the shard. Mentioned in the clues, not yet placed as characters.
 
@@ -127,14 +133,7 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-**Railway Lending Room · ready to survey.** Pick this over the South Fields orchard (leave the pasture open) or another cottage (Cinder Lane already has two). Make it a genuinely useful one-room public building, not another clue stop.
-
-- **Site:** Survey X64–74, Z94–104 near the station’s southwest side for a roughly 9×8 footprint. Build only if there is an easy connection to an existing public path, clear railway setbacks and no conflict with the observatory. Otherwise survey X112–121, Z123–132 west of Cinder Lane; keep cottage gardens and approaches intact. If neither works, defer rather than fill meadow.
-- **Street:** Brick with a pale sill, a broad reading window, and a recessed returns hatch beside (not in) the accessible entry. Put a small roof lip above the hatch and keep a two-block pedestrian lane. Leuven’s [neighbourhood book exchanges](https://www.leuven.be/boekentil) are the reference: a modest public exchange that doesn’t obstruct the footpath.
-- **Front room:** Window bench with a cushion and one low shelf for little readers. Leave an obvious aisle to tall shelves along the rear wall; break up the shelves with a returned-book stack and a lamp, not wall-to-wall copies.
-- **Lending desk:** One side counter with a ledger and sorting crate; keep the opposite side clear. Optional ordinary-history oak plaque by the return hatch: “The station porter lent the first six books. Leave one for the next reader.” No numbered trail sign or new NPC needed.
-- **Palette to use:** 417 lower brick slab for hatch canopy; 156 lower stone-brick slab for window sill; 547 spruce planks for counter; 47 Bookshelf for stock; 393 green carpet for seat cushion; 609 standing lantern on the desk; 610 hanging lantern above the back shelves; 64 Crate under the counter. Verify slab/lantern orientation and clearance in-game.
-- **Walkthrough:** Arrive from the street, read the hatch label, enter at normal walking height, reach the window seat and rear shelves, then leave without walking through furnishings. Keep the entrance, aisle and freight routes open.
+**East Bank Cottage · Built.** The most recent plan borrowed the masonry plinth and pronounced lintels from a [Deerlijk workers’ cottage](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/86489). The raised entry, lights, kitchen, sleeping nook and linen yard are complete and walk-tested. The next planning pass will choose a new project; nothing below is committed to a site until surveyed.
 
 # Build queue
 
@@ -148,11 +147,13 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 4. **North Siding Goods Bay · Built.** The sorting canopy, clerk’s nook and dirt-lane approach are live.
 
-5. **Freight-to-bakery delivery loop · First route live.** The next version will stack three crates, send Sofie to the bakery, station and Goods Bay in turn, and give the baker a separate doorstep pickup. This upgrade is not active in town yet.
+5. **Freight-to-bakery delivery loop · V2 live.** Three crates, separate drops and Els’s doorstep pickup are verified. Test the carriage’s appearance and restart recovery before any move to live.
 
-6. **Railway Lending Room · Ready to survey.** Survey a public frontage away from the meadow; put the returns slot, window seat and a well-used desk before any new story.
+6. **Railway Lending Room · Built.** The return slot, window seat and porter’s plaque are live.
 
-7. **South Fields orchard · Later.** Reserve the open land. A few rows and a grass verge would work better than filling the pasture with another large building.
+7. **South Fields Orchard and Orchard Rise · Built.** Keep open pasture between the trees, barn and low hills.
+8. **Lenswood Duck Pond · Built and refined.** Preserve the meadow and accessible bench path.
+9. **East Bank Cottage · Built.** Keep the lane, linen yard and nearby open land clear.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
 
