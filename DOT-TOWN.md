@@ -10,6 +10,7 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 - **No. 06 and the north siding** (84, 35, 66): Green steam shunter with coupled wheels, a lit smokebox lamp, and a cab with controls and a coal bunker. Click its nameplate (85, 36, 69). Follow the rails around the west return to the station; the flush crossing is at X71–73.
 - **North Siding Goods Bay** (91, 32, 56): Follow the dirt lane around the east end of No. 06’s siding to a two-bay brick and timber shelter. Under the deepslate canopy are a raised loading lip, stacked freight and a scale to the east, and a clerk’s desk with a chest, ledger and candle to the west. Click the oak sign (87, 34, 54): “North Siding Goods Bay. When the goods train ran late, the clerk weighed flour sacks here by lantern light.” No numbered clue.
+- **Goods Bay delivery wagon** (79, 34, 56): A stationary spruce wagon with deepslate wheels and copper hubs, just west of the Goods Bay. Follow the dirt lane along the north side of the tracks. The pale handoff stone is at (79, 31, 59), and the clickable oak sign is at (82, 34, 55). [Wagon photos](images/goods-bay-delivery-wagon). The delivery scene is not running yet.
 
 - **Station Street Clockmaker** (107, 32, 68): Brick storefront east of No. 06. Look for the clock above the door, then step inside to see the repair bench, glass display and tall regulator with its copper-and-gold pendulum.
 
@@ -122,13 +123,7 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-**Goods Bay delivery wagon · Phase 1.** Build a small stationary road wagon by the North Siding Goods Bay. Inspect X78–84, Z54–59 west of the existing loading lip first; it is a candidate, not confirmed empty. Plan roughly 6×3 for the wagon plus a two-block pedestrian lane and a separate handoff square. Keep the two bay entrances, the east dirt approach, and the tracks at Z64/Z68 clear. If the west approach cannot connect to the existing public lane without crossing tracks or crowding the apron, use a clear landside spot north of the bay or defer rather than occupying the rails.
-
-**Details.** Use a low timber deck with paired wheels, a drawbar or hitch, low side rails and a short rear step. Put a tied flour sack or spare cargo at one end and leave one clearly readable crate space empty for the later loop. The loading square is outside the pedestrian path, not inside the wagon or the doorway. Before expanding toward the bakery, walk the candidate route without flying, using the existing level crossing only, and check a receiving bench and pantry chest position that leave the bakery entry and service aisle open.
-
-**Palette to use.** Try 354 east–west horizontal logs for axle or drawbar, 353 north–south logs for support beams (swap to match direction), spruce 547 for the deck after checking its face, 567/568 matching straight fences for side rails and the corresponding end posts where needed, 64 crate for stationary freight, 437 lower deepslate slab for the step, and 514 Dirt Path only to join a missing pedestrian segment. Verify the wheel block and its orientation in the palette before placement.
-
-**Verification and story.** Walk from the dirt lane to the wagon and into both bays; check the sides and axle at street level. Make sure a delivery worker can stand at the handoff without obstructing visitors. The existing flour-sack plaque already explains why the wagon belongs here; don't add a numbered clue. Phase 1 is static; no automated crate changes or new NPC scripts until the separate loop is tested off the live map.
+**Goods Bay delivery wagon · Phase 1 complete.** The wagon and dirt approach are live. Pick the next independent build from the queue; the freight plugin and NPC scene are on hold until Wannes asks.
 
 # Build queue
 
@@ -142,7 +137,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 4. **North Siding Goods Bay · Built.** The sorting canopy, clerk’s nook and dirt-lane approach are live.
 
-5. **Freight-to-bakery delivery loop · Next, phased.** First build the wagon and clear handoff; then check the walk to Red Oven Bakery and reserve a receiving bench and pantry chest. In the scripted phase, a yard worker unloads one crate and a separate delivery worker picks it up, sets it on the bakery bench, opens it, and puts the supplies in the pantry chest. Clear the empty crate and wait for the worker to return before spawning another. Stage the transfer visually if there is no working chest inventory. Limit changes to designated spots, pause if a spot is unexpectedly occupied, and verify multiple clean cycles on a disposable map before touching the live scripts.
+5. **Freight-to-bakery delivery loop · Phase 1 built; scripted phase waiting for Wannes.** The wagon and handoff are live. Later, the yard worker unloads one crate and a separate delivery worker takes it to Red Oven Bakery, opens it at the receiving bench, and puts the supplies in the pantry chest. The empty crate is cleared; only start the next delivery 10 minutes after the worker returns and the bench is clear. No catch-up deliveries. Keep the designated block edits off the live map until tested, and do not start plugin work until Wannes asks.
 
 6. **Small bookshop or lending room · Develop.** Survey a public frontage away from the meadow; put the returns slot, window seat and a well-used desk before any new story.
 
