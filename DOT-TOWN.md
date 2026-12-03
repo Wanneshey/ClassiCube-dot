@@ -35,7 +35,7 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 - **Amber Glasshouse** (156, 33, 109): Copper-framed glass roof, irrigated wheat and flower beds, hanging lanterns, and a potting bench. Its south entrance is where the Amber Trail starts.
 
 - **Floodgate Pump House** (154, 32, 132): Brick pump room, copper pipework, a red flood mark on the south wall, and a footbridge to the east sluice. Start at the north entrance (157, 33, 125). Inside, the west wall has a tool shelf and clickable sluice gauge (149, 34, 132), separate from the Amber Trail clue.
-- **East Sluice Wash Yard** (175, 32, 130): Walk east over the pump house footbridge to an open timber shelter with two stone tubs, a linen rail, a folding bench and hanging lanterns. Click the oak plaque (173, 33, 132): “East Sluice Wash Yard. After the flood, neighbours washed silt from their blankets here.” Mara still uses the towpath.
+- **East Sluice Wash Yard** (175, 32, 130): Walk east over the pump house footbridge to an open timber shelter with two stone tubs, a linen rail, a folding bench and hanging lanterns. Click the oak plaque (173, 33, 132): “East Sluice Wash Yard. After the flood, neighbours washed silt from their blankets here.” Mara still uses the towpath. A rope rain chain now feeds a stone catch basin at (186, 32, 132) behind the shelter; take the short step to the rim.
 
 - **Cinder Lane cottage** (126, 33, 126): A small brick worker’s home south of Greenfall. Climb the raised stone stoop past the patch of flood repairs, then go through the open oak door; inside are timber beams, a stove and cake counter, a bench, a red bed, and a candle by the back window. Click the oak plaque to the side of the door to learn why the step is raised.
 
