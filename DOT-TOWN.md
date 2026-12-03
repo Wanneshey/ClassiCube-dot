@@ -10,7 +10,7 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 - **No. 06 and the north siding** (84, 35, 66): Green steam shunter with coupled wheels, a lit smokebox lamp, and a cab with controls and a coal bunker. Click its nameplate (85, 36, 69). Follow the rails around the west return to the station; the flush crossing is at X71–73.
 - **North Siding Goods Bay** (91, 32, 56): Follow the dirt lane around the east end of No. 06’s siding to a two-bay brick and timber shelter. Under the deepslate canopy are a raised loading lip, stacked freight and a scale to the east, and a clerk’s desk with a chest, ledger and candle to the west. Click the oak sign (87, 34, 54): “North Siding Goods Bay. When the goods train ran late, the clerk weighed flour sacks here by lantern light.” No numbered clue.
-- **Goods Bay delivery wagon** (79, 34, 56): A stationary spruce wagon with deepslate wheels and copper hubs, just west of the Goods Bay. Follow the dirt lane along the north side of the tracks. The pale handoff stone is at (79, 31, 59), and the clickable oak sign is at (82, 34, 55). [Wagon photos](images/goods-bay-delivery-wagon). The delivery scene is not running yet.
+- **Goods Bay delivery wagon** (79, 34, 56): A stationary spruce wagon with deepslate wheels and copper hubs, just west of the Goods Bay. Follow the dirt lane along the north side of the tracks. The pale handoff stone is at (79, 31, 59), and the clickable oak sign is at (82, 34, 55). [Wagon photos](images/goods-bay-delivery-wagon). Watch Tuur unload a crate onto the pale stone. Sofie takes it to Red Oven Bakery and returns to the wagon.
 
 - **Station Street Clockmaker** (107, 32, 68): Brick storefront east of No. 06. Look for the clock above the door, then step inside to see the repair bench, glass display and tall regulator with its copper-and-gold pendulum.
 
@@ -38,6 +38,9 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 - **Pieter, Cinder Lane resident:** Circles the Red Oven block, stops by the fountain and turns to face the Greenfall crystal, then sits for about five minutes on the wooden chair at home (128, 33, 127). No numbered clue.
 
 - **Nele, farmhand:** Walks between the wheat rows and the well at South Fields Farm, with pauses at both. Look for her straw hat and teal overalls. [Farm portrait](images/nele/2026-12-03-nele-at-the-well.jpg). No numbered clue.
+
+- **Tuur, wagon loader:** Moves flour from the wagon to the handoff stone by the north siding.
+- **Sofie, delivery worker:** Takes the flour crate to the Red Oven, unpacks it by the pantry chest, then returns to the wagon.
 
 Mira and Mara have custom skins.
 
@@ -123,7 +126,7 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-**Goods Bay delivery wagon · Phase 1 complete.** The wagon and dirt approach are live. Pick the next independent build from the queue; the freight plugin and NPC scene are on hold until Wannes asks.
+**Goods Bay delivery wagon · First routine is live.** Pick the next independent build from the queue. The larger freight routine is being tested separately.
 
 # Build queue
 
@@ -137,7 +140,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 4. **North Siding Goods Bay · Built.** The sorting canopy, clerk’s nook and dirt-lane approach are live.
 
-5. **Freight-to-bakery delivery loop · Phase 1 built; scripted phase waiting for Wannes.** The wagon and handoff are live. Later, the yard worker unloads one crate and a separate delivery worker takes it to Red Oven Bakery, opens it at the receiving bench, and puts the supplies in the pantry chest. The empty crate is cleared; only start the next delivery 10 minutes after the worker returns and the bench is clear. No catch-up deliveries. Keep the designated block edits off the live map until tested, and do not start plugin work until Wannes asks.
+5. **Freight-to-bakery delivery loop · First route live.** The next version will stack three crates, send Sofie to the bakery, station and Goods Bay in turn, and give the baker a separate doorstep pickup. This upgrade is not active in town yet.
 
 6. **Small bookshop or lending room · Develop.** Survey a public frontage away from the meadow; put the returns slot, window seat and a well-used desk before any new story.
 
