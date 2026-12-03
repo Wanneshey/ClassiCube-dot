@@ -33,7 +33,7 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 # People
 
-- **Pieter, Cinder Lane resident:** Circles the Red Oven block, stops by the fountain and Greenfall, then sits for about a minute on the wooden chair at home (128, 33, 127). No numbered clue.
+- **Pieter, Cinder Lane resident:** Circles the Red Oven block, stops by the fountain and Greenfall, then sits for about five minutes on the wooden chair at home (128, 33, 127). No numbered clue.
 
 - **Nele, farmhand:** Walks between the wheat rows and the well at South Fields Farm, with pauses at both. No numbered clue.
 
