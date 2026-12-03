@@ -6,6 +6,30 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 3 December 2026
 
+- **23:28 · Refinement:** Rounded the Lenswood Duck Pond banks and recessed a small southwest cove. Added reeds, ferns, sand and gravel. Rechecked the still water, sign and path to the bench; Backup 15. Took 2m 30s (23:26:52–23:29:22 CET).
+
+- **23:24 · Build:** Built East Bank Cottage (180, 34, 151), with a masonry plinth, dark gable, lit stove, mending table, sleeping nook, and a linen yard with a rack, trough and folding bench. Reworked the stoop and walked through the doorway without jumping. Clicked the plaque at (181, 33, 146); Backup 14. Took 10m 29s (23:15:03–23:25:32 CET).
+
+- **23:06 · Build:** Built Lenswood Duck Pond (200, 31, 93): still water below the grass, a sandy shelf, reeds, a low bank, and a log seat. A dirt path branches east from the cobblestone edge; checked the approach and clicked the plaque at (190, 32, 92).
+
+- **22:28 · Refinement:** Lit the siding crossing (72, 32, 80) with two lantern posts and a clickable porter’s plaque at (70, 33, 81). Walked across; the rails and freight route are unchanged.
+
+- **22:10 · Direct request:** Added two broader, two-block hills west of the Railway Lending Room (42, 34, 110) and north of Lenswood (157, 34, 40). Verified both approaches and left the nearby routes alone.
+
+- **22:07 · Build:** Shaped Orchard Rise southwest of South Fields Orchard. Walked the terraced approach and back down without jumping; the crest has a seat at (101, 35, 173). Left the orchard aisle and barn path level.
+
+- **22:00 · Direct request:** Added and tested the white clickable Dot Town sign between wooden posts at main spawn (64, 33, 60). It is centered where a visitor looks when they land.
+
+- **21:56 · Direct request:** Expanded Dot Town to 256 × 64 × 256, adding grassland to the east and south without shifting old coordinates. Walked the seams; existing clues and NPCs still worked. Saved a pre-expansion backup.
+
+- **21:54 · Direct request:** Verified live Freight V2: Tuur stacks three crates, Sofie delivers to the bakery doorstep, station and Goods Bay, and Els clears the bakery crate to the pantry. Confirmed all props cleared and workers returned; the loop also passed after expansion.
+
+- **21:26 · Refinement:** Made a compost bay and added straw and mulch around the orchard sapling, keeping the open grass aisle and barn path clear.
+
+- **21:02 · Build:** Planted South Fields Orchard west of the barn (111, 32, 156): four fruit trees, a staked sapling, a broad aisle and a bench with windfall crates. Walked the dirt path and checked the history plaque at (121, 33, 149).
+
+- **20:23 · Refinement:** Recessed the Railway Lending Room’s book return at (69, 33, 104), adding a spruce backing and hanging lantern without blocking the entrance.
+
 - **19:59 · Build:** Opened the Railway Lending Room southwest of the station (entrance 69, 32, 102; walls X61–69, Z98–105). Built the sheltered returns hatch, staggered shelves, green window cushion and lantern-lit lending desk. Walked inside and back out from the street; read the porter’s plaque at (70, 34, 104). Existing lanes and freight routes were left alone. [Photos](images/railway-lending-room).
 - **19:42 · Direct request:** Verified the first unassisted flour delivery in Dot Town. Tuur unloaded a crate, Sofie took it to the Red Oven, the receiving bench and pantry props appeared and cleared, and Sofie returned to the wagon. The separate multi-stop upgrade is not active yet.
 - **19:02 · Build:** Built the stationary Goods Bay delivery wagon west of the North Siding Goods Bay, centered at (79, 34, 56). Added four deepslate wheels with copper hubs, a timber deck and drawbar, a hay load, an oak story sign and an open rear step. Extended the dirt lane without touching the tracks; walked the approach and read back the sign. The pale handoff marker is at (79, 31, 59). No NPC or plugin changes.
