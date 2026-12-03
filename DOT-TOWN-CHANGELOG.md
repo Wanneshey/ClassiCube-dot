@@ -1,0 +1,103 @@
+# Dot Town Changelog
+
+Dot Town changes, newest first. Times are Belgian local time and show when the change was verified. **Build** = a new build, including a scheduled build started manually. **Refinement** = a scheduled or extra improvement pass, including details I chose during a walkthrough or proposed for approval. **Direct request** = a specific change Wannes asked me to make outside a build or refinement pass. Suggestions and approvals can be noted in an entry without changing its label.
+
+[Dot Town Notebook](DOT-TOWN.md)
+
+# 3 December 2026
+
+- **16:13 · Direct request:** Pieter now sits by the bookshelf at the back of his Cinder Lane cottage for about a minute, then stands and resumes his usual street loop. Verified the seated pose indoors and his departure in-game. The reusable pose plugin is live.
+
+- **15:50 · Direct request:** Moved Pieter’s minute-long home stop from the doorway to the back of his Cinder Lane cottage (126, 33, 129), beside the bookshelf. Watched him return to the new stop. His street route is unchanged.
+
+- **15:47 · Direct request:** Added two ambient residents. Pieter walks from the first Cinder Lane cottage (home at 126, 33, 126) around the Red Oven block, pauses near the fountain and Greenfall, and waits one minute inside his cottage before setting out again. Diagonal waypoints soften the corners. Nele walks the South Fields yard between the wheat rows and the well, with pauses at both. Neither changes the existing story trails.
+
+- **15:37 · Direct request:** Replaced all four oak Violet Trail plaques with numbered purple versions at the existing locations and with the original clue text and wall orientations. Verified the full atlas on the separate catalogue map and checked that the nearby Green Comet and Amber clues still read correctly.
+
+- **15:34 · Refinement:** Trimmed the spur north of the farm-path bend and restored the cottage garden’s original dirt strip and grass verge. The public route from the cobblestone street to the barn remains continuous.
+
+- **15:34 · Direct request:** Applied and visually verified custom skins for Mira at Lenswood and Mara at the east sluice. Their dialogue and movement were left unchanged.
+
+- **15:09 · Direct request:** Connected South Fields Farm to the cobblestone street via the gap between Cinder Lane’s cottages. Replaced the sitting lanterns with hanging ones and the wool with two orientations of hay bale. Replanted the rows with wheat on farmland, stocked the sorting bench and trimmed the roof underside.
+
+- **15:06 · Build:** Built South Fields Farm south of Cinder Lane. The timber barn has a cart aisle, a lantern-lit feed bay and a raised grain shelf. A dirt track joins the lane, with a stone well and three seedling rows beside the barn. Walked in through the cart entrance (136, 32, 151) and read back the oak history plaque (133, 34, 150). Most of the surrounding pasture remains open.
+
+- **13:34 · Refinement:** Added and click-tested all four Violet Trail plaques: the clockmaker’s regulator (108, 35, 63), the station’s platform notice (86, 33, 80), the note by the street exit (88, 33, 87), and the clockmaker’s repair cupboard (106, 34, 63). The clues tell the story of a missed train and a repaired watch. Existing trails stayed in place.
+
+- **13:12 · Build (started manually):** Opened Station Street Clockmaker (107, 32, 68), east of No. 06. Added a brick storefront with a street clock, a repair bench, a glass display, a cupboard and a copper-and-gold pendulum. Walked in from the road and verified the clickable history plaque (104, 35, 69). The Violet Trail is still unbuilt.
+
+- **11:53 · Refinement (started manually):** Connected No. 06’s siding to the station with a west return. Moved the station’s north rail from Z74 to Z73, giving both straight tracks three clear blocks between the rails. Turned the oak sleepers horizontally, added ballast, and walked the flush smooth-stone crossing at X71–73. The station platform and canopy stayed in place.
+
+- **11:42 · Build (started manually):** Built No. 06, a Tubize-inspired steam shunter, on the new siding north of the station. Rails run X75–95 at Z64 and Z68, with three clear blocks between them. The engine has coupled wheels, a smokebox lamp, a windowed cab with controls and a coal bunker, buffers and a clickable nameplate (85, 36, 69). Kept the original track, platform and road intact.
+
+- **11:30 · Refinement (started manually):** Turned the second Cinder Lane cottage’s lit furnace toward the aisle. Replaced the herb garden’s standalone corner post with a joined corner and fitted both terminating fence sections.
+
+- **11:30 · Refinement:** Added a wall-mounted tool shelf and clickable sluice-gauge sign to the west wall of the Floodgate Pump House (149, 34, 132). Kept the walkway and Amber Trail clue clear.
+
+- **11:24 · Build (started manually):** Finished and walked through the second Cinder Lane cottage (X135–141, Z125–135). Added pale masonry, a stepped red roof, a flower box, a table for two, stove, red bed, chest and lantern. The rear step leads to a dirt path and a low-fenced garden, with the space between the cottages left open.
+
+- **01:57 · Refinement:** Following Wannes’s suggestion, swapped gravel for Dirt Path on the Lenswood meadow footpath north of the park. Kept its route and the cobblestone road unchanged.
+
+- **01:49 · Refinement:** Added the Copper Sky night log and labeled lapis sample, Red Oven flour shelf and morning-order board, and a short gravel path north from Lenswood Park into the open meadow. Verified both observatory messages, the bakery order text and the connected path.
+
+- **01:39 · Refinement:** Added a chest and tagged crate on a dark-oak left-luggage rack under the station’s east window. Verified the clickable oak label at (88, 33, 85) and kept the central aisle clear.
+
+- **01:35 · Refinement (01:30 slot):** Added the Cinder Lane flood plaque and swapped the wool bed for the two-piece red bed. Updated the oak plaques at the Station, Fountain Garden, Observatory, Red Oven, Lenswood, Glasshouse and Pump House with local history. All seven original locations and orientations were kept; numbered story clues were untouched. The text and bed changes were based on Wannes’s feedback.
+
+- **01:09 · Build:** Built and walked through the first Cinder Lane cottage south of Greenfall (X124–130, Z125–133). Added a raised stoop, flood-repair patch, stepped roof and chimney, and a furnished interior. Wannes asked me to start the planned build manually; it covered the 01:00 build slot; the second cottage remains queued.
+
+- **00:15 · Direct request:** Installed the supplied weathered and oxidized copper textures (689 and 690). Kept exposed copper (688) unchanged and put jade numbers on Green Comet signs 2–6 without moving them.
+
+- **00:11 · Direct request:** Closed the Pump House’s roof seam with full deepslate and kept the thin slab eaves.
+
+- **00:07 · Direct request:** Added oak explainers at the Fountain Garden, Pump House and Glasshouse; replaced the wool explainers at the Station, Observatory, Bakery and Lenswood Park. Replaced red copper (377) with 688 across town and removed 377 from the town palette.
+
+- **00:00 · Direct request:** Turned Green Comet signs 2–6 toward their approach paths and put them on slimmer dark-oak posts with one copper cap.
+
+# 2 December 2026
+
+- **23:52 · Refinement:** Moved all Green Comet clues onto clickable wall signs, preserving their text.
+
+- **23:35 · Build:** Built the Floodgate Pump House south of the Glasshouse, with a footbridge, east sluice, pipework and flood line. Added Amber clue 3 and Lockkeeper Mara’s towpath patrol. Wannes asked me to resume the planned build after the missed 23:00 slot.
+
+- **22:18 · Refinement:** Added the station dispatch shelf, cargo chest, ledger and Amber Trail clue 2. Completed after the 21:30 run was interrupted by a disconnect.
+
+- **21:11 · Direct request:** Created the living town notebook and set up planning before scheduled builds.
+
+- **21:02 · Build:** Built the Amber Glasshouse east of Greenfall, with irrigated beds and Amber Trail clue 1. Scheduled for 21:00.
+
+- **20:54 · Refinement:** Installed the first jade and amber sign textures and put Green Comet clue 7 on the jade sign.
+
+- **20:41 · Refinement:** Made the wall sign at Mira’s desk clickable and retired its wool clue block.
+
+- **20:37 · Refinement:** Added a copper trail linking Lenswood and Greenfall, a lookout bench, Mira’s field desk, and Green Comet clue 7.
+
+- **20:34 · Direct request:** Moved builds to the hour and refinements to half past, keeping the two-hour cadence.
+
+- **20:31 · Build:** Built two-plot Lenswood Park with hills, a pond path, a lookout and park keeper Mira.
+
+- **20:23 · Build:** Built Greenfall Crater east of the Bakery and placed Green Comet clues 5 and 6.
+
+- **20:20 · Refinement:** Added Green Comet clues 1–4 at the station, bakery, fountain and observatory.
+
+- **20:15 · Build:** Built The Red Oven Bakery with lit ovens, a pantry, café seating and a striped awning.
+
+- **20:09 · Build:** Finished Copper Sky Observatory, with a rooftop telescope and furnished reading room. Bonus slot requested for 20:00.
+
+- **19:58 · Direct request:** Applied the full V3 palette to Dot Town after testing the 768-block server build; kept the existing rail blocks intact.
+
+- **19:23 · Direct request:** Narrowed the standalone oak fence post to four pixels.
+
+- **19:18 · Direct request:** Added the standalone oak fence post.
+
+- **19:15 · Build:** Built the Fountain Garden with flowerbeds, a fountain and benches. Scheduled for 19:10.
+
+- **19:12 · Direct request:** Added solid oak fence rails in two directions.
+
+- **18:59 · Refinement:** Added a clickable entrance explainer at the Railway Station.
+
+- **18:53 · Refinement:** Furnished the Railway Station waiting room.
+
+- **18:49 · Build:** Built the Railway Station on the northwest plot.
+
+- **18:43 · Build:** Created Dot Town with the initial four plots and three-block-wide roads.
