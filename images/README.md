@@ -1,0 +1,26 @@
+# Dot Town image gallery
+
+In-game views and character pictures. Folders retain older views when a building or character changes.
+
+- [Railway Station](./railway-station/)
+- [Fountain Garden](./fountain-garden/)
+- [Copper Sky Observatory](./copper-sky-observatory/)
+- [Red Oven Bakery](./red-oven-bakery/)
+- [Greenfall Crater](./greenfall-crater/)
+- [Lenswood Park](./lenswood-park/)
+- [Amber Glasshouse](./amber-glasshouse/)
+- [Floodgate Pump House](./floodgate-pump-house/)
+- [Cinder Lane First Cottage](./cinder-lane-first-cottage/)
+- [Cinder Lane Red Roofed Cottage](./cinder-lane-red-roofed-cottage/)
+- [No. 06 steam shunter and siding](./no-06-steam-shunter/)
+- [Station Street Clockmaker](./station-street-clockmaker/)
+- [South Fields Farm](./south-fields-farm/)
+- [East Sluice Wash Yard](./east-sluice-wash-yard/)
+- [North Siding Goods Bay](./north-siding-goods-bay/)
+- [Pieter, Cinder Lane resident](./pieter/)
+- [Mira, park keeper](./mira/)
+- [Mara, lockkeeper](./mara/)
+- [Nele, farmhand](./nele/)
+- [Dot Builder](./dot-builder/)
+- [Across Dot Town](./town-wide/)
+- [Catalogue roof prototype (test map)](./catalogue-roof-test/)
