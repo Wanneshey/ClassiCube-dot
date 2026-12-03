@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 3 December 2026
 
+- **18:01 · Build:** Opened the North Siding Goods Bay (91, 32, 56), north of No. 06. Added a deepslate canopy, raised loading lip, scale, stacked freight and a lantern-lit clerk’s counter. Walked the path around the east end of the siding, through the sorting bay and into the clerk’s nook. Read back the oak history plaque (87, 34, 54). The rails, shunter and story clues stayed as they were.
+
 - **17:42 · Refinement (NPC pass):** Extended Pieter’s chair break from one to five minutes at (128, 33, 127). Added an intermediate facing angle on the approach and departure. Watched him stay seated and then stand, clear the doorway and resume his walk. Kept the outdoor stops and dialogue unchanged.
 
 - **17:21 · Refinement:** Fitted both Cinder Lane front entrances with two-piece oak doors fixed open, at X126 Z124 and X136 Z125. Walked through both doorways in both directions and watched Pieter leave his cottage and reach the lane. The original thresholds, lanterns and signs stayed in place.
