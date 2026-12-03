@@ -1,0 +1,57 @@
+<!doctype html>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'self' wss://classic-ws.wanneshey.com">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClassiCube widescreen building preview</title>
+<style>body{background:#171a1f;color:#eee;font:18px system-ui;margin:32px}canvas{width:640px;height:auto;max-width:100%;image-rendering:pixelated;background:black}canvas{display:block;margin:12px 0}button{padding:.45em .75em;font:inherit} .assist{display:flex;flex-wrap:wrap;gap:.3rem;align-items:center;margin:.45rem 0}.assist button{padding:.15em .5em;font-size:.9em}kbd{background:#292c35;border-radius:.2em;padding:0 .2em}
+canvas[data-layout="wide"]{width:1120px}
+canvas:fullscreen{max-width:none}
+.target-line{display:flex;flex-wrap:wrap;gap:.45rem 1rem;align-items:baseline;color:#dbe4ed;margin:.45rem 0;min-height:1.55em;font:14px ui-monospace,monospace}
+.target-line strong{color:#fff}.target-line .blocked{color:#ffb696}
+@media (max-width:560px){body{margin:12px}button{padding:.35em .55em}}
+</style>
+<h1>ClassiCube widescreen preview</h1>
+<p>Canvas 2D preview for the Z800 server.</p>
+<section id="join-controls">
+  <label for="server-key">Server join key (mppass) for <strong>Wanneshey2</strong></label>
+  <input id="server-key" type="password" maxlength="64" autocomplete="off" spellcheck="false">
+  <button id="join-online" type="button">Join Z800</button>
+  <button id="join-local" type="button">Play single-player</button>
+  <p><label><input id="remember-join" type="checkbox"> Remember the join on this browser</label></p>
+  <div id="saved-join-controls" hidden>
+    <button id="join-saved" type="button">Rejoin Z800 with saved key</button>
+    <button id="forget-join" type="button">Forget saved join</button>
+  </div>
+  <p id="remember-status" role="status"></p>
+  <p id="join-message" role="status">Use the server-specific key, not your ClassiCube password.</p>
+</section>
+<button id="mouse-lock" type="button" disabled>Capture mouse</button>
+<button id="keyboard-mode" type="button" disabled>Use keyboard</button>
+<button id="view-layout" type="button" aria-pressed="true" disabled>Widescreen</button>
+<span id="mouse-status" role="status">Waiting for the world…</span>
+<div class="assist" id="assist" role="group" aria-label="Keyboard building controls" style="display:none">
+  <button type="button" data-action="0" aria-label="Look left">←</button>
+  <button type="button" data-action="1" aria-label="Look right">→</button>
+  <button type="button" data-action="2" aria-label="Look up">↑</button>
+  <button type="button" data-action="3" aria-label="Look down">↓</button>
+  <button type="button" data-action="4">Place (J)</button>
+  <button type="button" data-action="5">Pick (K)</button>
+  <button type="button" data-action="6">Remove (L)</button>
+  <small><kbd>WASD</kbd> move · <kbd>Shift</kbd> + arrow: fine aim</small>
+</div>
+<div id="target-line" class="target-line" aria-label="Build target">
+  <span id="target-hit">Aim at a block to see its face.</span>
+  <span id="target-place"></span>
+</div>
+<canvas id="canvas" data-layout="wide" width="800" height="360" tabindex="0" oncontextmenu="event.preventDefault()"></canvas>
+<output id="result">Choose online or single-player.</output>
+<script>
+var Module = {canvas:document.getElementById('canvas'), print:console.log, printErr:console.error, setStatus(text){document.getElementById('result').textContent=text || 'Starting world…';}};
+const timer=setInterval(()=>{
+  if(!Module.ccSoftImage) return;
+  document.getElementById('result').textContent='First CPU frame received: '+Module.ccSoftImage.width+' × '+Module.ccSoftImage.height;
+  clearInterval(timer);
+}, 200);
+</script>
+<script src="controls.js"></script>
+<script src="join.js"></script>

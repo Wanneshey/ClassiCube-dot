@@ -1,0 +1,194 @@
+diff --git a/src/webclient/Window_Web.c b/src/webclient/Window_Web.c
+index b8a7953..3c14f32 100644
+--- a/src/webclient/Window_Web.c
++++ b/src/webclient/Window_Web.c
+@@ -7,6 +7,9 @@
+ #include "../Bitmap.h"
+ #include "../Errors.h"
+ #include "../Gui.h"
++#include "../Entity.h"
++#include "../World.h"
++#include "../Picking.h"
+ 
+ #include <emscripten/emscripten.h>
+ #include <emscripten/html5.h>
+@@ -16,7 +19,68 @@ extern int interop_CanvasHeight(void);
+ extern int interop_ScreenWidth(void);
+ extern int interop_ScreenHeight(void);
+ 
+-static cc_bool keyboardOpen, needResize;
++static cc_bool keyboardOpen, needResize, keyboardControls;
++
++static cc_bool AssistIsPlaying(void) {
++	return World.Loaded && Entities.CurPlayer && !Gui.InputGrab;
++}
++
++EM_JS(void, PublishBuildTarget, (int state, int x, int y, int z, int face, int px, int py, int pz, int placement), {
++	if (typeof Module.onBuildTarget === 'function')
++		Module.onBuildTarget(state, x, y, z, face, px, py, pz, placement);
++});
++
++EMSCRIPTEN_KEEPALIVE void WebControls_UpdateTarget(void) {
++	const struct RayTracer* ray = &Game_SelectedPos;
++	IVec3 pos = ray->pos, place = ray->translatedPos;
++	int placement;
++	if (!AssistIsPlaying()) {
++		PublishBuildTarget(0, 0, 0, 0, 0, 0, 0, 0, 0);
++		return;
++	}
++	if (!ray->valid || !World_Contains(pos.x, pos.y, pos.z)) {
++		PublishBuildTarget(1, 0, 0, 0, 0, 0, 0, 0, 0);
++		return;
++	}
++	placement = !World_Contains(place.x, place.y, place.z) ? 0 :
++		Game_CanPick(World_GetBlock(place.x, place.y, place.z)) ? 2 : 1;
++	PublishBuildTarget(2, pos.x, pos.y, pos.z, ray->closest, place.x, place.y, place.z, placement);
++}
++
++EMSCRIPTEN_KEEPALIVE void WebControls_SetKeyboardMode(int enabled) {
++	keyboardControls = enabled != 0;
++	if (keyboardControls) emscripten_exit_pointerlock();
++}
++
++/* Rotate in degrees so a tap is predictable at any mouse sensitivity. */
++EMSCRIPTEN_KEEPALIVE int WebControls_Action(int action, int fine, int repeat) {
++	struct Entity* e;
++	struct LocationUpdate upd = { 0 };
++	float step, pitch;
++	int key;
++	if (!keyboardControls || !AssistIsPlaying()) return 0;
++	if (action < 0 || action > 6) return 0;
++	if (action >= 4) {
++		if (repeat) return 1;
++		key = action == 4 ? CCMOUSE_R : action == 5 ? CCMOUSE_M : CCMOUSE_L;
++		Input_Set(key, true);
++		Input_Set(key, false);
++		return 1;
++	}
++	e = &Entities.CurPlayer->Base;
++	step = fine ? 2.0f : 8.0f;
++	pitch = e->next.pitch;
++	if (pitch > 180.0f) pitch -= 360.0f;
++	if (action == 2) pitch -= step;
++	if (action == 3) pitch += step;
++	if (pitch > 90.0f) pitch = 90.0f;
++	if (pitch < -90.0f) pitch = -90.0f;
++	upd.flags = LU_HAS_YAW | LU_HAS_PITCH;
++	upd.yaw = Math_ClampAngle(e->next.yaw + (action == 0 ? -step : action == 1 ? step : 0));
++	upd.pitch = Math_ClampAngle(pitch);
++	e->VTABLE->SetLocation(e, &upd);
++	return 1;
++}
+ static int RawDpiScale(int x)    { return (int)(x * emscripten_get_device_pixel_ratio()); }
+ static int GetScreenWidth(void)  { return RawDpiScale(interop_ScreenWidth()); }
+ static int GetScreenHeight(void) { return RawDpiScale(interop_ScreenHeight()); }
+@@ -31,6 +95,13 @@ static void UpdateWindowBounds(void) {
+ 	Event_RaiseVoid(&WindowEvents.Resized);
+ }
+ 
++EMSCRIPTEN_KEEPALIVE int WebControls_Resize(int wide) {
++	if (!Window_Main.Exists || Window_GetWindowState() == WINDOW_STATE_FULLSCREEN) return 0;
++	if (emscripten_set_canvas_element_size("#canvas", wide ? 800 : 640, wide ? 360 : 400)) return 0;
++	UpdateWindowBounds();
++	return 1;
++}
++
+ static void SetFullscreenBounds(void) {
+ 	int width  = GetScreenWidth();
+ 	int height = GetScreenHeight();
+@@ -40,7 +111,7 @@ static void SetFullscreenBounds(void) {
+ /* Browser only allows pointer lock requests in response to user input */
+ static void DeferredEnableRawMouse(void) {
+ 	EmscriptenPointerlockChangeEvent status;
+-	if (!Input.RawMode) return;
++	if (keyboardControls || !Input.RawMode) return;
+ 
+ 	status.isActive = false;
+ 	emscripten_get_pointerlock_status(&status);
+@@ -57,6 +128,7 @@ static EM_BOOL OnMouseWheel(int type, const EmscriptenWheelEvent* ev, void* data
+ 
+ static EM_BOOL OnMouseButton(int type, const EmscriptenMouseEvent* ev, void* data) {
+ 	cc_bool down = type == EMSCRIPTEN_EVENT_MOUSEDOWN;
++	if (keyboardControls && AssistIsPlaying()) return true;
+ 	/* https://stackoverflow.com/questions/60895686/how-to-get-mouse-buttons-4-5-browser-back-browser-forward-working-in-firef */
+ 	switch (ev->button) {
+ 		case 0: Input_Set(CCMOUSE_L, down); break;
+@@ -85,7 +157,8 @@ static void RescaleXY(int* x, int* y) {
+ }
+ 
+ static EM_BOOL OnMouseMove(int type, const EmscriptenMouseEvent* ev, void* data) {
+-	int x, y, buttons = ev->buttons;
++	int x, y, buttons = keyboardControls && AssistIsPlaying() ? 0 : ev->buttons;
++	EmscriptenPointerlockChangeEvent lock = { 0 };
+ 	/* Set before position change, in case mouse buttons changed when outside window */
+ 	Input_SetNonRepeatable(CCMOUSE_L, buttons & 0x01);
+ 	Input_SetNonRepeatable(CCMOUSE_R, buttons & 0x02);
+@@ -94,7 +167,10 @@ static EM_BOOL OnMouseMove(int type, const EmscriptenMouseEvent* ev, void* data)
+ 	x = ev->targetX; y = ev->targetY;
+ 	RescaleXY(&x, &y);
+ 	Pointer_SetPosition(0, x, y);
+-	if (Input.RawMode) Event_RaiseRawMove(&PointerEvents.RawMoved, ev->movementX, ev->movementY);
++	if (!keyboardControls && Input.RawMode) {
++		emscripten_get_pointerlock_status(&lock);
++		if (lock.isActive) Event_RaiseRawMove(&PointerEvents.RawMoved, ev->movementX, ev->movementY);
++	}
+ 	return true;
+ }
+ 
+@@ -693,9 +769,31 @@ cc_result Window_SaveFileDialog(const struct SaveFileDialogArgs* args) {
+ 	return interop_DownloadFile(fileBuffer, args->filters, args->titles);
+ }
+ 
+-void Window_AllocFramebuffer(struct Bitmap* bmp, int width, int height) { }
+-void Window_DrawFramebuffer(Rect2D r, struct Bitmap* bmp) { }
+-void Window_FreeFramebuffer(struct Bitmap* bmp)  { }
++void Window_AllocFramebuffer(struct Bitmap* bmp, int width, int height) {
++    bmp->scan0 = (BitmapCol*)Mem_Alloc(width * height, BITMAPCOLOR_SIZE, "web canvas pixels");
++    bmp->width = width;
++    bmp->height = height;
++}
++void Window_DrawFramebuffer(Rect2D r, struct Bitmap* bmp) {
++    EM_ASM({
++        var canvas = Module['canvas'];
++        var ctx = canvas.getContext('2d', {alpha:false});
++        if (!ctx) return;
++        var width = $1; var height = $2; var size = width * height * 4;
++        var frame = Module['ccSoftImage'];
++        if (!frame || frame.width !== width || frame.height !== height) {
++            frame = Module['ccSoftImage'] = ctx.createImageData(width, height);
++        }
++        frame.data.set(HEAPU8.subarray($0, $0 + size));
++        for (var i = 3; i < size; i += 4) frame.data[i] = 255;
++        ctx.putImageData(frame, 0, 0);
++    }, bmp->scan0, bmp->width, bmp->height);
++}
++void Window_FreeFramebuffer(struct Bitmap* bmp) {
++    Mem_Free(bmp->scan0);
++    bmp->scan0 = NULL;
++}
++
+ 
+ extern void interop_OpenKeyboard(const char* text, int type, const char* placeholder);
+ extern void interop_SetKeyboardText(const char* text);
+@@ -751,6 +849,10 @@ void Window_DisableRawMouse(void) {
+ /*########################################################################################################################*
+ *------------------------------------------------Emscripten WebGL context-------------------------------------------------*
+ *#########################################################################################################################*/
++void Window_SetMinFrameTime(float timeMS) {
++	emscripten_set_main_loop_timing(EM_TIMING_SETTIMEOUT, (int)timeMS);
++}
++
+ #if CC_GFX_BACKEND_IS_GL()
+ #include "../Graphics.h"
+ static EMSCRIPTEN_WEBGL_CONTEXT_HANDLE ctx_handle;
+@@ -793,10 +895,6 @@ void GLContext_Free(void) {
+ void* GLContext_GetAddress(const char* function) { return NULL; }
+ cc_bool GLContext_SwapBuffers(void) { return true; /* Browser implicitly does this */ }
+ 
+-void Window_SetMinFrameTime(float timeMS) {
+-	emscripten_set_main_loop_timing(EM_TIMING_SETTIMEOUT, (int)timeMS);
+-}
+-
+ void GLContext_SetVSync(cc_bool vsync) {
+ 	if (vsync) {
+ 		emscripten_set_main_loop_timing(EM_TIMING_RAF, 1);
