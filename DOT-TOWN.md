@@ -133,7 +133,13 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-**East Bank Cottage · Built.** The most recent plan borrowed the masonry plinth and pronounced lintels from a [Deerlijk workers’ cottage](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/86489). The raised entry, lights, kitchen, sleeping nook and linen yard are complete and walk-tested. The next planning pass will choose a new project; nothing below is committed to a site until surveyed.
+**Canal End Courts · Ready to survey.** Two ordinary homes with different fronts and a shared green: build the broader **Laundry Court house** first and leave the smaller neighbor for a separate phase unless the first house is fully furnished and verified. This adds a neighborhood beyond East Bank Cottage without filling the duck pond meadow or turning the orchard into a street. The [linked workers’ houses at Stevensvennen](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/80206) suggest two details worth borrowing: dark brick accents around the openings and roof ridges that follow the street. Keep the Dot Town houses detached.
+
+- **Site and approach:** Candidate X181–196, Z163–181, south of the cottage; the earlier world export shows grass across this footprint, but survey the current map and the route from the linen yard. House A: X181–188, Z168–176 with its door facing north. Reserve X191–196, Z169–175 for House B, keeping X189–190 open; don't build over the cottage’s linen yard, towpath, existing signs, visitor routes or another build. Curve a short Dirt Path (514) spur from the existing south approach to the north doors; terminate it at the entries and carry a short side path via the gap to the small green, not through the cottage garden. If the route is occupied, survey X201–216, Z145–164 and choose only a clean connection; otherwise build only the first home or hold.
+- **Street front and section:** A has a brick-and-dark-trim front, thick pale sills, an off-center doorway, one recessed window with a planter, end chimney, a dark stepped roof, and a working open two-piece door. Keep the entrance level or use a short half-step only if the survey calls for it. B can later be a smaller rendered house with a plain lean-to, a different door and a bench, rather than a mirror copy. Use a gentle one-block full-grass rise in the rear green only where it does not interfere with the path.
+- **Rooms and little details:** Keep a two-cell aisle from the doorway. On the left, a cooking niche: flame visible from the aisle, dark hearth surround, one candle and a little plate or cake on the shelf. On the right, a low sill seat with a runner and chest for coats, with room to stand by the window. Partition off a rear sleeping nook with an actual red bed, wash bowl or shelf and a chest turned toward the foot of the bed. Finish the back wall and ceiling, hang a light under a rafter, and put the firewood and a small herb bed outside rather than adding furniture into the doorway.
+- **Palette to use (verified V3 catalogue):** 505 Mossy Stone Bricks at the damp rear plinth; 435 Cut Sandstone Slab-D for deep window sills; 417 Brick Slab-D for the red sill or decorative brick course; 260 Cobbled Deepslate for dark surrounds and full roof blocks; 316 + 318 Dark Oak Door Top-E/Bottom-E as an open pair if they place the leaf against the correct jamb (verify and use the matching direction if not); 610 Lantern-U under a beam; 392 Lime Carpet for a thin accent strip at the seat; 754 Chest-N where its latch faces the aisle (verify from inside). No stand-ins for safe, usable palette blocks.
+- **History and checks:** No numbered clue or scripted resident is needed. A single clickable oak history sign just beside the front step, proposed (183, 33, 167), can read: “Canal End Courts. The wash-yard families kept this strip of grass common. Both houses could hang sheets here after the sluice rose.” Use a north-facing readable sign with solid backing; confirm position and orientation after the survey. Walk from the cottage lane through the front door and inside, inspect the stove, door, latch, hung lantern, bed and roof seams, test the sign, then walk to the green without jumping. Save and photograph the front and an interior detail. Keep the second plot and rear green empty if Phase A needs more time.
 
 # Build queue
 
@@ -147,13 +153,18 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 4. **North Siding Goods Bay · Built.** The sorting canopy, clerk’s nook and dirt-lane approach are live.
 
-5. **Freight-to-bakery delivery loop · V2 live.** Three crates, separate drops and Els’s doorstep pickup are verified. Test the carriage’s appearance and restart recovery before any move to live.
+5. **Freight-to-bakery delivery loop · V2 live.** Three crates, separate drops and Els’s doorstep pickup are verified. The V3 LAN test copy has booted; the in-client ride and restart recovery still need verification before any move to live.
 
 6. **Railway Lending Room · Built.** The return slot, window seat and porter’s plaque are live.
 
 7. **South Fields Orchard and Orchard Rise · Built.** Keep open pasture between the trees, barn and low hills.
 8. **Lenswood Duck Pond · Built and refined.** Preserve the meadow and accessible bench path.
 9. **East Bank Cottage · Built.** Keep the lane, linen yard and nearby open land clear.
+
+**Upcoming ideas, ranked** (sites tentative):
+1. **Canal End Courts · Ready to survey.** First build the broader furnished Laundry Court house; keep the narrow neighbor and shared green as separate, unfinished phases. This adds ordinary housing, another walkable destination, and room for character later without crowding the core.
+2. **Platform cycle shelter · Ready to develop.** Useful tiny amenity with brackets, a rain roof and repair pump. Survey outside station foot traffic and freight corridors before using any site near the crossing.
+3. **South Fields field gate and stock pond · Wait.** Good landscape contrast, but keep the orchard and meadow roomy. Only pursue when a new route or grazing yard actually needs it.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
 
