@@ -126,7 +126,14 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-**Goods Bay delivery wagon · First routine is live.** Pick the next independent build from the queue. The larger freight routine is being tested separately.
+**Railway Lending Room · ready to survey.** Pick this over the South Fields orchard (leave the pasture open) or another cottage (Cinder Lane already has two). Make it a genuinely useful one-room public building, not another clue stop.
+
+- **Site:** Survey X64–74, Z94–104 near the station’s southwest side for a roughly 9×8 footprint. Build only if there is an easy connection to an existing public path, clear railway setbacks and no conflict with the observatory. Otherwise survey X112–121, Z123–132 west of Cinder Lane; keep cottage gardens and approaches intact. If neither works, defer rather than fill meadow.
+- **Street:** Brick with a pale sill, a broad reading window, and a recessed returns hatch beside (not in) the accessible entry. Put a small roof lip above the hatch and keep a two-block pedestrian lane. Leuven’s [neighbourhood book exchanges](https://www.leuven.be/boekentil) are the reference: a modest public exchange that doesn’t obstruct the footpath.
+- **Front room:** Window bench with a cushion and one low shelf for little readers. Leave an obvious aisle to tall shelves along the rear wall; break up the shelves with a returned-book stack and a lamp, not wall-to-wall copies.
+- **Lending desk:** One side counter with a ledger and sorting crate; keep the opposite side clear. Optional ordinary-history oak plaque by the return hatch: “The station porter lent the first six books. Leave one for the next reader.” No numbered trail sign or new NPC needed.
+- **Palette to use:** 417 lower brick slab for hatch canopy; 156 lower stone-brick slab for window sill; 547 spruce planks for counter; 47 Bookshelf for stock; 393 green carpet for seat cushion; 609 standing lantern on the desk; 610 hanging lantern above the back shelves; 64 Crate under the counter. Verify slab/lantern orientation and clearance in-game.
+- **Walkthrough:** Arrive from the street, read the hatch label, enter at normal walking height, reach the window seat and rear shelves, then leave without walking through furnishings. Keep the entrance, aisle and freight routes open.
 
 # Build queue
 
@@ -142,7 +149,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 5. **Freight-to-bakery delivery loop · First route live.** The next version will stack three crates, send Sofie to the bakery, station and Goods Bay in turn, and give the baker a separate doorstep pickup. This upgrade is not active in town yet.
 
-6. **Small bookshop or lending room · Develop.** Survey a public frontage away from the meadow; put the returns slot, window seat and a well-used desk before any new story.
+6. **Railway Lending Room · Ready to survey.** Survey a public frontage away from the meadow; put the returns slot, window seat and a well-used desk before any new story.
 
 7. **South Fields orchard · Later.** Reserve the open land. A few rows and a grass verge would work better than filling the pasture with another large building.
 
