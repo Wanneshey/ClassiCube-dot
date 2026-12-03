@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 3 December 2026
 
+- **17:07 · Build:** Opened the East Sluice Wash Yard beside the Floodgate Pump House (175, 32, 130). Added an open timber shelter, two stone wash tubs, a linen drying rail, hanging lanterns and a folding bench. Walked the dirt path across the footbridge and verified the flood-history plaque (173, 33, 132). Mara’s route stayed clear.
+
 - **16:39 · Direct request:** Fixed Wanneshey’s skin in the browser game by serving the unchanged ClassiCube PNG from the preview site and pointing his Z800 server skin at it. Verified the blue-and-pink model in game. His ClassiCube account skin was not changed.
 
 - **16:22 · Direct request:** Moved Pieter’s minute-long stop onto the wooden chair in his Cinder Lane cottage (128, 33, 127). He faces into the room; his street route and outdoor pauses are unchanged.
