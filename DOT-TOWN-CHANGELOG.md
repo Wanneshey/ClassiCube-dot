@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 3 December 2026
 
+- **19:02 · Build:** Built the stationary Goods Bay delivery wagon west of the North Siding Goods Bay, centered at (79, 34, 56). Added four deepslate wheels with copper hubs, a timber deck and drawbar, a hay load, an oak story sign and an open rear step. Extended the dirt lane without touching the tracks; walked the approach and read back the sign. The pale handoff marker is at (79, 31, 59). No NPC or plugin changes.
+
 - **18:40 · Refinement (NPC pass):** Drew and applied Nele’s straw hat, rolled cream sleeves, teal overalls and work boots. Verified the outfit at South Fields and observed her walking and stopping by the well; the wheat-and-well route is unchanged.
 
 - 18:38 | Refinement (NPC pass) | Pieter’s Greenfall pause now faces the crystal. Verified he stopped in the same spot, turned east toward the crystal, then followed the same route home and sat in his chair. The five-minute chair timer and all other stops were left unchanged.
