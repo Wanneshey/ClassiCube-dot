@@ -9,6 +9,7 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 - **Railway Station** (83, 32, 84): Brick station with a platform canopy, a line that curves west to the north siding, and a furnished waiting room. The town’s stories often begin with a delivery here. Look for the dispatch shelf with a ledger and cargo chest under the west end of the canopy. The waiting room has a left-luggage rack under the east window (89, 32, 84–85); click its oak tag for the collection rule.
 
 - **No. 06 and the north siding** (84, 35, 66): Green steam shunter with coupled wheels, a lit smokebox lamp, and a cab with controls and a coal bunker. Click its nameplate (85, 36, 69). Follow the rails around the west return to the station; the flush crossing is at X71–73.
+- **North Siding Goods Bay** (91, 32, 56): Follow the dirt lane around the east end of No. 06’s siding to a two-bay brick and timber shelter. Under the deepslate canopy are a raised loading lip, stacked freight and a scale to the east, and a clerk’s desk with a chest, ledger and candle to the west. Click the oak sign (87, 34, 54): “North Siding Goods Bay. When the goods train ran late, the clerk weighed flour sacks here by lantern light.” No numbered clue.
 
 - **Station Street Clockmaker** (107, 32, 68): Brick storefront east of No. 06. Look for the clock above the door, then step inside to see the repair bench, glass display and tall regulator with its copper-and-gold pendulum.
 
