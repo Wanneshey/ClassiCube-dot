@@ -4,6 +4,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Dot Town Notebook](DOT-TOWN.md)
 
+# 4 December 2026
+
+- **00:10 · Build:** Built Laundry Court house, the first home at Canal End Courts (184, 32, 172). Connected the East Bank footpath to a level open doorway and added the window seat, lit hearth, timber-partitioned sleeping nook, and a rear bench and herb bed. Walked through the door, checked the hearth and chests from the aisle and read the history plaque (184, 33, 167). Saved Backup 17. The second plot stays open. [Photos](images/laundry-court-house). Took 7m 12s (00:02:53–00:10:05 CET).
+
 # 3 December 2026
 
 - **23:28 · Refinement:** Rounded the Lenswood Duck Pond banks and recessed a small southwest cove. Added reeds, ferns, sand and gravel. Rechecked the still water, sign and path to the bench; Backup 15. Took 2m 30s (23:26:52–23:29:22 CET).
