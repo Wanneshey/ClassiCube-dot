@@ -25,6 +25,7 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 - **Amber Glasshouse** (156, 33, 109): Copper-framed glass roof, irrigated wheat and flower beds, hanging lanterns, and a potting bench. Its south entrance is where the Amber Trail starts.
 
 - **Floodgate Pump House** (154, 32, 132): Brick pump room, copper pipework, a red flood mark on the south wall, and a footbridge to the east sluice. Start at the north entrance (157, 33, 125). Inside, the west wall has a tool shelf and clickable sluice gauge (149, 34, 132), separate from the Amber Trail clue.
+- **East Sluice Wash Yard** (175, 32, 130): Walk east over the pump house footbridge to an open timber shelter with two stone tubs, a linen rail, a folding bench and hanging lanterns. Click the oak plaque (173, 33, 132): “East Sluice Wash Yard. After the flood, neighbours washed silt from their blankets here.” Mara still uses the towpath.
 
 - **Cinder Lane cottage** (126, 33, 126): A small brick worker’s home south of Greenfall. Climb the raised stone stoop past the patch of flood repairs; inside are timber beams, a stove and cake counter, a bench, a red bed, and a candle by the back window. Click the oak plaque to the side of the door to learn why the step is raised.
 
@@ -118,9 +119,11 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 - **Cinder Lane:** Keep the cottages on the street edge. Leave visible grass and yard space behind them rather than fitting a third building into the gap.
 
-# Next build plan
+# Latest build plan
 
-**Next build: East Sluice Wash Yard.** Give the canal a useful everyday stop without taking over the towpath. Survey X167–177, Z126–134 east of the Pump House for an approximately 11×9-block yard. These are survey bounds, not a cleared site. Leave an uninterrupted two-block walking lane, a clear gap from existing builds, and untouched access to Mara’s patrol, the footbridge and pump clue. If any of those overlap, survey another dry towpath frontage; if none fits, use the separate freight platform site survey instead of filling the field.
+**Completed: East Sluice Wash Yard.** The original survey plan is kept below; see Around town for what went live.
+
+**Survey brief.** Give the canal a useful everyday stop without taking over the towpath. Survey X167–177, Z126–134 east of the Pump House for an approximately 11×9-block yard. These are survey bounds, not a cleared site. Leave an uninterrupted two-block walking lane, a clear gap from existing builds, and untouched access to Mara’s patrol, the footbridge and pump clue. If any of those overlap, survey another dry towpath frontage; if none fits, use the separate freight platform site survey instead of filling the field.
 
 **Layout and details.** Borrow the shallow stone basin and low edge wall from the [Moha public washhouse in the Burdinale–Mehaigne heritage guide](https://reseauwallonpac.be/sites/default/files/3240_Petit%20patrimoine%20au%20Pays%20Burdinale-Mehaigne.%20Guide%20pratique.pdf#page=31). Use two recessed tubs in a short rack, one for washing and one for rinsing, with a lowered dry stone strip that reads as a drain. Do not connect flowing water to the canal. Cover just the sorting bench and basket shelf with an open-sided timber shelter; leave the drying rail and a strip of grass open to the sky. From the path, visitors should be able to see the water and folded cloth before stepping inside. Add a plain oak history plaque if there is a good mount: “After the flood, neighbours washed the silt from their blankets here. The pump keeper kept the rinse tub full.” This is local history, not a numbered clue. A washer NPC can wait for an optional NPC pass.
 
@@ -132,7 +135,7 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
 
-1. **East Sluice Wash Yard · Ready to survey.** Start with one yard, preserve the towpath and defer a second yard or a washer NPC.
+1. **East Sluice Wash Yard · Built.** The shelter, tubs, drying rail and plaque are live. Leave the towpath open; a second yard or washer NPC can wait.
 
 2. **South Fields Farm · Built.** Barn, lane, well, wheat rows, and Nele’s route are live. Keep the pasture open; a kitchen wing or orchard can wait.
 
