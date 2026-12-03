@@ -2,7 +2,7 @@
 
 Dot Town is a walkable ClassiCube city built one place at a time. This notebook is the map, the story guide, and the place to leave ideas for what comes next. Everything in **Around town** and **Story trails** is already in the world; the ideas below aren’t built yet. Start with `/goto dot-town` and follow the cobblestone streets.
 
-[Dot Town Changelog](https://chatgpt.com/space/page_a3154d6f851c81a487bcc0e094503151) lists when each change went live and what prompted it.
+[Dot Town Changelog](DOT-TOWN-CHANGELOG.md) lists when each change went live and what prompted it.
 
 # Around town
 
@@ -31,6 +31,12 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 - **Cinder Lane’s red-roofed cottage** (138, 33, 130): The second house, on a pale masonry base beside the first. Look for the window box and raised stoop. The candlelit table, aisle-facing furnace and red bed lead through to a small fenced garden on a dirt path. The passage between the houses stays open.
 
 # People
+
+- **Pieter, Cinder Lane resident:** Circles the Red Oven block, stops by the fountain and Greenfall, then sits for about a minute by the bookshelf at home (126, 33, 129). No numbered clue.
+
+- **Nele, farmhand:** Walks between the wheat rows and the well at South Fields Farm, with pauses at both. No numbered clue.
+
+Mira and Mara have custom skins.
 
 - **Mira, park keeper** (140, 32, 93): A stationary character by the Lenswood bridge. She planted three trees, one for the Green Comet and two for wishes it missed. She also sketched the green ripples in the pond; look for her map desk just east of the bridge.
 
@@ -66,7 +72,7 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 3. **Floodgate Pump House (150, 33, 130):** Crate 04 jammed the east sluice before the gate could shut. Click the oak sign on the cartography table.
 
-All seven Green Comet stops use numbered jade signs. The first two Amber stops use numbered amber signs; stop 3 is on oak. Violet’s four clues are all on plain oak plaques, with the stop number in the text.
+All seven Green Comet stops use numbered jade signs. The first two Amber stops use numbered amber signs; stop 3 is on oak. All four Violet clues now use numbered purple plaques at their original locations.
 
 ## The Violet Trail
 
@@ -79,6 +85,8 @@ All seven Green Comet stops use numbered jade signs. The first two Amber stops u
 4. **Clockmaker’s repair cupboard (106, 34, 63):** Under the violet wrapper is a repaired pocket watch. It read 08:03 on arrival. Hold it for the next train.
 
 # Town history signs
+
+- **South Fields Farm (133, 34, 150):** “After the flood, the first dry grain was stacked in this barn. The Red Oven bought the first sacks.”
 
 Dot Town grew up around the railway and learned to live with the river. All the plain oak plaques below are installed and read back in game. The numbered story clues were left unchanged.
 
@@ -102,31 +110,27 @@ Dot Town grew up around the railway and learned to live with the river. All the 
 
 # Open space plan
 
-Keep some land open on purpose. The road grid should connect neighborhoods without turning every empty plot into a building site. Lenswood has a starter path; the south fields are still unbuilt.
+Keep some land open on purpose. The road grid should connect neighborhoods without turning every empty plot into a building site. Lenswood has a starter path, and the land around South Fields Farm stays mostly open.
 
 - **Lenswood meadow:** A short dirt path now leads north from the park road at X143–144, Z70, then bends toward X146, Z59. Most of the candidate meadow (X122–166, Z49–70) stays open. The park already has a pond and bridge; only add a second small pond if it improves the walk.
 
-- **South fields:** Check the land beyond the Pump House and Cinder Lane (X122–166, Z146–183) for a farm on the edge of town. Put a modest barn or farmhouse at one side, with most of the land left for growing, pasture, and field margins. Use one farm track rather than running the street grid through it. Keep the existing canal and footbridge approaches clear.
+- **South fields:** The barn sits at X127–145, Z151–159, with a well and three wheat rows. Keep the remaining land as pasture and field margins. The farm track from Cinder Lane stops at the barn and leaves the canal and footbridge approaches clear.
 
 - **Cinder Lane:** Keep the cottages on the street edge. Leave visible grass and yard space behind them rather than fitting a third building into the gap.
 
 # Next build plan
 
-**Next build: South Fields Farm.** Survey X122–166, Z146–183. Look for a dry, level site toward the northwest edge, with a possible first footprint at X127–145, Z151–159. Leave most of the survey area as open pasture or cropland, including an unbuilt margin along the field and the canal approach. Use one narrow dirt farm track from Cinder Lane. If the first site crosses water, paths, or existing work, look for a dry site farther west or move the wash yard up the queue; don’t force the footprint or resize the map.
-
-**Barn and yard.** Adapt [Bokrijk’s Helchteren longhouse](https://bokrijk.be/nl/collectie/onroerend-erfgoed/gebouwen/41-1-langgevelhoeve-helchteren/): use one long roof with distinct work bays and put the well off to one side of the farmyard. Try dark oak framing, pale infill, a low brick skirt, and a simple stepped roof in muted brown. From the wide cart door, keep the center aisle clear. Put a feed trough and low rail in one bay, and a raised hay shelf, sacks, sorting bench, seed chest, and hanging lantern in the other. Outside, leave room to turn a cart and add one short fence line with correct end and corner pieces, not a perimeter wall. Try a small patch of worked rows alongside several times as much grass.
-
-**Walkthrough and phases.** In the first pass, finish the barn, approach, and its immediate working yard before extending any fields. Walk from Cinder Lane through the cart door and check both bays at eye level. Verify the canal route stays open and take an exterior and interior photo. A plain oak history plaque is enough: “After the flood, the first dry grain was stacked in this barn. The Red Oven bought the first sacks.” Save a kitchen wing, orchard, and any farmhand NPC for later. No numbered clue needed.
+**Next candidate: Canal wash yard.** Survey a free stretch of towpath before committing. Start with one modest working yard, two wash tubs, a drain, a drying rail, a folding bench, and space to carry baskets. Keep the towpath continuous and the canal approach open. Palette to verify on-site: Dirt Path 514, smooth stone 383 for troughs, spruce 547 for the bench, hanging lantern 610, and chest 754 for baskets. A second yard can wait.
 
 # Build queue
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
 
-1. **South Fields Farm · Ready to survey.** An everyday working farm gives the town a believable food supply and the south edge room to breathe. Build the barn and lane first. Leave pasture, a kitchen wing, and an orchard for later phases.
+1. **Canal wash yard · Next to survey.** Start with one yard and keep the towpath open.
 
-2. **Canal laundries · Fallback.** Two small wash yards with tubs, drying rails, folding benches, and a short towpath. An ambient resident could walk there without a story role. Survey an unbuilt stretch before committing.
+2. **South Fields Farm · Built.** Barn, lane, well, wheat rows, and Nele’s route are live. Keep the pasture open; a kitchen wing or orchard can wait.
 
-3. **Cinder Lane and Station Street Clockmaker · Finished.** Both homes are built, and the Clockmaker and its four-stop Violet Trail are playable. Keep the cottage yards open. Numbered violet textures remain a separate future upgrade, not a dependency for playing the trail.
+3. **Cinder Lane and Station Street Clockmaker · Finished.** Both homes are built, and the Clockmaker and its four-stop Violet Trail are playable. Keep the cottage yards open. Numbered Violet signs are live.
 
 4. **Freight platform and wagon · Later.** No. 06 and the link to the station are finished. Survey separate space for a loading bay, handcart, scale and covered crate stack before adding a wagon or committing to an Amber Trail ending.
 
