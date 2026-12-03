@@ -6,6 +6,7 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 # Around town
 
+- **Railway Lending Room** (69, 32, 102): On the west side of the cobblestone street southwest of the station. Look for the sheltered timber returns hatch, staggered shelves, green window cushion and lantern-lit lending desk. Click the oak plaque (70, 34, 104): “The station porter lent the first six books. Leave one for the next reader.” [Photos](images/railway-lending-room).
 - **Railway Station** (83, 32, 84): Brick station with a platform canopy, a line that curves west to the north siding, and a furnished waiting room. The town’s stories often begin with a delivery here. Look for the dispatch shelf with a ledger and cargo chest under the west end of the canopy. The waiting room has a left-luggage rack under the east window (89, 32, 84–85); click its oak tag for the collection rule.
 
 - **No. 06 and the north siding** (84, 35, 66): Green steam shunter with coupled wheels, a lit smokebox lamp, and a cab with controls and a coal bunker. Click its nameplate (85, 36, 69). Follow the rails around the west return to the station; the flush crossing is at X71–73.
