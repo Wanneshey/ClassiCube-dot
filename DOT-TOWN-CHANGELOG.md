@@ -6,6 +6,7 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 3 December 2026
 
+- **19:42 · Direct request:** Verified the first unassisted flour delivery in Dot Town. Tuur unloaded a crate, Sofie took it to the Red Oven, the receiving bench and pantry props appeared and cleared, and Sofie returned to the wagon. The separate multi-stop upgrade is not active yet.
 - **19:02 · Build:** Built the stationary Goods Bay delivery wagon west of the North Siding Goods Bay, centered at (79, 34, 56). Added four deepslate wheels with copper hubs, a timber deck and drawbar, a hay load, an oak story sign and an open rear step. Extended the dirt lane without touching the tracks; walked the approach and read back the sign. The pale handoff marker is at (79, 31, 59). No NPC or plugin changes.
 
 - **18:40 · Refinement (NPC pass):** Drew and applied Nele’s straw hat, rolled cream sleeves, teal overalls and work boots. Verified the outfit at South Fields and observed her walking and stopping by the well; the wheat-and-well route is unchanged.
