@@ -1,0 +1,75 @@
+name: Deploy ClassiCube preview
+
+on:
+  push:
+    branches: [renderer-test]
+    paths:
+      - 'preview-site/**'
+      - '.github/workflows/classicube-preview.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: classi-renderer-test
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/renderer-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: classi-preview
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Validate the complete preview directory
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in index.html controls.js join.js ClassiCube.js ClassiCube.wasm static/default.zip dot-town-weathered-copper-and-story-signs.zip; do
+            test -s "preview-site/$file" || { echo "Missing required asset: $file" >&2; exit 1; }
+          done
+          test -z "$(find preview-site \( -type l -o -name '.git' -o -name '.env*' -o -name '.dev.vars*' -o -iname '*.pem' -o -iname '*.key' \) -print -quit)" || {
+            echo 'Refusing to publish symlinks or potential private files.' >&2; exit 1;
+          }
+
+      - name: Confirm renderer-test is not the production branch
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          : "${CLOUDFLARE_API_TOKEN:?Set the classi-preview environment secret}"
+          [[ "${CLOUDFLARE_ACCOUNT_ID:-}" =~ ^[[:xdigit:]]{32}$ ]] || { echo 'Missing or invalid account ID.' >&2; exit 1; }
+          curl -fsS --max-time 20 -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/classicube-dot" |
+            jq -e '.success == true and .result.name == "classicube-dot" and (.result.production_branch | type == "string" and length > 0 and . != "renderer-test")' >/dev/null
+
+      - name: Deploy only the preview with Wrangler
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy preview-site --project-name=classicube-dot --branch=renderer-test
+
+      - name: Verify the stable preview serves the committed assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          tmp=$(mktemp)
+          trap 'rm -f "$tmp"' EXIT
+          for path in preview-site/index.html preview-site/join.js preview-site/controls.js preview-site/ClassiCube.wasm preview-site/static/default.zip preview-site/dot-town-weathered-copper-and-story-signs.zip preview-site/static/*.png; do
+            rel=${path#preview-site/}
+            [[ "$rel" != index.html ]] || rel=''
+            ok=false
+            for attempt in 1 2 3 4 5; do
+              if curl -fsS --max-time 15 -o "$tmp" "https://renderer-test.classicube-dot.pages.dev/$rel" && cmp -s "$tmp" "$path"; then ok=true; break; fi
+              [[ "$attempt" == 5 ]] || sleep 5
+            done
+            [[ "$ok" == true ]] || { echo "Preview asset verification failed: $path" >&2; exit 1; }
+          done
