@@ -6,6 +6,8 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 ## Building palette
 
+[Browse the block catalog by category](DOT-TOWN-BLOCK-CATALOG.md) for block IDs, materials and placement variants.
+
 Use vanilla wood going forward; the existing dyed planks are preserved for old builds. All 13 vanilla plank textures are on Dot Town: oak (5), dark oak (261), spruce through pale oak (547–556), and poplar (68). Full-height non-colliding legacy doors are spruce (66), birch (67), oak (601), iron (602), and dark oak (603). Other Minecraft doors are not installed. Leather Boots (69) are a placeable, non-colliding decorative sprite using the vanilla 26.3 item art. The two Iron Axe variants share an identical atlas tile. The active Dot Town level pack is [Polished Deepslate](https://renderer-test.classicube-dot.pages.dev/dot-town-polished-deepslate.zip). It preserves the logs, trapdoors, and Leather Boots.
 
 **Deepslate:** Polished Deepslate is ID 259 (atlas tile 256), and vanilla Deepslate Bricks are ID 703 (tile 257). Both are full blocks. Cobbled Deepslate ID 260 remains unchanged. [Comparison](images/palette-updates/2026-12-04-polished-deepslate.jpg).
