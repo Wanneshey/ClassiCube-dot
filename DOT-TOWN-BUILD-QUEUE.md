@@ -58,7 +58,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 1. **Closed-looking doors for homes.** Survey fixed-open residential doorways and swap only the ones with a matching two-high legacy walk-through variant. Preserve clear passage, lintels and any public entrance designed to be open.
 2. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
 
-- **Lenswood Park replacement · Active (first priority).** Start with the north/east loop and open meadow on surveyed land. Rebuild the old park in sections only after a fresh backup and separate message inventory; then finish the pond edge, keeper’s desk, planting and seating. Keep spawn routes, the Greenfall connection and the separate Duck Pond intact. [Phased brief](DOT-TOWN.md#lenswood-park-replacement--active-4-december).
+- **Lenswood Park replacement · Phase 1 built (B#004), Phase 2 next.** North meadow circuit, grassy shoulders, bench and marker live. First preserve a dry south approach while preparing Mira’s new desk; move Jade #7 and the history plaque only with an exact copy tested before loss of access. The old core, through roads and separate Duck Pond are intact. [Phased brief](DOT-TOWN.md#lenswood-park-replacement--active-4-december).
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Leave the open end of Lenswood’s footpath as grass; keep any seating to an existing path bend. Consider an ambient walker where there is a clear, safe route.
 

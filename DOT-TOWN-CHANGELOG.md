@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **17:15 · Build · B#004:** Built Lenswood Park’s first replacement phase: open north meadow, broad walking loop, two low grassy rises, an oak, planted pockets, an East Rise lantern bench and clickable junction plaque. Walk-tested links to the existing street; the old core, clues, Mira and separate Duck Pond were left in place. Backup 121 (pre-build 120). Took 9m 44s (17:05:23–17:15:07 CET). [Overview](images/buildings/lenswood-park/2026-12-04-B004-meadow-overview.jpg) · [Seat](images/buildings/lenswood-park/2026-12-04-B004-east-rise.jpg) · [Path](images/buildings/lenswood-park/2026-12-04-B004-path-and-hills.jpg).
+
 - **16:42 · N#003 · Refinement (NPC pass):** Added Ine behind the Bridge Market Hall candle counter in a hand-drawn violet coat and ochre apron. Verified her skin, stall dialogue and clickable credited plaque. Public aisle remains clear. Backup 117. [Portrait](images/npcs/ine/2026-12-04-N003-ine-bridge-market.jpg).
 
 - **16:21 · Refinement · R#004:** Set up the East River Watermill sifting bench, hand tool, flour tray, twine and pallet of sacks under the north window. Walked the north entry and central aisle, checked the west loading door and clicked the credited plaque at (218, 35, 199). Backup 115 (pre-refinement 114). Took 1m 52s (16:19:20–16:21:11 CET). [Photo](images/buildings/east-river-watermill/2026-12-04-R004-working-floor.jpg).
