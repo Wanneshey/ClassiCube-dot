@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **19:22 · Refinement · R#007:** Fitted an oak after-hours boot drop-off bench and a leather crate on a small stone footing beneath the South Street Cobbler canopy at (104, 32, 124). The original flood-and-boots plaque was click-tested; the doorway was walked both ways and the lane is unchanged. Backup 133 (pre-refinement 132). Took 1m 38s (19:20:52–19:22:30 CET). [Photo](images/buildings/south-street-cobbler/2026-12-04-R007-boot-dropoff.jpg).
+
 - **19:10 · Build · B#006:** Replaced Lenswood’s old east mound with two low grassy shelves, a young oak and a short dirt turnout to a lantern bench at (158, 32, 87). Rechecked the outline at walking height, softened the terrace corners, walked both directions and into the keeper’s nook, and clicked the original sledding plaque and Jade #7. The south oak, Mira, the road, the pond and the bridge are untouched. Backup 131 (pre-build 130). Took 7m 20s (19:03:10–19:10:30 CET). [Overview](images/buildings/lenswood-park/2026-12-04-B006-east-bank-overview.jpg) · [Approach](images/buildings/lenswood-park/2026-12-04-B006-east-walk-approach.jpg) · [Seat](images/buildings/lenswood-park/2026-12-04-B006-bridge-view-seat.jpg).
 
 - **18:25 · Refinement · R#006:** At the South Street Schoolroom, added a clickable railway-timetable sum to the blackboard (86, 34, 132) and a supported wooden pointer alongside it. Click-tested the lesson and walked the main aisle and doorway; unchanged history plaque and Lien’s route. Backup 129 (pre-refinement 128). Took 2m 59s (18:22:23–18:25:22 CET). [Classroom photo](images/buildings/south-street-schoolroom/2026-12-04-R006-railway-lesson.jpg).
