@@ -143,6 +143,18 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## Orchard Apiary and Wax Shed · ready to survey for 06:00 CET
+
+Give South Fields a small working place visitors can explore, not another house. Pick the apiary over a station repair shop (too close in purpose to the new cycle shelter) or a riverside picnic shelter (the bank already has seats and needs open space). A village print room is a stronger second option later, in a different neighborhood.
+
+- **Site and approach:** Survey X106–116, Z138–145 with the proposed gate near (115, 32, 145). The older map shows open ground here; check all corners and the live path at (119, 31, 145). If both are clear, use a short grass-only Dirt Path link across X116–118 at Z145, and leave the orchard’s tree rows, farm, existing paths and pasture untouched. Do not pave a shortcut through trees. Keep the final roof and fence two blocks clear of other work; if the full site is crowded, try a compact X106–114, Z139–145 version and connect only if the existing path can still be reached without intrusion. If neither works, defer rather than forcing it into the farm.
+- **Yard and silhouette:** Put an open-front wax shed along the north edge (roughly X106–111, Z138–141) facing south over a small sunny yard. Use stone footings, spruce beams, and a shallow brick roof with a solid core under any slab edge. A short low grass shoulder behind one west corner can seat the site into the landscape if native ground permits; avoid a rectangular berm or adding steps to the gate. Short low fence returns, not a closed timber box. Use matching corners and end posts. Leave at least two blocks clear along the primary walk, with planting in uneven patches at the edges rather than fencing off the meadow.
+- **Under cover:** On the back wall place a two- or three-block sorting bench with a visible honeycomb sample, a single candle/wax block on the dry end, a crate and storage shelf at the other. Put the framed work and lantern on solid support; keep the short visitor aisle uncluttered. In the yard, set two separate bee nests on timber stands, entrances facing the open light and visible from the path; off-center flower clusters and a shallow stone water dish are optional if they do not squeeze the walkway. Let the nests look like hives or skep stands with small overhanging caps, without claiming functional bees or honey production.
+- **Palette to use (verified V3 plus stock):** 682 Bee Nest with Honey-S and 681 Bee Nest-S for contrasting stands; 679 Honeycomb Block as the wax bench sample; 547 Spruce Planks for bench and stands; 417 Brick Slab-D for supported shallow eaves; 65 Stone Brick for damp-proof feet; 610 Lantern-U under a solid beam; 514 Dirt Path for the short link. Check the real entrance face from the yard and choose the matching verified orientation if south is wrong. Use a wall plaque only with sound backing.
+- **History, not an adventure clue:** At a visually clear gate-side post, an optional plain plaque can read: “Orchard Apiary. The orchard keeper set the first nests here, just past the rows. The wax went to the station porter for his candles.” No NPC or route changes in this run.
+- **Acceptance:** Walk the existing path to the bench and back with flight off. Check the two distinct hive faces, the hanging light and the wax sample from player height, the open orchard sightline, at least two blocks clear of neighboring work, and roof support. Click the plaque if installed; save and photograph yard and bench. Prioritize a complete walkable yard and shed over props; record a safe checkpoint if the work needs a later pass.
+
+
 ## Platform Cycle Shelter · completed 05:05 CET
 
 Built on the proposed site, with walkable street access and a tested history plaque. Backup 36. Design brief retained below.
@@ -233,10 +245,13 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 13. **Willow Court House and workshop path · Built.** The dirt path reaches the drying rack and reed crate without paving the bank. Jef has his own entry under residents.
 
+14. **Platform Cycle Shelter · Built.** Three stands, repair pump and a walk-tested street spur are live.
+
 **Upcoming ideas, ranked** (sites tentative):
-1. **Platform Cycle Shelter · Ready to survey.** A town-side canopy with iron stands and a sheltered repair pump, east-facing toward the road instead of spilling onto the tracks.
-2. **Longer west-bank walk · Develop later.** The workshop access is already built. Wait for a second destination, keep the river verge grassy, and preserve the east-bank overlook.
-3. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
+1. **Orchard Apiary and Wax Shed · Ready to survey.** A small, open work yard linked from the farm path, with hive stands and a visible sorting bench.
+2. **Village Print Room · Develop later.** A quiet trade beyond the station stretch; first find room for a press counter and drying rack, then choose a credible front on an existing path.
+3. **Longer west-bank walk · Develop later.** The workshop access is built. Wait for a second destination; keep the river verge grassy and preserve the east-bank overlook.
+4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
 
