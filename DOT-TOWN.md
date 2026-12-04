@@ -145,6 +145,18 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## Village Print Room · ready to survey for the 07:00 build
+
+A brick shop where people can pick up market notices and railway timetables, and see how they were printed. This is a more useful street destination than another station service shelter, and leaves the East River and South Fields open. The longer west-bank walk can wait until there is another destination; a stock pond still has no clear purpose. Antwerp’s [Plantin-Moretus workshop](https://whc.unesco.org/en/list/1185/) separates typesetting and press work; borrow that readable workflow at village scale, not the mansion's footprint.
+
+- **Site to survey:** Walls X59–68, Z112–120, around (64, 32, 116); roof no farther than X58–69, Z111–121. The older map shows grass and the cobblestone street at X71–73; verify the live footprint, low terrain and gaps from the Lending Room first. Put the east-facing entrance at (68, 32, 116), with a short grass-only Dirt Path link across X69–70 at Z116. If only one corner conflicts, shrink toward X61–68, Z113–119 and keep the same east approach. If the street or the minimum separation is blocked, defer rather than flatten a rise or touch the existing building.
+- **Street front and trim:** Warm brick front, cut-sandstone sill under a broad low display window, spruce lintel, and an open oak door set one block back visually under the eave. Choose a low dark roof with stepped gable ends and a solid block core so there is no split or daylight gap. A stone-brick base and small patch of hard standing at the threshold are enough; leave the rear verge grassy. Keep at least two blocks clear from the nearest unrelated build and leave the street as it is.
+- **Front counter:** Put a counter under the east window with a single white proof sheet and a closed order chest beneath one end, opening toward the customer. Turn the cartography table face toward the visitor aisle as the layout bench, and group drawers or dark squares beside it as a type case. Keep the two-block-wide center aisle and door swing clear. Light the countertop with a sitting lantern, not a hanging model perched on it.
+- **Press room:** Against the west wall, set a 2–3-block timber frame around a dark press bed with one pale paper sheet, a short vertical iron ram under a solid top beam, and a side handle that reads as part of the press, not another furnace. Put two separated sample sheets on a three-block drying shelf on the rear wall, with a crate below the dry end. Hang one lantern from a solid rafter outside the walk lane. A partly-used shelf looks better than an every-slot display.
+- **Palette to use (V3):** 507 Cut Sandstone for the window sill; 547 Spruce Planks for press frame and shelves; 437 Cobbled Deepslate Slab-D for supported eaves; 671 Cartography Table for layout; 566 Iron Bars Post for the press ram; 384 White Carpet for paper on solid supports; 609 Lantern-D for the counter; 610 Lantern-U for the work area. Check the door pair and plaque facing against the actual backing. Use the genuine trim and furnishings rather than substituting wool.
+- **Local history, not a trail:** One plain oak plaque on verified backing by the entrance: “Village Print Room. The first copies were timetables. Someone always pencilled the new departure time onto the window proof.” No new NPC or puzzle in this pass.
+- **Acceptance:** Walk from the street into the doorway, round the press and back with flight off. Verify the roof seam, hanging light, door and clear center aisle. Check it reads as printing from both sidewalk and room, click the plaque, save, and photograph both views. If craft needs a second pass, get the shell, approach and one safe complete working corner in first; checkpoint only verified work.
+
 ## Orchard Apiary and Wax Shed · completed 06:04 CET
 
 Built on the surveyed site, with a walk-tested farm-path spur and a verified history plaque. Backup 41. Design brief retained below.
@@ -251,11 +263,12 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 14. **Platform Cycle Shelter · Built.** Three stands, repair pump and a walk-tested street spur are live.
 
+15. **Orchard Apiary and Wax Shed · Built.** Two capped nests, wax bench and clickable history plaque are live. The farm-path spur is walkable.
+
 **Upcoming ideas, ranked** (sites tentative):
-1. **Orchard Apiary and Wax Shed · Ready to survey.** A small, open work yard linked from the farm path, with hive stands and a visible sorting bench.
-2. **Village Print Room · Develop later.** A quiet trade beyond the station stretch; first find room for a press counter and drying rack, then choose a credible front on an existing path.
-3. **Longer west-bank walk · Develop later.** The workshop access is built. Wait for a second destination; keep the river verge grassy and preserve the east-bank overlook.
-4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
+1. **Village Print Room · Ready to survey.** West of the cobblestone street, south of the Lending Room. A front proof counter, press and drying rack.
+2. **Longer west-bank walk · Develop later.** The workshop access is built. Wait for a second destination; keep the river verge grassy and preserve the east-bank overlook.
+3. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
 
