@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **05:25 · Refinement:** Added a charcoal-and-teal runner to the Railway Lending Room (69, 32, 102) and a framed Creeper painting above the shelf lantern (63, 34, 102). Walked from the entrance to the shelves and back out to the street with flight off. The furnishings, plaque and book return are unchanged. Backup 38 (pre-pass Backup 37). [Photo](images/railway-lending-room/2026-12-04-lending-room-runner.jpg). Took 3m 31s (05:22:27–05:25:59 CET).
+
 - **05:05 · Build:** Built the Platform Cycle Shelter (64, 32, 89) across from Railway Station. The timber and brick canopy has three iron stands, marked bays, two hanging lights, a copper-footed repair pump, a tool shelf and a gravel roof drain. Walked both directions via the street spur, checked headroom and clicked the oak plaque (64, 33, 92). No rail, road or NPC edits. Backup 36 (pre-build Backup 35). [Photos](images/platform-cycle-shelter). Took 6m 57s (04:58:16–05:05:12 CET).
 
 - **04:35 · Refinement (NPC pass):** Added Jef just off Willow Court’s drying-rack path at (215, 32, 147). Verified his original leather-apron skin and basket-mending click text in game. His position is stationary; no scripts, clue changes or freight edits. Backup 34. [Portrait](images/jef/2026-12-04-jef-at-willow-court.jpg).
