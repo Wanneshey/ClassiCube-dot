@@ -4,9 +4,11 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-- **Mining prop at South Bank.** Consider inert decorative TNT crates as mine set dressing, without changing physics or obstructing any route. Not yet accepted.
+No undecided suggestions.
 
 ## Will do
+
+- **Mining prop at South Bank.** A small inert crate display beside the winch supplies fits as set dressing. Check there is room off the carrying lane before placing it; no active TNT or physics changes. Not yet built.
 
 1. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
 
