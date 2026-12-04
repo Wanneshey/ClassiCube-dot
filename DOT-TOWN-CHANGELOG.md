@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **08:28 · Refinement:** Added a waist-high spruce linen shelf with a white cloth at (185, 32, 175) and a framed Creeper painting over the Laundry Court bed (182, 34, 175). Walked the original bedside rug and aisle in both directions with flight off. Backup 53 (pre-pass Backup 52). [Photo](images/laundry-court-house/2026-12-04-laundry-court-linen-shelf.jpg). Took 3m 39s (08:25:03–08:28:43 CET).
+
 - **08:06 · Build:** Built Willow Landing and Oar Shed (216, 32, 180) south of the west footbridge approach. A timber shelter covers a bench, spare oars, a rope and a lantern; a flush spruce deck stops at a short rail beside the original sand and reeds. Walked the new dirt spur and deck both ways, tested the history plaque (218, 34, 176), and checked the unchanged still water. Backup 50 (pre-build Backup 49). [Photos](images/willow-landing-and-oar-shed). Took 5m 40s (08:01:18–08:06:58 CET).
 
 - **07:25 · Refinement:** Added an ink pad, paper, shelf support and an oak market-day proof (66, 34, 113) at the Village Print Room’s typesetting counter. Clicked it to verify the print order for the station and Red Oven Bakery, then walked from the street into the aisle and back with flight off. The approach and original history sign stayed unchanged. Backup 48. [Photo](images/village-print-room/2026-12-04-village-print-room-market-proof.jpg). Took 2m 17s (07:22:54–07:25:11 CET).
