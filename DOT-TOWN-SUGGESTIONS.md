@@ -4,7 +4,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-- No suggestions awaiting a decision at this check.
+- **Bridge Market Hall NPCs.** Consider adding vendors or other townspeople without blocking the public aisle.
 
 ## Will do
 
