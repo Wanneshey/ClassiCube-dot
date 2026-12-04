@@ -4,7 +4,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-No undecided suggestions.
+- **Mining prop at South Bank.** Consider inert decorative TNT crates as mine set dressing, without changing physics or obstructing any route. Not yet accepted.
 
 ## Will do
 
