@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **04:05 · Build:** Built Willow Court House (214, 32, 155) at the west approach to the East River Footbridge, with a hipped roof, sandstone window trim, a sheltered entrance and furnishings. The basket-mending bench has a river view, cane crate and rope; a drying rack stands out back. Verified the lit stove, north-facing bed, clear aisle and flood-season plaque (212, 34, 160). The bank remains open. Backup 30 (pre-build Backup 29). [Photos](images/willow-court-house). Took 8m 4s (03:57:36–04:05:40 CET).
+
 - **03:38 · Refinement (NPC pass):** Added Ida, the stationary night-watch keeper beside the Copper Sky Observatory chart desk (87, 33, 103). Drew and deployed a Classic skin with a navy coat, teal scarf and star badge, verified it on her in-game, and read back her four-star dialogue. Numbered clues and existing NPC routes were unchanged. Saved Backup 28. [Portrait](images/ida/2026-12-04-ida-observatory.jpg).
 
 - **03:18 · Refinement:** Added a narrow dirt walk north from the footbridge’s east path to a stone overlook (235, 32, 151) beside River Window House. Used a short oak rail with matching ends and added low ferns and reeds; the open bank, house and plaque were preserved. Walked both directions and saved Backup 27. [Photo](images/east-river/2026-12-04-east-river-bank-walk.jpg). Took 2m 45s (03:15:51–03:18:36 CET).
