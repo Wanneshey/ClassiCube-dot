@@ -89,6 +89,8 @@ Mira and Mara have custom skins.
 
 - **Ine, Bridge Market candle seller:** Stays behind the east counter at (208, 32, 112) in a violet coat and wax-stained apron. Click dialogue: “Short wicks for the supper table, long ones for a watch by the river.” Public aisle and entrances stay clear. Clickable stall plaque at (208, 34, 111). [Portrait](images/npcs/ine/2026-12-04-N003-ine-bridge-market.jpg).
 
+- **Anke, Orchard Apiary keeper:** Stands at the west end of the waxing bench at (108, 32, 142), off the farm path, in a flax smock, russet bandanna and straw hat. Click dialogue: “Wait for the hive to quiet. We save the cleanest wax for the market candles.” No numbered clue. [Portrait](images/npcs/anke/2026-12-04-N004-anke-orchard-apiary.jpg).
+
 - **Copper Sky observers**: The group who fitted the telescope lens and took a small chip from the shard. Ida’s dialogue describes present-day watch practice, not a change to the original clue sequence.
 
 - **Mara, lockkeeper**: Walks a short route along the east towpath between Z135 and Z138. She remembers prying crate 04 out of the sluice.

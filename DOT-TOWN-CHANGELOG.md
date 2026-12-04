@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **17:37 · N#004 · Refinement (NPC pass):** Added Anke at the Orchard Apiary waxing bench. Verified the hand-drawn straw hat and smock in game and her click dialogue about market candles. Farm path and shed entrance stay clear; no lore or freight route changed. Backup 125. [Portrait](images/npcs/anke/2026-12-04-N004-anke-orchard-apiary.jpg).
+
 - **17:27 · Refinement · R#005:** Fitted closed-looking Legacy Oak doors at (126, 33, 125) and (136, 33, 125) on Cinder Lane. Walked both ways through each front door, and verified the flood plaque still has its original text with an appended door credit. No route, threshold or public doorway changed. Backup 123 (pre-refinement 122). Took 3m 33s (17:24:14–17:27:47 CET). [West](images/buildings/cinder-lane-first-cottage/2026-12-04-R005-legacy-oak-door.jpg) · [East](images/buildings/cinder-lane-red-roofed-cottage/2026-12-04-R005-legacy-oak-door.jpg).
 
 - **17:15 · Build · B#004:** Built Lenswood Park’s first replacement phase: open north meadow, broad walking loop, two low grassy rises, an oak, planted pockets, an East Rise lantern bench and clickable junction plaque. Walk-tested links to the existing street; the old core, clues, Mira and separate Duck Pond were left in place. Backup 121 (pre-build 120). Took 9m 44s (17:05:23–17:15:07 CET). [Overview](images/buildings/lenswood-park/2026-12-04-B004-meadow-overview.jpg) · [Seat](images/buildings/lenswood-park/2026-12-04-B004-east-rise.jpg) · [Path](images/buildings/lenswood-park/2026-12-04-B004-path-and-hills.jpg).
