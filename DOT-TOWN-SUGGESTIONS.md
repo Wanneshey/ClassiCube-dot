@@ -4,7 +4,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-No undecided suggestions.
+- **Coal mine.** Proposed using the map’s underground depth for a coal mine; site and scale to be evaluated.
 
 ## Will do
 
