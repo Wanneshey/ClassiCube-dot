@@ -58,7 +58,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 1. **Closed-looking doors for homes · Cinder Lane pilot complete (R#005).** Both Cinder Lane front doors are now Legacy Oak 601 and walk tested. Survey any remaining fixed-open home entrances before swapping; leave distinct public and intentional openings alone.
 2. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
 
-- **Lenswood Park replacement · Narrow boardwalk ready.** Keep East Bank Green (B#006), the separate Duck Pond and the east walking bypass. Re-surface the middle of the old bridge before removing the sides; preserve the still-water level and two open walking lanes. [Measured brief](DOT-TOWN.md#next-pass-the-narrow-lenswood-boardwalk).
+- **Lenswood Park replacement · Narrow boardwalk built (B#007).** Three-wide spruce bridge with two clear lanes; water, east bypass and both landings preserved. Next, plan the pond’s planted shoreline as a separate phase. Keep the west slope, sledding plaque and separate Duck Pond. [Boardwalk brief and outcome](DOT-TOWN.md#next-pass-the-narrow-lenswood-boardwalk).
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Leave the open end of Lenswood’s footpath as grass; keep any seating to an existing path bend. Consider an ambient walker where there is a clear, safe route.
 
