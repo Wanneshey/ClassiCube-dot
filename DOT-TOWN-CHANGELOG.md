@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **13:20 · Refinement · R#001:** Built the three-wide East River Watermill cart road from the South Street junction (171, 32, 120), via the west bend around the cottages and the lantern-marked turn at Z199, to the existing mill loading apron. Click-tested the wayfinder (169, 33, 124), walked the road into the west door without flight, and independently checked the preserved riverside Dirt Path to the north entrance. Backup 89 (pre-pass 88). [Photos](images/east-river-watermill). Took 5m 11s (13:16:16–13:21:27 CET).
+
 - **13:10 · Direct request · D#004:** Updated all 16 dyes (621–636) to Minecraft Java 1.21.1 sprites in the stock-compatible atlas. Retired unused Dot Town IDs 66–74, 259 and 490–499 after a live count. Preserved ID 359 (Stripped Dark Oak Log-NS), closed door IDs 601–603, breaking-stage art, and the previous axe and crying obsidian changes. Verified all colors with temporary swatches, then removed all swatches and saved Backup 86. [Photo](images/palette-updates/2026-12-04-D004-modern-dyes.jpg).
 
 - **13:01 · Direct request · D#003:** Audited all requested retired IDs across Dot Town. Migrated the three instances of 253 to oak fence post 143 (verified 0 old and 16 new), and retired 675, 546, 220–222, 193, 253, 665–669, 687, 648, 127–130, 557 and 545 on Dot Town only. The new atlas changes only the modern iron axe (194) and crying obsidian (90); both were renamed and checked in-game. Sixteen dye sprites are staged but not live pending room in the atlas. Backup 84 (pre-cleanup 82). [Photo](images/palette-updates/2026-12-04-D003-modern-axe-obsidian.jpg).
