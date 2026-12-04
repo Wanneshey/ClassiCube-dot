@@ -8,6 +8,7 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 The live map is 256 × 64 × 256. The original town coordinates did not move. On **main**, left-click the white tile between the wooden posts at spawn to visit Dot Town.
 
+- **South Street Cartwright Yard** (196, 32, 140): Follow the cobbles into the apron just west of the road bridge; the separate east footpath passes the lantern-topped history sign (203, 33, 129). The covered bay has a copper-hubbed wheel, trestle, axle rack and tool bench. [Photos](images/south-street-cartwright-yard).
 - **South Street Cobbler** (102, 32, 127): A spruce-floored brick repair shop just east of the schoolroom. The window shows leather on a sill shelf, with a claim ticket on the drop-off counter and a stone-and-iron press, stool, leather and hanging lantern at the workbench. Thread and a tool sit on the shelf above the chest. A short dirt spur meets the cobbled street. Click the oak plaque at (104, 34, 124) for the story of the schoolchildren’s boots after a flood. [Photos](images/south-street-cobbler).
 - **South Street Schoolroom** (86, 32, 129): Off the south cobbled street at Z121. The open sandstone entrance leads past an oak coat bench, wooden pegs and a muddy-boot mat to spruce desks with slates and exercise sheets, a blackboard with a chalk ledge, a lamp-lit map corner and bookshelves. Walk around the west wall to the grassy play yard, bench and flush hopscotch stones. Click the history plaque at (84, 34, 124) for the school’s link to the Village Print Room and old timetables. [Photos](images/south-street-schoolroom).
 - **Laundry Court house** (184, 32, 172): First house at Canal End Courts, one short footpath south of East Bank Cottage. Inside are a window seat, a lit hearth, and a separate bed nook under a timber beam with a linen shelf and a framed Creeper painting. The side path winds round to a stone bench, firewood and an herb bed. Read the history plaque at (184, 33, 167). [Photos](images/laundry-court-house).
@@ -151,6 +152,16 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 - **Cinder Lane:** Keep the cottages on the street edge. Leave visible grass and yard space behind them rather than fitting a third building into the gap.
 
 # Next build plan
+
+## Next build plan · Bridge Market Hall
+
+Make a small covered market where people crossing South Street can buy flour, fruit and candles. It fills a civic gap between specialized shops, with a place to browse and step out of a cart’s way. No NPC or numbered trail needed.
+
+- **Site to verify:** Try the west bank north of South Street, X192–213 Z103–116, centered near (202,32,110). The older map shows grass and air here; survey the live footprint, roof overhangs, current lanes, and the back edge toward Lenswood meadow before editing. The new Cartwright Yard is across the street; keep its lanes separate. Connect a three-wide paved threshold to South Street at Z119, keep the riverside verge grassy, and do not extend paving into the pond meadow. If the primary frontage has been occupied, reduce to two bays in a clear section of the same block rather than creating a second street or moving anyone's build.
+- **Street and structure:** South-facing three-bay hall, roughly X195–209, Z107–115, with uninterrupted carriage street outside and a 3-block central pedestrian aisle inside. Give the front a low brick/plinth rhythm and sturdy timber posts, with a stepped or staggered roof sealed using overlapping full courses rather than side-by-side slabs. Place a seated bench on the quiet end; give the opposite end a stock-in counter, not a second cart apron. Preserve two clear blocks to neighboring structures and keep the green north of the building open.
+- **Inside:** Flour counter with raised weighing stone and sacks in supported crates; orchard table with two or three apples and an open crate rather than a solid mass of red blocks; chandler's stall with honeycomb and candles on separate supported shelves. Behind the stalls, leave space to pass one person and mark out the public aisle with pale masonry insets. At an entrance post, a clickable oak sign can read: “Bridge Market. On rainy mornings the weigh stone went under cover first; only then did the orchard tables open.”
+- **Palette to use:** 504 Cracked Stone Bricks on low plinth; 353/354 oriented oak logs for aisle beams; 548 Birch Planks for counters; 64 Crate for stores; 119 Apple and 678 Honeycomb as small displayed goods; 610 hanging lantern mounted below a full beam; 727–730 oak wall sign matching the real backing face. Use dark roofing only if it looks distinct beside Cartwright Yard; otherwise sample a full warmer material first.
+- **Verification:** Walk from South Street through the aisle and out through a second opening without flying. Inspect supports, shelf props and roof seams at player height, confirm the back opens onto grass rather than a second paved apron, and test the sign. If a substantial phase takes longer, finish and save a usable two-bay hall instead of claiming an unfurnished shell is complete.
 
 ## South Street Cartwright Yard · Phase 1 complete (B#001)
 
@@ -362,11 +373,12 @@ Start with a few sketches, then rank them by what the town needs, how much there
 21. **Far Bank Ferry Cottage · Built.** Raised cottage and footpath south of the timber footbridge; table, bed and lintel fixed. The dark oak legacy door (603) is fitted and passage is verified both ways.
 
 **Upcoming ideas, ranked** (sites tentative):
-1. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
-2. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
-3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
-4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
-5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
+1. **Bridge Market Hall · Ready to survey.** Covered flour, fruit and candle stalls north of South Street.
+2. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
+3. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
+4. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
+5. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
+6. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
 
