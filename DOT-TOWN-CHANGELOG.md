@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **02:10 · Build:** Built the East River from north edge (222, 30, 0) to south edge (221, 30, 255), and the timber footbridge (225, 33, 165). Connected the dirt lane at Pale Gable House, added stone landings and lanterns, sandy shelves, reeds, and an east-bank log seat. Verified water at both map edges and under the bridge, walked across in both directions without jumping, and read the bridge plaque (220, 33, 167). Both banks have room for future houses. Saved Backup 22, with Backup 21 from before the cut. [Photos](images/east-river). Took 12m 33s (01:58:23–02:10:56 CET).
+
 - **01:22 · Refinement:** Added a four-star chart over the Copper Sky Observatory bookshelves and a night-chart desk, archive chest, lantern and clickable plaque at the entrance (86, 34, 102). Walked the aisle and checked the existing night-log and lapis labels and Green Comet clue. Saved Backup 20. [Photos](images/copper-sky-observatory). Took 5m 10s (01:17:01–01:22:11 CET).
 
 - **01:11 · Build:** Built Pale Gable House in Canal End Courts at (196, 32, 173), with red-brick gables, blue trim, a real wall painting and writing nook, lit hearth, bookshelf-screened bedroom, and a lantern-lit rear workbench reached by the side lane. Walked the front entrance and bedroom unassisted; saved as Backup 19. [Photos](images/pale-gable-house). Took 10m 48s (01:01:00–01:11:48 CET).
