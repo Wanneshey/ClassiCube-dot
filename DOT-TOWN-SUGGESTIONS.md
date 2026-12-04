@@ -10,14 +10,16 @@ No undecided suggestions.
 
 - **Mining prop at South Bank.** A small inert crate display beside the winch supplies fits as set dressing. Check there is room off the carrying lane before placing it; no active TNT or physics changes. Not yet built.
 
-1. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
 
 
 2. **Closed-looking house doors.** Both Cinder Lane fronts now use verified walk-through oak doors (R#005). Other compatible fixed-open domestic doors remain to survey; keep deliberately open public entrances.
 
-3. **Red-haired boy statue.** Plan a small storybook figure at an unobtrusive edge of the South Street Schoolroom grounds, pending a site check. Keep the hopscotch yard and caretaker’s route clear.
 
 ## Done
+
+- **Fountain Cat · B#012.** Low terracotta landmark with a sandstone muzzle, near the garden entrance at (105, 32, 90). Existing path is clear.
+
+- **Storybook Reader · B#012.** Red-haired reader beside the South Street Schoolroom, off the play yard and caretaker route; click the credited plaque at (100, 32, 143).
 
 - **Coal mine · B#010.** The South Bank pithead, sorting yard and walkable first working are live. The entrance plaque is at (174, 33, 218). Deeper galleries are future work.
 
