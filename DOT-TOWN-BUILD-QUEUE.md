@@ -58,7 +58,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 1. **Closed-looking doors for homes · Cinder Lane pilot complete (R#005).** Both Cinder Lane front doors are now Legacy Oak 601 and walk tested. Survey any remaining fixed-open home entrances before swapping; leave distinct public and intentional openings alone.
 2. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
 
-- **Lenswood Park replacement · Phase 1 built (B#004), Phase 2 next.** North meadow circuit, grassy shoulders, bench and marker live. First preserve a dry south approach while preparing Mira’s new desk; move Jade #7 and the history plaque only with an exact copy tested before loss of access. The old core, through roads and separate Duck Pond are intact. [Phased brief](DOT-TOWN.md#lenswood-park-replacement--active-4-december).
+- **Lenswood Park replacement · Phase 2 ready to survey.** North Meadow B#004 is open. Start the dry east park approach and a new nook for Mira, then transfer tested clues before removing old features. Use matched park entrances across the retained cobble connection. [Active brief](DOT-TOWN.md#phase-2-start-the-south-entrance-and-keepers-nook).
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Leave the open end of Lenswood’s footpath as grass; keep any seating to an existing path bend. Consider an ambient walker where there is a clear, safe route.
 

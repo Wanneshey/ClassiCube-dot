@@ -4,8 +4,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-- **Road between Lenswood’s old core and the north meadow.** Review removing the cobble divider during the old park redesign.
-
 - **Red-haired boy statue.** Proposed a statue; location and scale are not specified.
 
 ## Will do
@@ -16,6 +14,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 2. **Closed-looking house doors.** Both Cinder Lane fronts now use verified walk-through oak doors (R#005). Other compatible fixed-open domestic doors remain to survey; keep deliberately open public entrances.
 
 3. **Lenswood Park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Following a later direct request, replace the old park in phases, backing up and reinstalling its clues.
+
+4. **Connect the old Lenswood core and north meadow.** Adopt the aim of joining both parts with aligned, planted park approaches. Keep the cobble through route in this phase rather than removing it.
 
 ## Done
 
