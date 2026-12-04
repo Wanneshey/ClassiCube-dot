@@ -11,7 +11,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 1. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
 
 
-2. **Closed-looking house doors.** Swap fixed-open domestic doorways where compatible walk-through legacy doors fit. Keep deliberately open public entrances.
+2. **Closed-looking house doors.** Both Cinder Lane fronts now use verified walk-through oak doors (R#005). Other compatible fixed-open domestic doors remain to survey; keep deliberately open public entrances.
 
 3. **Lenswood Park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Following a later direct request, replace the old park in phases, backing up and reinstalling its clues.
 

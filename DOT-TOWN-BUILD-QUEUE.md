@@ -55,7 +55,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
 
 **Queued refinements and small additions** (not assigned to a specific slot):
-1. **Closed-looking doors for homes.** Survey fixed-open residential doorways and swap only the ones with a matching two-high legacy walk-through variant. Preserve clear passage, lintels and any public entrance designed to be open.
+1. **Closed-looking doors for homes · Cinder Lane pilot complete (R#005).** Both Cinder Lane front doors are now Legacy Oak 601 and walk tested. Survey any remaining fixed-open home entrances before swapping; leave distinct public and intentional openings alone.
 2. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
 
 - **Lenswood Park replacement · Phase 1 built (B#004), Phase 2 next.** North meadow circuit, grassy shoulders, bench and marker live. First preserve a dry south approach while preparing Mira’s new desk; move Jade #7 and the history plaque only with an exact copy tested before loss of access. The old core, through roads and separate Duck Pond are intact. [Phased brief](DOT-TOWN.md#lenswood-park-replacement--active-4-december).
