@@ -146,6 +146,17 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## Willow Landing and Oar Shed · ready to survey for the 08:00 build
+
+A tiny public landing where willow baskets once went downstream, not a second bridge or a new row of houses. Give the west-bank walk a destination of its own: a low timber roof, a rack of spare oars, and a place to sit at the edge without blocking the current. A third river house would tighten the bridge cluster; a stock pond still has no purpose. Keep both in reserve instead of spending more open ground.
+
+- **Site to survey:** West bank south of the footbridge. Try a five-by-six shelter at X214–218, Z177–182, centered near (216, 32, 180). The earlier river pilot put water around X223–224 at Z177–182; confirm the actual bank, reed and sand pockets, ground heights, the gaps to other work, and existing west bridge path around X218, Z164–166. Branch south from the nearest dry, existing path across clear ground near X215–217. Use one narrow grass-only Dirt Path with a small bend, not a straight continuous promenade. Keep a grass verge. If the first footprint conflicts, inspect the next clear west-bank bend south of Z184 rather than moving a structure or digging the channel.
+- **Land and water connection:** Keep the shelter clear of the actual bank. At Z179–181, if there is safe dry ground between the shelter and water, use a small full-block landing with one slab transition only where needed. A single block projecting over water is optional, at deck height, and only if it leaves the channel unchanged and has a convincing support on dry ground. Do not remove, replace or dam water. Make the walk end at a bench and short railing or mooring post, with no route requiring a jump, plunge or swim.
+- **Under the shed:** Put a broad, low, open front toward the river. Use stone feet, timber posts, a solid shallow roof with matching slab eaves, one sitting or hanging lantern in its proper orientation, and a rain-splash stone at the landward roof corner. The back work wall gets two horizontal oars on a rack, a rope coil suggested by a verified rope block, and one crate with the face toward the visitor. A low bench should look toward the channel, not face a wall. Leave a two-wide approach; don't clutter every surface. No NPC or working boat required.
+- **Palette to use (verified V3 plus stock):** 547 Spruce Planks for deck and oar-rack shelf; 354 E/W log for the oar shafts, with ends checked from the aisle; 437 Cobbled Deepslate Slab-D for supported shallow eaves; 156 lower Stone Brick Slab for a safe dry-grade transition; 514 Dirt Path for the narrow south spur; 610 hanging Lantern for the inner beam; 64 Crate for gear; 51 Rope for a tie-off or loop detail. If a rail is needed, use matching fence end arms and a real corner piece rather than scattered posts.
+- **Local history:** One plain oak plaque on verified support by the first bench: “Willow Landing. Basket makers loaded their wares here when the road turned to mud. The last boat always waited for the mill bell.” This is town history, not a numbered clue.
+- **Acceptance:** Walk from the west bridge approach to the bench and back with flight off. Check the dry route past the rack, safe waterside edge, lantern and plaque, unchanged water along the bank, and large open gaps in both directions. If the shore is unsuitable, finish only a deliberate inland bench and record it as a phase, not a completed landing. Save and photograph the approach and rack.
+
 ## Village Print Room · completed 07:09 CET
 
 Built on the proposed site, with an open, walk-tested doorway and a working history plaque. Backup 46. Design brief retained below.
@@ -268,9 +279,11 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 15. **Orchard Apiary and Wax Shed · Built.** Two capped nests, wax bench and clickable history plaque are live. The farm-path spur is walkable.
 
+16. **Village Print Room · Built and refined.** The handpress, drying rack and clickable market-day proof are live, with a walk-tested street entrance.
+
 **Upcoming ideas, ranked** (sites tentative):
-1. **Village Print Room · Ready to survey.** West of the cobblestone street, south of the Lending Room. A front proof counter, press and drying rack.
-2. **Longer west-bank walk · Develop later.** The workshop access is built. Wait for a second destination; keep the river verge grassy and preserve the east-bank overlook.
+1. **Willow Landing and Oar Shed · Ready to survey.** A compact west-bank destination for a narrow southbound walk. Keep the existing bank, channel and bridge clear.
+2. **Longer west-bank walk · Develop later.** The workshop access is built, and Willow Landing may warrant a short south spur. Defer a longer path unless there is another destination.
 3. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
