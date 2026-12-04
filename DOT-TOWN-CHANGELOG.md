@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **10:19 · Refinement:** Refined the South Street Cobbler workbench (101, 32, 129). Replaced the oversized display block with a flush stone base and narrow iron press beneath the window; added thread and a tool to the storage shelf above the chest. Verified the view and walk to the workbench and back with flight off. Backup 61 (pre-pass Backup 60). [Photo](images/south-street-cobbler/2026-12-04-cobbler-press-and-thread.jpg). Took 2m 16s (10:17:43–10:19:59 CET).
+
 - **10:03 · Build:** Built the South Street Cobbler (102, 32, 127), with a street-facing leather display, short path, oak canopy, brick flower box and sealed deepslate roof. Inside, a claim ticket marks the drop-off counter and a lantern lights the spruce repair bench, leather, stool, and supply chest. Walked from the street into the workroom and back with flight off, and clicked the history plaque (104, 34, 124). The school and apiary approaches were untouched. Backup 59 (pre-build Backup 58). [Photos](images/south-street-cobbler). Took 7m 01s (09:56:40–10:03:41 CET).
 
 - **09:21 · Refinement:** Refined the South Street Schoolroom entry (86, 32, 126): a dark-oak shelf replaced the heavy timber rail, with two wooden pegs and a low oak bench underneath. A slate rests on the crate and a two-block mat marks the threshold. Walked through the original doorway in both directions with flight off. Backup 57 (pre-pass Backup 56). [Photo](images/south-street-schoolroom/2026-12-04-schoolroom-coat-lobby.jpg). Took 2m 53s (09:19:23–09:22:16 CET).
