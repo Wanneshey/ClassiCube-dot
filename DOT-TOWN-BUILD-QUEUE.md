@@ -48,6 +48,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 24. **Mill Lane Cottages · First house built (B#003).** Furnished brick house west of the mill road, with an herb strip and covered log store.
 
 **Upcoming ideas, ranked** (sites tentative):
+- **South Bank Coal Mine · Ready, stage 1.** Build a usable pithead and yard with a safe first level where possible; deeper workings are staged. [Measured brief](DOT-TOWN.md#next-build-south-bank-coal-mine).
 1. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
 2. **Mill Lane Cottages · Second house optional.** Survey a modest different-height neighbour and shared green south of the finished cottage; preserve the first approach and open land.
 3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.

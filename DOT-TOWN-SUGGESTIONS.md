@@ -4,7 +4,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-- **Coal mine.** Proposed using the map’s underground depth for a coal mine; site and scale to be evaluated.
+No undecided suggestions.
 
 ## Will do
 
@@ -14,6 +14,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 2. **Closed-looking house doors.** Both Cinder Lane fronts now use verified walk-through oak doors (R#005). Other compatible fixed-open domestic doors remain to survey; keep deliberately open public entrances.
 
 3. **Red-haired boy statue.** Plan a small storybook figure at an unobtrusive edge of the South Street Schoolroom grounds, pending a site check. Keep the hopscotch yard and caretaker’s route clear.
+
+4. **Coal mine.** Accepted. Planned a coal yard and walkable first level on vacant ground south of the mill road, with deeper galleries as a separate phase.
 
 ## Done
 
