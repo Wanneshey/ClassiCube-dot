@@ -163,7 +163,15 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-No new active build brief. The next planning pass will draw from the [build queue](DOT-TOWN-BUILD-QUEUE.md).
+## Next build plan · Mill Lane Cottages, first house
+
+Start a modest residential court on the west side of the watermill road. This pass is one fully furnished cottage and a short shared entrance; a second home can come later without leaving an empty shell. The court should feel like a place workers return to, not another exhibit.
+
+- **Site to verify:** Older snapshot was all grass at Y31 and air above in X152–165/Z184–199. Survey live first-house walls at X155–163/Z185–193, roof within X154–164/Z184–194, center about (159, 32, 189). Survey both the adjoining lane and nearest pasture/cottage. Use a short grass-only Dirt Path link from the existing mill road near Z190, not a new cart apron. If occupied or if it intrudes on grazing land, survey the older clear fallback X152–165/Z204–217 instead, keeping the cart road and grain-yard footfall clear.
+- **Shape:** A low brick gable with an upper attic vent, a single stone step only if a real grade needs it, and an offset front door facing east toward the road. Give the ground a shallow rear rise or kitchen garden edge rather than flattening the court. Keep the southern half clear for a different-height neighbour and a shared green.
+- **Interior:** Put a supported supper table and stools in the front room, a stove and wood basket in the back corner, and a proper two-part white bed under the north window. Add a framed picture on the opposite wall and a chest whose latch is visible from the bed aisle. A rear lean-to and a small kitchen herb strip give the house a working edge without boxing in the green.
+- **Palette to use:** 65 stone brick for the plinth; 45 brick for walls; 547 spruce planks as ceiling and shelving; 66 closed-looking spruce legacy door (test first); 460–467 oriented bed halves (pick the pair to match the actual bed direction); 454–457 painting by backing face; 610 hanging lantern from a full interior beam; 762/763 lit furnace, verified facing the kitchen aisle. Use 514 for the foot spur. No dyed planks.
+- **Walk-through:** Verify from the road and meadow, test the door in both directions, check the roof for daylight seams, table support, mattress alignment, stove face and passage to the bed. No numbered clue or new NPC needed for the house.
 
 ## Bridge Market Hall · Built (B#002)
 

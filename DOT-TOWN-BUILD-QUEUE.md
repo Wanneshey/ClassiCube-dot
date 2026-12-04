@@ -47,7 +47,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 **Upcoming ideas, ranked** (sites tentative):
 1. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
-2. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
+2. **Mill Lane Cottages · First house ready to survey.** A compact west-of-road house and shared entry first, then a different-height neighbour if the site fits.
 3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
 4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
@@ -56,6 +56,9 @@ Start with a few sketches, then rank them by what the town needs, how much there
 1. **Watermill working floor.** Add a flour-sifting station, sack storage and mill tools at the edge of the interior. Preserve a clear through aisle, the milling equipment and the wheel.
 2. **Closed-looking doors for homes.** Survey fixed-open residential doorways and swap only the ones with a matching two-high legacy walk-through variant. Preserve clear passage, lintels and any public entrance designed to be open.
 3. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
+
+- **Lenswood connected park layout · Plan first.** Sketch a continuous walk with several distinct planting and seating areas, not just another bench. Use the existing meadow seat as a waypoint; preserve the hill, pond, boardwalk, Green Comet clue and an unpaved open centre. Survey connections and divide the work into non-destructive phases before any edits.
+- **Bridge Market Hall vendor · NPC candidate.** Start with one orchard or candle vendor at a surveyed clear spot beside a stall, not in the aisle or the doorway. Verify original skin and dialogue before considering a second character.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Leave the open end of Lenswood’s footpath as grass; keep any seating to an existing path bend. Consider an ambient walker where there is a clear, safe route.
 

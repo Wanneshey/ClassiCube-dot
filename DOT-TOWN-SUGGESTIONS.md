@@ -4,7 +4,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-- **Bridge Market Hall NPCs.** Consider adding vendors or other townspeople without blocking the public aisle.
+- No suggestions awaiting a decision at this check.
 
 ## Will do
 
@@ -15,9 +15,13 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 3. **Closed-looking house doors.** Swap fixed-open domestic doorways where compatible walk-through legacy doors fit. Keep deliberately open public entrances.
 
+4. **Bridge Market Hall vendor.** Start with one vendor at a stall, off the public aisle. Consider a second only after the first fits.
+
+5. **Lenswood connected park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Preserve the existing hill, pond, boardwalk, clue and open space rather than replacing the whole park.
+
 ## Done
 
-- **Lenswood seating pocket · R#003.** Added a shaded bench, flower clusters and one lantern at the existing path bend, with a credited plaque at (148, 33, 65). The meadow stays open.
+- **Lenswood seating pocket · R#003.** Added a shaded bench, flower clusters and one lantern at the existing path bend, with a credited plaque at (148, 33, 65). The meadow stays open. This was the seating nook, not a full park redesign.
 
 - **Street lanterns · R#002.** Four fixed lantern posts, spaced eight blocks apart, now lead toward South Street Road Bridge. Click the credited explainer at (190, 33, 117).
 
