@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **02:27 · Refinement:** Added spruce backs and level smooth-stone footings to the Fountain Garden benches (108, 32, 84), with lanterns on stone ends and low ferns along the north fence. Walked in from the street and past the west bench, checked both original plaques, and left the fountain and flowerbeds intact. Saved Backup 23. [Photos](images/fountain-garden). Took 3m 23s (02:24:30–02:27:53 CET).
+
 - **02:10 · Build:** Built the East River from north edge (222, 30, 0) to south edge (221, 30, 255), and the timber footbridge (225, 33, 165). Connected the dirt lane at Pale Gable House, added stone landings and lanterns, sandy shelves, reeds, and an east-bank log seat. Verified water at both map edges and under the bridge, walked across in both directions without jumping, and read the bridge plaque (220, 33, 167). Both banks have room for future houses. Saved Backup 22, with Backup 21 from before the cut. [Photos](images/east-river). Took 12m 33s (01:58:23–02:10:56 CET).
 
 - **01:22 · Refinement:** Added a four-star chart over the Copper Sky Observatory bookshelves and a night-chart desk, archive chest, lantern and clickable plaque at the entrance (86, 34, 102). Walked the aisle and checked the existing night-log and lapis labels and Green Comet clue. Saved Backup 20. [Photos](images/copper-sky-observatory). Took 5m 10s (01:17:01–01:22:11 CET).
