@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **10:03 · Build:** Built the South Street Cobbler (102, 32, 127), with a street-facing leather display, short path, oak canopy, brick flower box and sealed deepslate roof. Inside, a claim ticket marks the drop-off counter and a lantern lights the spruce repair bench, leather, stool, and supply chest. Walked from the street into the workroom and back with flight off, and clicked the history plaque (104, 34, 124). The school and apiary approaches were untouched. Backup 59 (pre-build Backup 58). [Photos](images/south-street-cobbler). Took 7m 01s (09:56:40–10:03:41 CET).
+
 - **09:21 · Refinement:** Refined the South Street Schoolroom entry (86, 32, 126): a dark-oak shelf replaced the heavy timber rail, with two wooden pegs and a low oak bench underneath. A slate rests on the crate and a two-block mat marks the threshold. Walked through the original doorway in both directions with flight off. Backup 57 (pre-pass Backup 56). [Photo](images/south-street-schoolroom/2026-12-04-schoolroom-coat-lobby.jpg). Took 2m 53s (09:19:23–09:22:16 CET).
 
 - **09:03 · Build:** Built the South Street Schoolroom (86, 32, 129). Brick walls, tall paired windows and a stepped deepslate roof shelter a coat lobby, four spruce desks with slates and worksheets, and a blackboard with a cut-stone chalk ledge. A side dirt path reaches the grass play yard, stone bench and flush hopscotch squares. Walked the classroom aisle and side path with flight off, clicked the history plaque (84, 34, 124), and left the street and neighboring plots unchanged. Backup 55 (pre-build Backup 54). [Photos](images/south-street-schoolroom). Took 8m 12s (08:55:38–09:03:50 CET).

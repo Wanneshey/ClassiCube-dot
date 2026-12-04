@@ -8,6 +8,7 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 The live map is 256 × 64 × 256. The original town coordinates did not move. On **main**, left-click the white tile between the wooden posts at spawn to visit Dot Town.
 
+- **South Street Cobbler** (102, 32, 127): A spruce-floored brick repair shop just east of the schoolroom. The window shows leather on a sill shelf, with a claim ticket on the drop-off counter and a vise block, stool, leather and hanging lantern at the workbench. A short dirt spur meets the cobbled street. Click the oak plaque at (104, 34, 124) for the story of the schoolchildren’s boots after a flood. [Photos](images/south-street-cobbler).
 - **South Street Schoolroom** (86, 32, 129): Off the south cobbled street at Z121. The open sandstone entrance leads past an oak coat bench, wooden pegs and a muddy-boot mat to spruce desks with slates and exercise sheets, a blackboard with a chalk ledge, a lamp-lit map corner and bookshelves. Walk around the west wall to the grassy play yard, bench and flush hopscotch stones. Click the history plaque at (84, 34, 124) for the school’s link to the Village Print Room and old timetables. [Photos](images/south-street-schoolroom).
 - **Laundry Court house** (184, 32, 172): First house at Canal End Courts, one short footpath south of East Bank Cottage. Inside are a window seat, a lit hearth, and a separate bed nook under a timber beam with a linen shelf and a framed Creeper painting. The side path winds round to a stone bench, firewood and an herb bed. Read the history plaque at (184, 33, 167). [Photos](images/laundry-court-house).
 - **East River and Footbridge** (225, 33, 165): The river winds from the north edge (222, 30, 0) to the south edge (221, 30, 255), separate from the duck pond. Follow the branching dirt path past Pale Gable House to a spruce crossing with stone steps, rails and lanterns. Both directions were walked without jumping. Read the oak plaque (220, 33, 167), or use the east-bank path to the log seat (233, 32, 173). Turn left beyond the east landing for a narrow dirt walk past River Window House to a stone overlook (235, 32, 151). Sandy shelves, reeds and a low rise leave open sites for future housing on both banks. [Photos](images/east-river).
@@ -148,7 +149,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## South Street Cobbler · ready to survey for the 10:00 CET build
+## South Street Cobbler · completed 10:03 CET
+
+Built on the proposed site, with a walk-tested repair shop and working history plaque. Backup 59. Design brief retained below.
 
 One narrow boot-repair shop with a dry drop-off bench and a back workroom. The window shows one pair awaiting pickup, while the back bench shows an unfinished repair. Compared with a second classroom annex, this adds a new reason to visit the street; compared with another riverside house, it leaves room around the footbridge. A small residential court remains a stronger next housing phase than filling this gap with annexes.
 
