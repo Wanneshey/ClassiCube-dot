@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **12:11 · Build:** Built Far Bank Ferry Cottage (246, 33, 194) on the east bank south of the timber footbridge. Raised stone base, brick roof and chimney, porch window seat, separate footpath spur, lit kitchen and furnished sleeping alcove. Walked the entrance both ways and clicked the porch history plaque. Backup 76 (pre-build 75). [Photos](images/far-bank-ferry-cottage). Took 7m 46s (12:04:24–12:12:10 CET; start in ChatGPT, finish in Discord).
+
 - **11:43 · Refinement:** Dressed the Pale Gable House bedside (196, 32, 175): an apple beside the candle on the original oak shelf, and folded white linen on top of the bookcase. Walked through the original door and bedroom aisle and back with flight off. Backup 74 (pre-pass Backup 72). [Photo](images/pale-gable-house/2026-12-04-pale-gable-bedside.jpg). Took 2m 58s (11:40:47–11:43:45 CET).
 
 - **11:30 · Build:** Completed East River Watermill Stage 3. Built a covered two-bay grain store (193, 32, 213), stock of directional hay and stacked crates, weigh station and twine bench, rutted cart court and cobbled apron to the west door, and two-block grassy rise behind the store. Hung the copper bell and pull at (197, 35, 201) and click-tested the history plaque (197, 34, 208). Walked from the Willow Landing footpath fork into the store and mill without flying. Backup 71 (pre-pass Backup 70). [Photos](images/east-river-watermill). Took 5m 24s (11:26:02–11:31:26 CET). All three phases: 31m 23s overall (11:00:03–11:31:26 CET), with 21m 09s active across the three passes.

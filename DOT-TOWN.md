@@ -372,3 +372,11 @@ The straight siding rails sit at Z64 and Z68; the station rails sit at Z73 and Z
 A short goods wagon would fit the railway’s story, but it needs room of its own. Survey an extension before placing it; leave a clear path alongside the wheels and room for visitors to pass between the freight yard and the station.
 
 For a future freight platform, put a handcart and scale where unloading actually happens. Keep any new Amber plaque separate from the dispatch shelf’s existing clue.
+
+
+## Far Bank Ferry Cottage · built
+
+- East bank, at (246, 33, 194), south of the timber footbridge. Walls X242–251, Z188–199; walkable porch faces west. A narrow Dirt Path spur from (236, 31, 172) leads to the stone half-step and threshold at Z194.
+- Raised stone plinth with moss marks, timber and plaster walls, stepped brick roof, brick chimney and covered window seat. Lit kitchen, stocked shelf, supper table, and a sleeping alcove with bed, chest, candle and framed picture.
+- Click-verified history plaque (241, 34, 195): “Far Bank Ferry Cottage. The ferryman kept the rope high when the river rose. On still mornings he could hear the mill bell before he could see the boats.”
+- Walk-tested in both directions. Backup 76 (pre-build 75). [Photos](images/far-bank-ferry-cottage).
