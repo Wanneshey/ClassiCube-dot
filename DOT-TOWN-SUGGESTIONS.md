@@ -13,13 +13,13 @@ No undecided suggestions.
 
 2. **Closed-looking house doors.** Both Cinder Lane fronts now use verified walk-through oak doors (R#005). Other compatible fixed-open domestic doors remain to survey; keep deliberately open public entrances.
 
-3. **Lenswood Park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Following a later direct request, replace the old park in phases, backing up and reinstalling its clues.
-
-4. **Connect the old Lenswood core and north meadow.** The aligned, planted entrances are live (B#005); the old core revamp continues. Keep the cobble through route open.
-
-5. **Red-haired boy statue.** Plan a small storybook figure at an unobtrusive edge of the South Street Schoolroom grounds, pending a site check. Keep the hopscotch yard and caretaker’s route clear.
+3. **Red-haired boy statue.** Plan a small storybook figure at an unobtrusive edge of the South Street Schoolroom grounds, pending a site check. Keep the hopscotch yard and caretaker’s route clear.
 
 ## Done
+
+- **Lenswood Park layout · B#009.** Coordinated larger park completed in phases, with connected walks, meadow, pond, planted lower garden and a more accessible lookout. Explorer plaques stayed usable.
+
+- **Connect the old Lenswood core and north meadow · B#009.** Rebuilt the core and linked it through matching paths and planted entrances; the cobble through road remains open.
 
 - **Bridge Market Hall vendor · N#003.** One candle seller at the east stall, off the through aisle. No additional NPCs scheduled.
 

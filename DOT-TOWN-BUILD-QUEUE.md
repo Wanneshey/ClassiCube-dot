@@ -59,7 +59,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 2. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
 3. **Storybook statue · Survey first.** Find a small recess near South Street Schoolroom for a red-haired storybook figure. Test the scale in blocks, keep the hopscotch yard, door and caretaker route clear, and add an explainer once built. No build slot assigned.
 
-- **Lenswood Park replacement · Planted pond shores built (B#008).** Shallow east cove, west fern shelves and still water verified. Next, survey the old West Hill and lookout for a lower, broader slope while keeping the sledding history, south road, boardwalk and dry east route. Do not conflate this work with the separate Duck Pond. [Shore outcome](DOT-TOWN.md#next-pass-planted-lenswood-pond-shores).
+- **Lenswood Park replacement · Complete (B#004–B#009).** North Meadow, Mira’s connected east walk, East Bank Green, narrow boardwalk, planted shores and the lower West Hill lookout and garden loop are live. Historic signs and the through cobble road were preserved. Keep remaining open park ground rather than adding another hardscape pass. [West Hill and Lookout](DOT-TOWN.md#west-hill-and-lookout--built-b009).
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Leave the open end of Lenswood’s footpath as grass; keep any seating to an existing path bend. Consider an ambient walker where there is a clear, safe route.
 
