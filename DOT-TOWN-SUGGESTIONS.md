@@ -13,11 +13,11 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 2. **Closed-looking house doors.** Swap fixed-open domestic doorways where compatible walk-through legacy doors fit. Keep deliberately open public entrances.
 
-3. **Bridge Market Hall vendor.** Start with one vendor at a stall, off the public aisle. Consider a second only after the first fits.
-
-4. **Lenswood Park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Following a later direct request, replace the old park in phases, backing up and reinstalling its clues.
+3. **Lenswood Park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Following a later direct request, replace the old park in phases, backing up and reinstalling its clues.
 
 ## Done
+
+- **Bridge Market Hall vendor · N#003.** One candle seller at the east stall, off the through aisle. No additional NPCs scheduled.
 
 - **Watermill working floor · R#004.** Live north-window sifting bench, flour sacks and hand tools. Main aisle remains clear; clickable plaque at (218, 35, 199).
 

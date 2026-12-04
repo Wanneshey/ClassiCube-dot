@@ -87,6 +87,8 @@ Mira and Mara have custom skins.
 
 - **Bram, East River Watermill miller:** Checks the grain yard in a short loop alongside the mill’s west wall, centred around (199, 32, 202), away from the loading door and cart road. He wears a hand-drawn flour-dusted apron over a slate-blue work shirt and a tan cap. Click dialogue: “Listen to the wheel before you fill a sack. A steady creak means the flour is ready to sift.” No numbered clue. [Current portrait](images/npcs/bram/2026-12-04-bram-apron.jpg).
 
+- **Ine, Bridge Market candle seller:** Stays behind the east counter at (208, 32, 112) in a violet coat and wax-stained apron. Click dialogue: “Short wicks for the supper table, long ones for a watch by the river.” Public aisle and entrances stay clear. Clickable stall plaque at (208, 34, 111). [Portrait](images/npcs/ine/2026-12-04-N003-ine-bridge-market.jpg).
+
 - **Copper Sky observers**: The group who fitted the telescope lens and took a small chip from the shard. Ida’s dialogue describes present-day watch practice, not a change to the original clue sequence.
 
 - **Mara, lockkeeper**: Walks a short route along the east towpath between Z135 and Z138. She remembers prying crate 04 out of the sluice.
