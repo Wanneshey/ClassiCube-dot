@@ -50,7 +50,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 **Upcoming ideas, ranked** (sites tentative):
 - **South Bank Coal Mine · Stage 2 planned for refinement.** Add a lit main gallery, coal face, timber branch and winch branch off the existing first working. Target 23:20 CET on 4 December, once the earlier build releases the map. Pass below other work only where the rock shell is confirmed. [Layout and visual checks](DOT-TOWN.md#stage-2-branching-galleries).
 1. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
-2. **Mill Lane Cottages · Second house optional.** Survey a modest different-height neighbour and shared green south of the finished cottage; preserve the first approach and open land.
+2. **Mill Lane Gardener’s Cottage · Planned for 23:00.** A second furnished home, a linked shared green, and a practical potting yard. [Current brief](DOT-TOWN.md#next-build-plan-mill-lane-gardeners-cottage).
 3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
 4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
