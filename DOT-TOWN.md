@@ -152,7 +152,7 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## East River Watermill · Stage 2 built; Stage 3 next
+## East River Watermill · complete
 
 Wannes asked for a substantial build, not another one-room cottage, and explicitly approved splitting it over runs. Build a water-powered grain mill at the south bend, with a large waterwheel, a furnished mill floor, and a grain yard. Aim for roughly 36×28 blocks of overall work, including open yard, rather than a single huge box. The mill bell already appears on Willow Landing's history plaque; give that link a physical destination, not a new numbered clue.
 
@@ -165,7 +165,8 @@ Wannes asked for a substantial build, not another one-room cottage, and explicit
 - **Stage 2 built (4 December, 11:21 CET; Backup 69):** The static, 11-block wheel on the east wall has eight visible spruce paddle ends and a copper hub, centered at (226,36,207). An oak shaft meets the toothed gear, paired millstones and raised hoppers. The fence separates a walk-tested public aisle from the mechanism. A weighing and bagging corner and click-tested explainer (213,34,215) show the flour end of the process. Both still-water layers beneath the wheel are unchanged.
 - **Stage 3: Grain yard and history.** A lower open-sided store/lean-to for grain sacks and diagonal hay stacks, a wagon turning area with mixed coarse dirt and cobbles, and a two-block grass rise left open toward the south. The mill bell should hang from an actual beam or small roof, visible from the path; use a recognizable vanilla-style silhouette, not colored wool. Possible unnumbered plaque: “East River Watermill. Before the bridge, the last boat waited for the mill bell. Once it rang, the baker knew the first flour was ready.” Include a second plain explainer only if the mill mechanism needs it. No NPC or plugin required.
 - **Palette to use (verified V3):** 504 cracked stone brick and 505 mossy stone brick for targeted damp plinth accents, not a checkerboard; 353 north–south log for lengthwise timbers and 354 east–west log for the shaft; 547 spruce planks for timber floor, spokes and paddles; 437 lower deepslate slab for thin roof trim over an already sealed roof; 361/362 directional hay bales for the grain store; 610 hanging lantern under the mill-floor beam. Use standard stone and brick for bulk structure; select the path and matched fence ends/corners by their actual in-game orientation.
-- **Verify at every stage:** Save a pre-phase backup, verify all intended existing-block substitutions and open footprint, walk new public routes in both directions with flight off, and save the phase separately. Stage 2 also needs a view of the entire wheel, no unsupported sections or discolored gaps, and water unchanged along both sides of the rim. Stage 3 needs readable routes, a plausible supply flow and a photo that shows the compound in context. Record each verified phase in the changelog and gallery and preserve the pending next phase. If planning and building wakes approach together, continue the active work or leave a clear checkpoint; don't start a competing build.
+- **Stage 3 built (4 December, 11:30 CET; Backup 71):** A new fork from the Willow Landing path enters the west cart court, where rutted coarse dirt meets a cobbled loading apron. Covered two-bay store at (193,32,213), stacked directional hay and crates, weigh station and twine bench, copper bell and pull at (197,35,201), and a two-block grass rise behind the store. Walked the fork, store and west door with flight off. The click-tested unnumbered plaque at (197,34,208) ties the last boat and the Red Oven baker to the mill bell. All three stages are complete.
+- **Verification checklist used:** Save a pre-phase backup, verify all intended existing-block substitutions and open footprint, walk new public routes in both directions with flight off, and save the phase separately. Stage 2 also needs a view of the entire wheel, no unsupported sections or discolored gaps, and water unchanged along both sides of the rim. Stage 3 needs readable routes, a plausible supply flow and a photo that shows the compound in context. Record each verified phase in the changelog and gallery and preserve the pending next phase. If planning and building wakes approach together, continue the active work or leave a clear checkpoint; don't start a competing build.
 
 ## South Street Cobbler · completed 10:03 CET
 
@@ -340,7 +341,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 19. **South Street Cobbler · Built.** The leather display, furnished repair bench and history plaque are live.
 
 **Upcoming ideas, ranked** (sites tentative):
-1. **East River Watermill · Stage 2 built, queued Stage 3.** Add the grain yard, covered store and mill bell next. Wannes asked for a multi-stage large build.
+1. **East River Watermill · Built.** Mill, wheel, furnished mill floor, grain yard, bell and history plaque completed in three verified phases. Wannes asked for a multi-stage large build.
 2. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
 3. **Riverside green · Keep open.** Give the watermill one narrow link from Willow Landing; leave the rest of the floodplain unpaved and usable.
 4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
