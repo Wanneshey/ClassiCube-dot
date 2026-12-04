@@ -55,9 +55,8 @@ Start with a few sketches, then rank them by what the town needs, how much there
 5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
 
 **Queued refinements and small additions** (not assigned to a specific slot):
-1. **Watermill working floor.** Add a flour-sifting station, sack storage and mill tools at the edge of the interior. Preserve a clear through aisle, the milling equipment and the wheel.
-2. **Closed-looking doors for homes.** Survey fixed-open residential doorways and swap only the ones with a matching two-high legacy walk-through variant. Preserve clear passage, lintels and any public entrance designed to be open.
-3. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
+1. **Closed-looking doors for homes.** Survey fixed-open residential doorways and swap only the ones with a matching two-high legacy walk-through variant. Preserve clear passage, lintels and any public entrance designed to be open.
+2. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
 
 - **Lenswood connected park layout · Plan first.** Sketch a continuous walk with several distinct planting and seating areas, not just another bench. Use the existing meadow seat as a waypoint; preserve the hill, pond, boardwalk, Green Comet clue and an unpaved open centre. Survey connections and divide the work into non-destructive phases before any edits.
 - **Bridge Market Hall vendor · NPC candidate.** Start with one orchard or candle vendor at a surveyed clear spot beside a stall, not in the aisle or the doorway. Verify original skin and dialogue before considering a second character.

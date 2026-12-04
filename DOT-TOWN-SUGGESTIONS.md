@@ -11,15 +11,15 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 1. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
 
 
-2. **Watermill working floor.** Add a flour-sifting station, sack storage and tools without narrowing the main aisle.
+2. **Closed-looking house doors.** Swap fixed-open domestic doorways where compatible walk-through legacy doors fit. Keep deliberately open public entrances.
 
-3. **Closed-looking house doors.** Swap fixed-open domestic doorways where compatible walk-through legacy doors fit. Keep deliberately open public entrances.
+3. **Bridge Market Hall vendor.** Start with one vendor at a stall, off the public aisle. Consider a second only after the first fits.
 
-4. **Bridge Market Hall vendor.** Start with one vendor at a stall, off the public aisle. Consider a second only after the first fits.
-
-5. **Lenswood connected park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Preserve the existing hill, pond, boardwalk, clue and open space rather than replacing the whole park.
+4. **Lenswood connected park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Preserve the existing hill, pond, boardwalk, clue and open space rather than replacing the whole park.
 
 ## Done
+
+- **Watermill working floor · R#004.** Live north-window sifting bench, flour sacks and hand tools. Main aisle remains clear; clickable plaque at (218, 35, 199).
 
 - **Lenswood seating pocket · R#003.** Added a shaded bench, flower clusters and one lantern at the existing path bend, with a credited plaque at (148, 33, 65). The meadow stays open. This was the seating nook, not a full park redesign.
 
