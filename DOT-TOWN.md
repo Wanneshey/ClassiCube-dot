@@ -148,6 +148,18 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## South Street Cobbler · ready to survey for the 10:00 CET build
+
+One narrow boot-repair shop with a dry drop-off bench and a back workroom. The window shows one pair awaiting pickup, while the back bench shows an unfinished repair. Compared with a second classroom annex, this adds a new reason to visit the street; compared with another riverside house, it leaves room around the footbridge. A small residential court remains a stronger next housing phase than filling this gap with annexes.
+
+- **Site to survey:** Walls X98–105, Z125–130, floor Y31 if level; roof X97–106, Z124–131 at most. The previous map shows clear grass with cobbles at Z119–121. Verify current occupancy, routes, grade and upper air, including the intervening grass beside the schoolroom and the strip before the apiary. Give the door at X102 a short Dirt Path approach Z122–124; do not extend it south behind the shop or into the school garden. If there is a new feature or route in the way, keep it and survey a comparably sized street frontage elsewhere; do not widen the school or apiary road to force this site.
+- **Street front:** Use brick or plain stone under a compact dark gable. Put a recessed off-center doorway beside a tall two-wide window, a pale sill, and a simple timber overhang one block deep. The display shelf should be visible from the path, with one dark pair-shaped sample and an empty bay, not two identical full windows. End the porch canopy cleanly rather than using floating lanterns.
+- **Front room:** A flush wood floor, one worn mat at the entrance and a low drop-off counter to the left. Tuck a brown bundle against its wall-facing end and use one off-white carpet square as a claim ticket on the counter. Let the shelf under the window catch daylight. Keep a clear two-wide route to the back, without a solid counter dividing the room.
+- **Back workroom:** Put a heavier bench under a high window for daylight, with a dark stone repair surface, a single leather swatch where the block reads correctly, and a low stool; use a wall shelf to separate finished work from scraps. A hanging lamp goes under a full beam, and a small storage chest faces the clear approach rather than the wall. Keep the rear exterior as grass, with only an optional timber doorstep; there is no need to give every wall a new path or hedge.
+- **Palette to use (verified V3):** 507 Cut Sandstone for a pale sill; 547 Spruce Planks for bench tops; 158 Oak Slab-D for a shallow display shelf; 388 Brown Carpet for a leather offcut on the bench; 384 White Carpet for one claim ticket; 610 Lantern-U under a confirmed beam; 755 Chest-E if its face looks toward the aisle; 514 Dirt Path for the street spur. Check 170 Leather visually before putting it on display; do not use full blocks where they obstruct the workbench approach.
+- **Local history:** One unnumbered oak plaque near the door: “South Street Cobbler. The first job after a flood was always the schoolchildren’s boots. Leave yours on the bench if the window lamp is out.” This ties to the school without adding a required clue or NPC.
+- **Acceptance:** Cross the street spur, enter and reach both counters with flight off. Verify the window display from outside, the light mount and chest facing from inside, and a sealed roof from above. Click the history plaque, save, and capture street and workshop photos. Preserve the open grass between plots and leave school and apiary routes unchanged.
+
 ## South Street Schoolroom · completed 09:03 CET
 
 Built on the proposed site, with a walk-tested classroom and play-yard approach. Backup 55. Design brief retained below.
@@ -302,9 +314,11 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 17. **Willow Landing and Oar Shed · Built.** The short west-bank spur, dry deck, hanging light, spare-oar rack and clickable plaque are live. Leave the channel and reed pockets intact.
 
+18. **South Street Schoolroom · Built and refined.** One classroom, coat lobby, grassy play yard and walk-tested street entrance are live.
+
 **Upcoming ideas, ranked** (sites tentative):
-1. **South Street Schoolroom · Ready to survey.** One classroom, coat lobby, and open yard just off the cobbled street.
-2. **South Street mending shop · Develop later.** A compact cobbler or umbrella repair shop would support ordinary street life. Give it a distinct workbench and an entrance that doesn't crowd the classroom or repeat the Print Room.
+1. **South Street Cobbler · Ready to survey.** One narrow boot-repair shop with a window display, drop-off bench and a back workroom.
+2. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
 3. **Riverside green and longer west-bank walk · Wait for another destination.** Willow Landing already gives the bridge a short south spur; keep open floodplain rather than paving the whole bank.
 4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 
