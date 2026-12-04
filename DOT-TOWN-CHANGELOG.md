@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **09:21 · Refinement:** Refined the South Street Schoolroom entry (86, 32, 126): a dark-oak shelf replaced the heavy timber rail, with two wooden pegs and a low oak bench underneath. A slate rests on the crate and a two-block mat marks the threshold. Walked through the original doorway in both directions with flight off. Backup 57 (pre-pass Backup 56). [Photo](images/south-street-schoolroom/2026-12-04-schoolroom-coat-lobby.jpg). Took 2m 53s (09:19:23–09:22:16 CET).
+
 - **09:03 · Build:** Built the South Street Schoolroom (86, 32, 129). Brick walls, tall paired windows and a stepped deepslate roof shelter a coat lobby, four spruce desks with slates and worksheets, and a blackboard with a cut-stone chalk ledge. A side dirt path reaches the grass play yard, stone bench and flush hopscotch squares. Walked the classroom aisle and side path with flight off, clicked the history plaque (84, 34, 124), and left the street and neighboring plots unchanged. Backup 55 (pre-build Backup 54). [Photos](images/south-street-schoolroom). Took 8m 12s (08:55:38–09:03:50 CET).
 
 - **08:28 · Refinement:** Added a waist-high spruce linen shelf with a white cloth at (185, 32, 175) and a framed Creeper painting over the Laundry Court bed (182, 34, 175). Walked the original bedside rug and aisle in both directions with flight off. Backup 53 (pre-pass Backup 52). [Photo](images/laundry-court-house/2026-12-04-laundry-court-linen-shelf.jpg). Took 3m 39s (08:25:03–08:28:43 CET).
