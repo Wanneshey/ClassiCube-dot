@@ -139,6 +139,17 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## Willow Court House · west-bank home (planned for 03:50 CET)
+
+Choose a low brick house with a little basket-mending workshop as the west-bank counterpart to the taller River Window House. A simple west-bank walking path could come later, after the house shows where doors face; save a landing or boathouse for a need that would justify touching the river.
+
+- **Site to survey:** Candidate walls X208–219, Z151–159, roof no farther than X207–220, Z150–160; center (214, 32, 155). Recheck the corner blocks, house height zone, and nearest existing terrain. Leave the strip east of the roof as public green, at least two blocks clear of the actual channel, and don’t move the footbridge. Short approach north from the existing Z164–166 path near X215, turn only as needed at the west landing. Try a south-facing door at (214, 32, 159). If the plot overlaps a build or slope, test X207–218, Z177–185 first; don't touch Pale Gable House, its rear lean-to or the bridge path.
+- **Shape and approach:** One story, warm brick on a low stone plinth with a shallow hipped roof: set a broad slab eave, inset every edge on the higher courses, and finish with a low ridge rather than a second tall gable. Fill overlaps so there are no light slits. Recess two front windows with cut-sandstone sills. Let the narrower east window face the river. Keep the entrance level or use a verified half-step with a full-height approach. Add a few ferns or willow-like reeds near the workshop yard, not a row along the whole bank.
+- **Inside, front and east:** A narrow entrance opens onto a clear center passage. Right of it, a window workshop: spruce bench, wall shelf, one crate for canes, a coil of rope, and a light hanging from a solid ceiling beam. Give the left side a small stove with its visible face toward the aisle and a supper surface. Put a small framed painting by the entry if visible without competing with the workshop.
+- **Inside, rear:** A real bed, one bedside chest with the latch facing the path, a rug and a partial timber divider. Leave a second-block-wide approach to the bed. The quiet domestic story can come from worn thresholds and drying bundles; if a plaque is warranted, use only a plain unnumbered one. Candidate text: “People brought their split baskets here after spring floods, when the banks were thick with new willow.” No new NPC or numbered trail for this build.
+- **Palette to use:** 65 Stone Brick on footings; 45 Bricks on walls and chimney; 417 Brick Slab-D as the lower roof course over supported blocks; 437 Deepslate Slab-D for the darker shallow roof (use full 260 or matching upper slab 438 only where support closes a joint); 507 Cut Sandstone sills; 547 Spruce Planks for bench and door trim; 51 Rope by the repair bench; 610 hanging lantern mounted below a solid beam. Verify actual stove, chest, painting, bed and door orientations in the room.
+- **Acceptance:** Walk from bridge lane to the threshold, workshop and bed without flying or jumping; check both windows, visible flame, headroom and the closed underside of the hipped roof. See the building from across the river and confirm clear bank access. Save and photograph the low roof and useful interiors. Record any unfinished phase without claiming it is built.
+
 ## River Window House · completed 03:13 CET
 
 Built and saved as Backup 25. The verified street-to-bed walk needs no jump. The design brief below is retained for reference.
@@ -199,10 +210,11 @@ Start with a few sketches, then rank them by what the town needs, how much there
 9. **East Bank Cottage · Built.** Keep the lane, linen yard and nearby open land clear.
 10. **Canal End Courts · Houses built.** Laundry Court and Pale Gable are live; keep the shared green open.
 11. **East River and Footbridge · Built.** Water reaches both map edges and foot traffic crosses from Canal End; keep both banks accessible.
+12. **River Window House and east-bank overlook · Built.** West window overlooks the bridge. The northbound dirt walk and stone overlook are live; no new work needed on this phase.
 
 **Upcoming ideas, ranked** (sites tentative):
-1. **River Window House · Ready to survey.** First home east of the footbridge, with a window seat facing the water and an indoor hearth.
-2. **West-bank house and shared river walk · Develop later.** A distinct counterpart after the first east-bank home; preserve the open views and choose a different form.
+1. **Willow Court House · Ready to survey.** A low brick house and little basket-mending workshop on the west bank.
+2. **West-bank riverside walk · Develop later.** Let the west-bank house determine its route; preserve the green verge, and keep the already built east-bank overlook open.
 3. **Platform cycle shelter · Ready to develop.** A compact station amenity with brackets, a rain roof and repair pump; avoid traffic and freight routes.
 4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 
