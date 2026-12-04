@@ -135,6 +135,19 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## East River · crossing reach (planned at 01:50 CET)
+
+Start the requested continuous east-side river with a short, finished reach and a crossing; the full river and riverside houses are still unbuilt. A new cottage can wait for the banks to take shape, and Fountain Garden seating is a separate refinement.
+
+- Main alignment: X215–238 corridor north–south from Z0 to Z255. Pilot Z151–184, roughly X223–232, narrows to 5 blocks around the bridge then widens to 9 at the southern bend. The earlier saved map is clear; this is not live clearance. Survey the actual grass, depths, nearby work, visitor occupancy and bridge approaches, then save and verify a pre-cut backup.
+- Pilot cross-sections (Z range → inclusive X bounds): 151–152 → 225–231; 153–156 → 224–230; 157–160 → 223–229; 161 → 224–228; 162–169 → 223–227; 170 → 224–228; 171–174 → 223–229; 175–176 → 224–230; 177–178 → 223–231; 179–182 → 224–232; 183–184 → 226–232. Each strip overlaps both neighbors. Assume grass Y31 only after checking. Keep still water surface at Y30 with a continuous solid bed below, ideally Y28–29, and never leave an open trench. Keep grassy temporary banks at either end until the next reaches join. If the full pilot is too large for one safe pass, start with the narrow center reach and a bank at each end. Extend that same reach north and south in later verified passes all the way to the map edges. Do not fork existing ponds or reroute the sluice.
+- Bridge at Z164–166, with west approach from Pale Gable House's east-side path at X203; cross on a level deck toward X231. Keep a clear middle walking line with rails and end posts; orient the horizontal wood across the span, place lamps at the approaches, and leave the water unblocked underneath. Bridge support should sit just outside the active 5-block channel. If the verified crossing is occupied, survey one nearby crossing north or south before moving anything.
+- Reserve a path-width buffer and at least one future home site on each bank; exact house footprints wait until water, access and high ground are visible. Keep the outside bend open, with occasional reeds rather than a continuous hedge. Future unnumbered plaque idea, not canon: “In spring the river took the old footpath. The new bridge was set one board higher than the last flood mark.” First house can show that history with a flood mark by the entry, dry boots, a coat hook and a view from the kitchen. No NPC or clue changes in this build.
+- Palette: 9 StillWater in the channel; 12 sand on selected shallow inside turns; 246 cane in small clusters; 514 Dirt Path on approaches; 65 stone brick for abutments; 354 east–west logs in deck framing; 547 spruce planks as the walking surface; 609 standing lanterns at approaches. Use existing X-axis fence variants (568 and correctly oriented end posts) as needed.
+- Acceptance: see water at both bends and beneath deck; inspect both banks and end caps; walk west to east and back without flying, jumping, or touching water; verify neighboring paths and builds untouched; save and capture overview and bank-level crossing. If still only a section, report it as such.
+
+### Completed previous plan: Pale Gable House
+
 **Completed at 01:11 CET: Canal End Courts · Phase B, Pale Gable House.** Retained design notes below. Laundry Court house is already live at (184, 32, 172); don't rebuild it. Finish one neighboring home, rather than doing the shared green or rushing a second shell. Set pale rendered walls over a darker foot, give it a lower red roof and a shallow rear lean-to, and let the front window and recessed threshold distinguish it from Laundry Court. Keep the two roofs apart as well as the walls.
 
 - **Site:** Survey X193–200, Z169–178 south-east of the first house, above grade Y31; roof no farther west than X192 to leave X190–191 clear of the Laundry Court eaves. If a replacement site is needed, stay west of the proposed river and don't touch existing gardens. Front door near (196, 32, 169) with north approach from the dirt lane. Survey a small eastbound lane extension along Z164–166, reaching only to the house turn for this build; don't pave into the reserved river corridor or put a road through a planter.
@@ -143,14 +156,11 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 - **Palette to use (verified V3 catalogue):** 204 White Terracotta for pale render; 507 Cut Sandstone for a pronounced sill; 548 Birch Planks for interior floor and seat base; 417 Brick Slab-D for red eaves with a continuous supported roof; 215 Light Blue Terracotta for small trim; 671 Cartography Table for the writing niche; 610 Lantern-U for mounted light; Painting-N/E/S/W IDs 454–457 (not the item model 459) on a solid interior wall, after verifying the face is visible from the aisle. Use existing door and actual bed variants only after verifying orientation.
 - **Acceptance:** Do a dedicated indoor pass before closing: walk in and through the divider without flying, look back at the front door and real painting, check stove flame, hanging light and chest latch from the aisle, then check the lean-to and roof against the view from the path. Don't repeat the existing Canal End history sign. Save and photograph the front and usable interior. Keep the future bridge alignment open.
 
-## East River and Canal End crossing · owner request, survey next
+### Full river alignment (future reaches)
 
 Make a continuous north–south river meeting the map edges at Z0 and Z255, rather than a decorative pond. Use the open eastern land so no new excavation cuts the old town, both pond banks, the wash yard, current roads, or someone else's builds. An older 256×64×256 export has continuous undisturbed grass/dirt across X215–238, Z0–255 and the west bridge approach, but live ground and bedrock edges still need to be checked before cutting. Keep the river separate from the duck pond.
 
 - Reserve an editable corridor around X215–238. Candidate centerline anchors (X,Z): (222,0), (219,39), (224,76), (232,111), (229,145), (225,165), (229,195), (224,222), (221,255). Use small gradual offsets between them; no right-angle trenches. Aim for 5–7 blocks of water, widening to 9 at one gentle bend, around water Y30 and bed Y28–29. Leave grass banks near Y31; add occasional gravel/sand shelves, clustered reeds, and low one- or two-block rises where they make sense. Use contained still water, not running water, in the first test.
-- Stage first: survey both ends, existing paths and occupancy from ground/air, make a pre-river backup, and lay out two pilot bends plus the crossing reach near Z165 over verified open land. Then connect the remaining reaches through the verified corridor, check both edge transitions, inspect for dry seams and save in phases. Do not mark the river built until a continuous edge-to-edge run is verified.
-- Bridge near Z164–166 and around X220–231 after bank survey, with a timber deck on stone abutments, mapped walkable approaches and functional edge railings. The eastbound path can start by Canal End, curve into the bridge and open onto a small east-bank lane. Leave at least two unoccupied blocks around existing structures and preserve depth for riverbank plots on both sides; do not occupy them before the river, crossing and access are verified. No changes to the freight line, carriage, existing pond or other maps.
-
 # Build queue
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
@@ -170,10 +180,11 @@ Start with a few sketches, then rank them by what the town needs, how much there
 7. **South Fields Orchard and Orchard Rise · Built.** Keep open pasture between the trees, barn and low hills.
 8. **Lenswood Duck Pond · Built and refined.** Preserve the meadow and accessible bench path.
 9. **East Bank Cottage · Built.** Keep the lane, linen yard and nearby open land clear.
+10. **Canal End Courts · Houses built.** Laundry Court and Pale Gable are live; keep the shared green open.
 
 **Upcoming ideas, ranked** (sites tentative):
-1. **Canal End Courts: Pale Gable House · Ready to survey.** Finishes the pair with a different floor plan and more interior art, without claiming the shared green.
-2. **East River and Canal End bridge · Priority site survey.** Owner asked for a continuous river through the map, a crossing and room for riverbank homes. Reserve the eastern corridor now; stage the actual terrain and bridge, and do not claim them built.
+1. **East River · Priority crossing reach.** Survey and back up first; build the pilot, verify the bridge and leave both banks open. Extend the river to both map edges in later stages.
+2. **Riverbank houses · After continuous water and access.** Survey one footprint per bank. Set buildings back from the walking path and fit the foundations to the land instead of flattening the banks.
 3. **Platform cycle shelter · Ready to develop.** A compact station amenity with brackets, a rain roof and repair pump; avoid traffic and freight routes.
 4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 
