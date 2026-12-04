@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **06:04 · Build:** Built the Orchard Apiary and Wax Shed (110, 32, 141) north of South Fields Orchard. A stepped brick roof covers an open wax bench with a honeycomb sample, candle, water bucket, storage and light. The yard has two capped bee nests, a low rail, flowers and a planted two-block rise behind the shed. Walked both directions via the farm-path link, verified the chest and hive fronts, and clicked the plaque at (112, 33, 142). Existing trees, fields and NPCs were untouched. Backup 41 (pre-build Backup 40). [Photos](images/orchard-apiary-and-wax-shed). Took 7m 29s (05:57:06–06:04:35 CET).
+
 - **05:25 · Refinement:** Added a charcoal-and-teal runner to the Railway Lending Room (69, 32, 102) and a framed Creeper painting above the shelf lantern (63, 34, 102). Walked from the entrance to the shelves and back out to the street with flight off. The furnishings, plaque and book return are unchanged. Backup 38 (pre-pass Backup 37). [Photo](images/railway-lending-room/2026-12-04-lending-room-runner.jpg). Took 3m 31s (05:22:27–05:25:59 CET).
 
 - **05:05 · Build:** Built the Platform Cycle Shelter (64, 32, 89) across from Railway Station. The timber and brick canopy has three iron stands, marked bays, two hanging lights, a copper-footed repair pump, a tool shelf and a gravel roof drain. Walked both directions via the street spur, checked headroom and clicked the oak plaque (64, 33, 92). No rail, road or NPC edits. Backup 36 (pre-build Backup 35). [Photos](images/platform-cycle-shelter). Took 6m 57s (04:58:16–05:05:12 CET).

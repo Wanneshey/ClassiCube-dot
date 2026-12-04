@@ -16,6 +16,7 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 - **East Bank Cottage** (180, 34, 151): Follow the dirt lane south from the wash yard. The brick cottage sits on a stone plinth with walkable steps, a lit stove, mending table and red bed. The side yard has a linen rack, trough and folding bench. Click the history sign (181, 33, 146).
 - **Lenswood Duck Pond** (200, 31, 93): Follow the dirt path east from Lenswood’s cobblestone edge at X169, Z95–96. The meadow stays open, with a low grassy bank, a sandy shelf, reeds and a log seat. Click the sign (190, 32, 92). This is separate from the older park pond by Mira’s desk.
 - **South Fields Orchard** (111, 32, 156): Four fruit trees, a staked sapling, a compost bay and a clear aisle west of the barn. The dirt path joins the barn approach at X132, Z145. The history sign is at (121, 33, 149). Orchard Rise lies southwest, with a seat at (101, 35, 173).
+- **Orchard Apiary and Wax Shed** (110, 32, 141): North of South Fields Orchard; follow the short westbound spur from the farm path at Z145. Two capped nest stands face the little yard. Under the brick eaves, a waxing bench holds honeycomb and an unfinished candle; the water bucket and latching chest sit to either side. The oak history sign is at (112, 33, 142). [Photos](images/orchard-apiary-and-wax-shed).
 - **Siding crossing** (72, 32, 80): Two lantern posts mark the unobstructed crossing. The oak sign (70, 33, 81) tells who lights the lamps.
 - **Railway Lending Room** (69, 32, 102): On the west side of the cobblestone street southwest of the station. Look for the sheltered timber returns hatch, staggered shelves, green window cushion and lantern-lit lending desk. Inside, a charcoal-and-teal runner leads to a framed Creeper painting (63, 34, 102). Click the oak plaque (70, 34, 104): “The station porter lent the first six books. Leave one for the next reader.” [Photos](images/railway-lending-room).
 - **Platform Cycle Shelter** (64, 32, 89): On the west side of the cobblestone street from the station; take the short dirt spur at Z90–91, not the tracks. Two hanging lanterns light the iron bicycle stands, painted bay marks and a repair nook with a pump on a copper plate. A downpipe drains onto gravel behind the brick wall. Click the oak sign on the middle timber post (64, 33, 92): “Platform Cycle Shelter. Mill workers left their bicycles here before the early train. The porter kept the pump under cover.” [Photos](images/platform-cycle-shelter).
@@ -143,7 +144,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Orchard Apiary and Wax Shed · ready to survey for 06:00 CET
+## Orchard Apiary and Wax Shed · completed 06:04 CET
+
+Built on the surveyed site, with a walk-tested farm-path spur and a verified history plaque. Backup 41. Design brief retained below.
 
 Give South Fields a small working place visitors can explore, not another house. Pick the apiary over a station repair shop (too close in purpose to the new cycle shelter) or a riverside picnic shelter (the bank already has seats and needs open space). A village print room is a stronger second option later, in a different neighborhood.
 
