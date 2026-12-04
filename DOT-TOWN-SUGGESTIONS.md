@@ -4,6 +4,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
+- **Road between Lenswood’s old core and the north meadow.** Review removing the cobble divider during the old park redesign.
+
 - **Red-haired boy statue.** Proposed a statue; location and scale are not specified.
 
 ## Will do
