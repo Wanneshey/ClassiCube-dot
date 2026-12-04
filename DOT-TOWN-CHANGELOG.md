@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **15:37 · N#002 · Refinement (NPC pass):** Added Bram at the East River Watermill. Verified the click-dialogue setting and observed movement between two pauses between the west wall and the grain yard. Loading door and cart route unchanged. Custom apron skin not deployed. Backup 106. [Portrait](images/npcs/bram/2026-12-04-N002-bram-watermill.jpg).
+
 - **15:22 · Refinement · R#003:** Built the Lenswood Meadow Seat (151, 32, 65), a timber bench under a young oak beside a slight Dirt Path widening. Added a single lantern, small flower-and-fern clusters and a credited plaque (148, 33, 65). Walked to the seat with flight off and click-tested the plaque; the open meadow and clue approach were left alone. Backup 105 (pre-edit 104). [Photo](images/buildings/lenswood-park/2026-12-04-R003-lenswood-meadow-seat.jpg). Took 2m 28s (15:19:41–15:22:09 CET).
 
 - **15:05 · Build · B#002:** Opened Bridge Market Hall at (202, 32, 111). Timber frame, stepped brick roof, an orchard table, flour weigh stone, candle-and-wax stall, and a flush road threshold between existing lanterns. Walked through the hall and back without flight, checked the furnishings and tested the oak history plaque at (199, 34, 116). Backup 103 (pre-build 102). [Photos](images/buildings/bridge-market-hall). Took 6m 17s (14:59:09–15:05:27 CET).
