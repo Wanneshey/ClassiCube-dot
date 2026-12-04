@@ -152,7 +152,17 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## East River Watermill · complete
+## Far Bank Ferry Cottage · next build, site to verify
+
+Choose one modest, raised east-bank house, not a row of cottages. Its west-facing porch should look across to the mill; the ordinary home shows how the old ferry worked without adding another numbered trail. Keep the abandoned landing as a story detail only: no jetty, dam, water edits, or new NPC in this run.
+
+- **Site and proportions:** Survey X242–251, Z188–199 for the walls, X241–252, Z187–200 for the body roof, porch X239–241 around Z191–196. Visually confirm the river edge, current builds, and ground heights. Maintain at least two open blocks to unrelated work and a grassy strip by the river. Keep the cottage set back; if that site fails, survey the same width around Z214–225 farther south, not right on the water. Start at the east end of the existing wooden footbridge, not the new road bridge at Z120. Follow the east-bank path and make only a narrow spur from the existing route near X233/Z173 across verified grass. Do not straighten or pave the entire shore.
+- **Land and form:** Shape a low uneven grass shoulder first, with the main floor on a one-block plinth (target Y32 over Y31 ground, confirm live). Stagger the short half-step access so it is walkable with flight off, not a high platform. Compact hipped or north–south gabled red-clay roof over pale plaster and dark timber, contrasted with a rough lower stone skirt. West window and covered bench face the mill. Use lower trim slabs over a sealed roof, not instead of it. Add a low flood mark in mossy stone on one porch pier and one unpaved verge, not a paved lawn.
+- **Floor plan:** Use the west-side door from the porch, and keep an uninterrupted 2-block aisle. At the north stove end, put a lit stove with its visible face toward that aisle, a pot shelf, simple supper table, and a tiny folded cloth. At the south end, screen a two-piece bed and front-facing chest behind a low divider; use a bedside candle and a framed picture on a solid wall, not over the sightline. In the porch corner, hang a coil of rope beside a weathered timber post and leave the seat and exit reachable. Add a plain plaque with correct wall backing: “The ferryman kept the rope high when the river rose. On still mornings he could hear the mill bell before he could see the boats.” Do not add a quest or move any existing clue.
+- **Palette to use (verified V3):** 505 mossy stone brick for the flood-marked plinth; 204 white terracotta for limewashed walls; 548 birch planks for the supper table; 417 lower brick slab for roof eave trim; 610 hanging lantern mounted below the porch beam; 384 white carpet for folded linen; 460–467 oriented bed head and foot, choose the matched pair after checking room orientation; 454–457 wall picture, choose by actual backing. Verify the furnace face, rope placement and sign direction in-game.
+- **Checks before reporting:** Walk from the bridge path to the porch, in through the door, to the bed and out with flight off. Check the porch view, roof overlap, furnace face, physically supported furniture, and the clickable sign. Take an exterior view showing the river and a close interior view. If the approach passes another house’s garden or cuts a river verge, shift the spur instead of changing that house or the bank.
+
+## Completed build: East River Watermill
 
 Wannes asked for a substantial build, not another one-room cottage, and explicitly approved splitting it over runs. Build a water-powered grain mill at the south bend, with a large waterwheel, a furnished mill floor, and a grain yard. Aim for roughly 36×28 blocks of overall work, including open yard, rather than a single huge box. The mill bell already appears on Willow Landing's history plaque; give that link a physical destination, not a new numbered clue.
 
@@ -340,11 +350,14 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 19. **South Street Cobbler · Built.** The leather display, furnished repair bench and history plaque are live.
 
+20. **East River Watermill · Built.** Mill, wheel, furnished mill floor, grain yard, bell and history plaque completed in three verified phases.
+
 **Upcoming ideas, ranked** (sites tentative):
-1. **East River Watermill · Built.** Mill, wheel, furnished mill floor, grain yard, bell and history plaque completed in three verified phases. Wannes asked for a multi-stage large build.
+1. **Far Bank Ferry Cottage · Ready to survey.** A compact raised home with a porch facing the watermill. Fills an east-bank gap without making the whole shore a continuous neighborhood.
 2. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
-3. **Riverside green · Keep open.** Give the watermill one narrow link from Willow Landing; leave the rest of the floodplain unpaved and usable.
+3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
 4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
+5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
 
