@@ -48,7 +48,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 24. **Mill Lane Cottages · First house built (B#003).** Furnished brick house west of the mill road, with an herb strip and covered log store.
 
 **Upcoming ideas, ranked** (sites tentative):
-- **South Bank Coal Mine · Stage 2 planned for refinement.** Add a lit main gallery, coal face, timber branch and winch branch off the existing first working. Target 23:20 CET on 4 December, once the earlier build releases the map. Pass below other work only where the rock shell is confirmed. [Layout and visual checks](DOT-TOWN.md#stage-2-branching-galleries).
+- **South Bank Coal Mine · Stage 2 open (R#010).** Three-wide west gallery, worked coal face, north timber store and south winch bay with backed wayfinding signs. Original surface and stairs unchanged. [Galleries](DOT-TOWN.md#stage-2-branching-galleries).
 1. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
 2. **Mill Lane Gardener’s Cottage · Built (B#011).** Furnished second home, covered potting bench and raised seed beds connected by a short path. Keep the shared green open. [Result](DOT-TOWN.md#next-build-plan-mill-lane-gardeners-cottage).
 3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.

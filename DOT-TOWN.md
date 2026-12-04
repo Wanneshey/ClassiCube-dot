@@ -253,6 +253,8 @@ Replaced the steep old hill and small platform with a two-block-high summit and 
 
 ### Stage 2: Branching galleries
 
+**Open (R#010):** At (171, 25, 239), turn west through the timber portal. The lit three-wide main gallery runs to the coal face at (144, 26, 239). Turn south at X161 for the winch and tubs, or north at X155 for the timber-and-tools store. The two clickable plaques, at (163, 26, 240) and (157, 26, 238), point back to the stairs. Original surface entrance and first working retained. Both chambers were walked from the gallery and back. Backup 163 (pre-edit 162). [Main gallery](images/buildings/south-bank-coal-mine/2026-12-04-R010-main-gallery.jpg) · [Coal face](images/buildings/south-bank-coal-mine/2026-12-04-R010-coal-face.jpg) · [Timber store](images/buildings/south-bank-coal-mine/2026-12-04-R010-timber-store.jpg) · [Winch bay](images/buildings/south-bank-coal-mine/2026-12-04-R010-winch-bay.jpg).
+
 Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ```text
