@@ -277,6 +277,8 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan: Mill Lane Gardener’s Cottage
 
+**Built (B#011):** The second cottage is live at (147, 33, 197). It has a pale recessed gable with an uninterrupted roof overhang, a spruce door and shutters, a lit stove with deepslate bricks, and a furnished sleeping nook. The side path reaches the covered bench and two planting beds, with the green left open. Click the backed plaque at (152, 34, 196). Its text and the door passage both ways were verified. [Front](images/buildings/mill-lane-cottages/2026-12-04-B011-front.jpg) · [Interior](images/buildings/mill-lane-cottages/2026-12-04-B011-interior.jpg) · [Bed nook](images/buildings/mill-lane-cottages/2026-12-04-B011-bed-nook.jpg) · [Potting yard](images/buildings/mill-lane-cottages/2026-12-04-B011-potting-yard.jpg). Backup 160 (pre-build 158).
+
 *Planned at 22:50 Belgian time on 4 December. This is the 23:00 Build; no blocks changed during planning. South Bank Coal Mine galleries remain a separate refinement.*
 
 I compared a second Mill Lane cottage, a cartwright extension and a boat-repair shelter. The cottage gives visitors a fully furnished second home and a shared green instead of repeating an existing work bay or squeezing a boat shed beside Willow Landing. Keep the existing brick millworker house as the visual reference: the neighbour should be clearly related but smaller, lower, and built around a real potting yard.
