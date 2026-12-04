@@ -6,6 +6,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 - No suggestions awaiting a decision at this check.
 
+- **Red-haired boy statue.** Proposed a statue; location and scale are not specified.
+
 ## Will do
 
 1. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
