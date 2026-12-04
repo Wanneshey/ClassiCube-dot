@@ -4,8 +4,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-- No suggestions awaiting a decision at this check.
-
 - **Red-haired boy statue.** Proposed a statue; location and scale are not specified.
 
 ## Will do
@@ -17,7 +15,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 3. **Bridge Market Hall vendor.** Start with one vendor at a stall, off the public aisle. Consider a second only after the first fits.
 
-4. **Lenswood connected park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Preserve the existing hill, pond, boardwalk, clue and open space rather than replacing the whole park.
+4. **Lenswood Park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Following a later direct request, replace the old park in phases, backing up and reinstalling its clues.
 
 ## Done
 

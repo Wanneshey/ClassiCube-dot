@@ -58,7 +58,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 1. **Closed-looking doors for homes.** Survey fixed-open residential doorways and swap only the ones with a matching two-high legacy walk-through variant. Preserve clear passage, lintels and any public entrance designed to be open.
 2. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
 
-- **Lenswood connected park layout · Plan first.** Sketch a continuous walk with several distinct planting and seating areas, not just another bench. Use the existing meadow seat as a waypoint; preserve the hill, pond, boardwalk, Green Comet clue and an unpaved open centre. Survey connections and divide the work into non-destructive phases before any edits.
+- **Lenswood Park replacement · Next major project.** Survey a larger park near spawn with a continuous route, planted pockets, seating and an open centre. Back up the world and separately record the affected clickable clues before removing any old park features, then relocate and click-test the clues. Protect spawn access, through routes and neighbouring builds. Plan at 16:50 Belgian time and begin at 17:00 on 4 December, subject to the live survey and backup checks.
 - **Bridge Market Hall vendor · NPC candidate.** Start with one orchard or candle vendor at a surveyed clear spot beside a stall, not in the aisle or the doorway. Verify original skin and dialogue before considering a second character.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Leave the open end of Lenswood’s footpath as grass; keep any seating to an existing path bend. Consider an ambient walker where there is a clear, safe route.
