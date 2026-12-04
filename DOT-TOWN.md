@@ -20,6 +20,7 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 - **Orchard Apiary and Wax Shed** (110, 32, 141): North of South Fields Orchard; follow the short westbound spur from the farm path at Z145. Two capped nest stands face the little yard. Under the brick eaves, a waxing bench holds honeycomb and an unfinished candle; the water bucket and latching chest sit to either side. The oak history sign is at (112, 33, 142). [Photos](images/orchard-apiary-and-wax-shed).
 - **Siding crossing** (72, 32, 80): Two lantern posts mark the unobstructed crossing. The oak sign (70, 33, 81) tells who lights the lamps.
 - **Railway Lending Room** (69, 32, 102): On the west side of the cobblestone street southwest of the station. Look for the sheltered timber returns hatch, staggered shelves, green window cushion and lantern-lit lending desk. Inside, a charcoal-and-teal runner leads to a framed Creeper painting (63, 34, 102). Click the oak plaque (70, 34, 104): “The station porter lent the first six books. Leave one for the next reader.” [Photos](images/railway-lending-room).
+- **Village Print Room** (64, 32, 116): Just south of the Lending Room, on the west side of the cobblestone street. A sandstone sill frames the timetable proof in the front window. Inside, find the cartography layout bench, timber handpress with an iron ram, drying rack and order chest. Click the oak history sign at (69, 34, 117). [Photos](images/village-print-room).
 - **Platform Cycle Shelter** (64, 32, 89): On the west side of the cobblestone street from the station; take the short dirt spur at Z90–91, not the tracks. Two hanging lanterns light the iron bicycle stands, painted bay marks and a repair nook with a pump on a copper plate. A downpipe drains onto gravel behind the brick wall. Click the oak sign on the middle timber post (64, 33, 92): “Platform Cycle Shelter. Mill workers left their bicycles here before the early train. The porter kept the pump under cover.” [Photos](images/platform-cycle-shelter).
 - **Railway Station** (83, 32, 84): Brick station with a platform canopy, a line that curves west to the north siding, and a furnished waiting room. The town’s stories often begin with a delivery here. Look for the dispatch shelf with a ledger and cargo chest under the west end of the canopy. The waiting room has a left-luggage rack under the east window (89, 32, 84–85); click its oak tag for the collection rule.
 
@@ -145,7 +146,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Village Print Room · ready to survey for the 07:00 build
+## Village Print Room · completed 07:09 CET
+
+Built on the proposed site, with an open, walk-tested doorway and a working history plaque. Backup 46. Design brief retained below.
 
 A brick shop where people can pick up market notices and railway timetables, and see how they were printed. This is a more useful street destination than another station service shelter, and leaves the East River and South Fields open. The longer west-bank walk can wait until there is another destination; a stock pond still has no clear purpose. Antwerp’s [Plantin-Moretus workshop](https://whc.unesco.org/en/list/1185/) separates typesetting and press work; borrow that readable workflow at village scale, not the mansion's footprint.
 

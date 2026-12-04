@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **07:09 · Build:** Built the Village Print Room (64, 32, 116), a brick storefront south of the Railway Lending Room. A deepslate roof shelters the timber handpress, drying rack, lantern-lit timetable proof counter and order chest. Walked in and out at street level with flight off and clicked the oak history sign (69, 34, 117). The cobblestone street and the low rise behind the shop were left unchanged. Backup 46. [Photos](images/village-print-room). Took 5m 43s (07:03:37–07:09:20 CET).
+
 - **06:24 · Refinement:** Added a hanging rope to the South Fields well (150, 32, 147) and a flush, worn apron of coarse earth and cobbles at the rim. Walked both sides with flight off and saw Nele stop in her usual place. Chest, bucket, wheat and paths unchanged. Backup 43 (pre-refinement Backup 42). [Photos](images/south-fields-farm). Took 3m 46s (06:20:34–06:24:20 CET).
 
 - **06:04 · Build:** Built the Orchard Apiary and Wax Shed (110, 32, 141) north of South Fields Orchard. A stepped brick roof covers an open wax bench with a honeycomb sample, candle, water bucket, storage and light. The yard has two capped bee nests, a low rail, flowers and a planted two-block rise behind the shed. Walked both directions via the farm-path link, verified the chest and hive fronts, and clicked the plaque at (112, 33, 142). Existing trees, fields and NPCs were untouched. Backup 41 (pre-build Backup 40). [Photos](images/orchard-apiary-and-wax-shed). Took 7m 29s (05:57:06–06:04:35 CET).
