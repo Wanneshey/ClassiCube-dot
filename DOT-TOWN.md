@@ -346,8 +346,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 ## Will do
 
 1. **Street lanterns.** Add a short, regularly spaced run of fixed lantern posts where it helps visitors follow an existing route. Keep open ground and sightlines clear; daylight sensors aren’t part of this plan.
-2. **Lenswood Park seating, flowers and lighting.** Use the suggestion in part: add a few planted areas, seats and lanterns near Lenswood’s paths instead of building a second park or filling the meadow.
-3. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
+2. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
 
 ## Done
 
