@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **19:38 · Direct request:** Added Leather Boots (69) to the Dot Town palette as a non-colliding placeable sprite with the vanilla Java 26.3 brown leather art. Used a single tile freed by sharing a pixel-identical Iron Axe texture; no existing artwork changed. Verified the new boots at (105, 33, 124) on the cobbler’s drop-off crate. Backup 135 (pre-edit 134). [Photo](images/buildings/south-street-cobbler/2026-12-04-leather-boots.jpg).
+
 - **19:22 · Refinement · R#007:** Fitted an oak after-hours boot drop-off bench and a leather crate on a small stone footing beneath the South Street Cobbler canopy at (104, 32, 124). The original flood-and-boots plaque was click-tested; the doorway was walked both ways and the lane is unchanged. Backup 133 (pre-refinement 132). Took 1m 38s (19:20:52–19:22:30 CET). [Photo](images/buildings/south-street-cobbler/2026-12-04-R007-boot-dropoff.jpg).
 
 - **19:10 · Build · B#006:** Replaced Lenswood’s old east mound with two low grassy shelves, a young oak and a short dirt turnout to a lantern bench at (158, 32, 87). Rechecked the outline at walking height, softened the terrace corners, walked both directions and into the keeper’s nook, and clicked the original sledding plaque and Jade #7. The south oak, Mira, the road, the pond and the bridge are untouched. Backup 131 (pre-build 130). Took 7m 20s (19:03:10–19:10:30 CET). [Overview](images/buildings/lenswood-park/2026-12-04-B006-east-bank-overview.jpg) · [Approach](images/buildings/lenswood-park/2026-12-04-B006-east-walk-approach.jpg) · [Seat](images/buildings/lenswood-park/2026-12-04-B006-bridge-view-seat.jpg).
