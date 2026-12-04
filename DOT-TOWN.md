@@ -142,6 +142,17 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## Platform Cycle Shelter · 04:50 CET · proposed
+
+Choose a small covered cycle stand on the town side of Railway Station. Two riverside houses and their footpaths are already live; keep the banks open rather than adding a third house straight away. A longer west-bank walk can wait until it has another destination, and a stock pond would take more open ground without solving a current need.
+
+- **Site to survey:** Candidate footprint X60–68, Z87–91, around (64, 32, 89), with roof no farther than X59–69, Z86–92. The earlier saved map shows grass with clear air on this rectangle; survey live corners, neighbors, sightlines and approach first. Face the opening toward the cobblestone street at X71–73; connect with a short grass-only Dirt Path spur at Z90–91, leaving the street, lending room and crossing untouched. Stay off rails and the north freight lane. If occupied, inspect a smaller five-by-four stand on the same station-side verge first; if that pinches circulation, defer instead of moving a road or putting it at the busy rail crossing.
+- **Street and structure:** West-to-east three-part layout: repair nook, two or three cycle bays, and an open east entry facing the road. Use a dark single-slope rain roof (high over the open south/east approach, low at the north wall), stone-brick footings and brick or timber end returns. Put a short chain/downspout or a legible timber surrogate at the low, west end with a catch basin on grass. Keep a two-wide clear aisle under the front edge; sightline from the street should show the racks, not a solid end wall.
+- **Under the roof:** Set short parallel iron-bar stands with gaps between them, distinguishing them from a fence. Try one two-wheel cycle silhouette only if it reads at eye height and leaves two real slots empty. Put the little repair pump and hose against the west end so visitors can walk past it; add a spruce maintenance shelf, a single oil/tool crate, and a hanging light clipped to a solid rafter, never in the aisle. Keep the floor level and put the conspicuous rain-worn strip under the eave rather than carpeting the verge with paving.
+- **Palette to use (V3 verified names and IDs):** 564 Iron Bars-NS for short stand runs; 566 Iron Bars Post for their exposed ends or the pump shaft; 437 Cobbled Deepslate Slab-D for the shallow roof; 547 Spruce Planks for shelf and woodwork; 65 Stone Brick for footings; 610 Lantern-U for a hanging light; 514 Dirt Path for the short street spur; 727 oak wall sign only on a verified north backing. Use full deepslate cores where needed to close slab gaps; check rail shape and lamp anchor from the aisle.
+- **Local history, optional:** Racks and a worn pump should communicate the use without a numbered clue. If a credible backing exists near the entry, one plain wall sign can read: “Platform Cycle Shelter. Mill workers left their bicycles here before the early train. The porter kept the pump under cover.” No new NPC or route changes.
+- **Acceptance:** Walk from the cobblestones to the racks and back without jumping or going onto rail ballast. Check two open bays, arm's reach to the pump, hanging lantern clearance, a clean roof edge and legible view from the station side. Save and photograph the approach and sheltered details. If needed, finish the canopy and an accessible path first, then checkpoint the fittings rather than rushing.
+
 ## Willow Court House · completed 04:05 CET
 
 Built and saved as Backup 30. The verified entrance and central aisle are walkable. Retained design brief follows.
@@ -170,7 +181,7 @@ Choose a private home on the east bank over a west-bank twin (hold for contrast)
 
 ## East River · completed 02:10 CET
 
-The continuous river and footbridge are live and saved as Backup 22 (pre-cut Backup 21). The surveyed design notes below are retained for reference. Riverside houses are still unbuilt; keep their approach and the meadow open.
+The continuous river and footbridge are live and saved as Backup 22 (pre-cut Backup 21). The surveyed design notes below are retained for reference. Willow Court and River Window House now anchor the two approaches; keep their paths and the remaining meadow open.
 
 - Main alignment: X215–238 corridor north–south from Z0 to Z255. Pilot Z151–184, roughly X223–232, narrows to 5 blocks around the bridge then widens to 9 at the southern bend. The earlier saved map is clear; this is not live clearance. Survey the actual grass, depths, nearby work, visitor occupancy and bridge approaches, then save and verify a pre-cut backup.
 - Pilot cross-sections (Z range → inclusive X bounds): 151–152 → 225–231; 153–156 → 224–230; 157–160 → 223–229; 161 → 224–228; 162–169 → 223–227; 170 → 224–228; 171–174 → 223–229; 175–176 → 224–230; 177–178 → 223–231; 179–182 → 224–232; 183–184 → 226–232. Each strip overlaps both neighbors. Assume grass Y31 only after checking. Keep still water surface at Y30 with a continuous solid bed below, ideally Y28–29, and never leave an open trench. Keep grassy temporary banks at either end until the next reaches join. If the full pilot is too large for one safe pass, start with the narrow center reach and a bank at each end. Extend that same reach north and south in later verified passes all the way to the map edges. Do not fork existing ponds or reroute the sluice.
@@ -217,11 +228,12 @@ Start with a few sketches, then rank them by what the town needs, how much there
 11. **East River and Footbridge · Built.** Water reaches both map edges and foot traffic crosses from Canal End; keep both banks accessible.
 12. **River Window House and east-bank overlook · Built.** West window overlooks the bridge. The northbound dirt walk and stone overlook are live; no new work needed on this phase.
 
+13. **Willow Court House and workshop path · Built.** The dirt path reaches the drying rack and reed crate without paving the bank. Jef has his own entry under residents.
+
 **Upcoming ideas, ranked** (sites tentative):
-1. **Willow Court House · Ready to survey.** A low brick house and little basket-mending workshop on the west bank.
-2. **West-bank riverside walk · Develop later.** Let the west-bank house determine its route; preserve the green verge, and keep the already built east-bank overlook open.
-3. **Platform cycle shelter · Ready to develop.** A compact station amenity with brackets, a rain roof and repair pump; avoid traffic and freight routes.
-4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
+1. **Platform Cycle Shelter · Ready to survey.** A town-side canopy with iron stands and a sheltered repair pump, east-facing toward the road instead of spilling onto the tracks.
+2. **Longer west-bank walk · Develop later.** The workshop access is already built. Wait for a second destination, keep the river verge grassy, and preserve the east-bank overlook.
+3. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
 
