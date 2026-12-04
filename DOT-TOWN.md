@@ -59,7 +59,9 @@ Mira and Mara have custom skins.
 
 - **The Red Oven baker**: Els handles the bakery doorstep pickup, takes the crate inside and unpacks it at the pantry. The baker also appears in the Green Comet story.
 
-- **Copper Sky observers**: An unnamed group who fitted the telescope lens and took a small chip from the shard. Mentioned in the clues, not yet placed as characters.
+- **Ida, Copper Sky Observatory night-watch keeper** (87, 33, 103): Stands beside the night chart desk in a navy coat with a teal scarf and star badge. Her click dialogue reads: “The clock tells me when to start a watch. The four stars tell me where to point.” She does not give a numbered clue. [Portrait](images/ida/2026-12-04-ida-observatory.jpg).
+
+- **Copper Sky observers**: The group who fitted the telescope lens and took a small chip from the shard. Ida’s dialogue describes present-day watch practice, not a change to the original clue sequence.
 
 - **Mara, lockkeeper**: Walks a short route along the east towpath between Z135 and Z138. She remembers prying crate 04 out of the sluice.
 
