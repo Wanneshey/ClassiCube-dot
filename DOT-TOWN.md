@@ -6,7 +6,11 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 ## Building palette
 
-Use vanilla wood going forward; the existing dyed planks are preserved for old builds. All 13 vanilla plank textures are on Dot Town: oak (5), dark oak (261), spruce through pale oak (547–556), and poplar (68). Full-height non-colliding legacy doors are spruce (66), birch (67), oak (601), iron (602), and dark oak (603). Other Minecraft doors and additional log variants are not installed. Leather Boots (69) are a placeable, non-colliding decorative sprite using the vanilla 26.3 item art. The two Iron Axe variants share an identical atlas tile. The active Dot Town level pack is [Leather Boots](https://renderer-test.classicube-dot.pages.dev/dot-town-leather-boots.zip).
+Use vanilla wood going forward; the existing dyed planks are preserved for old builds. All 13 vanilla plank textures are on Dot Town: oak (5), dark oak (261), spruce through pale oak (547–556), and poplar (68). Full-height non-colliding legacy doors are spruce (66), birch (67), oak (601), iron (602), and dark oak (603). Other Minecraft doors and additional log variants are not installed. Leather Boots (69) are a placeable, non-colliding decorative sprite using the vanilla 26.3 item art. The two Iron Axe variants share an identical atlas tile. The active Dot Town level pack is [Vanilla Wood Trapdoors](https://renderer-test.classicube-dot.pages.dev/dot-town-wood-trapdoors.zip). It includes all previous art and the Leather Boots.
+
+**Decorative trapdoors (closed / open N / E / S / W):** Oak **70 / 71 / 72 / 73 / 74**; Spruce **127 / 128 / 129 / 130 / 193**; Dark Oak **220 / 221 / 222 / 490 / 491**. Closed is a bottom-mounted 3/16-high hatch. Open is a 3/16-thick upright panel hugging the named edge. Use the exact block ID for the desired orientation when building with commands; these poses do not toggle on click. [Live palette comparison](images/palette-updates/2026-12-04-wood-trapdoors.jpg).
+
+**Future atlas space:** Map-wide counts on 4 December found no Nether Quartz items (473, tile 353), Redstone Dust items (169, tile 226), Wither Skeleton Skulls (608, 731–733, six shared face tiles 486–491), or dyes (621–636). All remain installed. Reverify placement and face references when choosing space for logs; keep quartz building blocks separate. Beacon Beam and Etho Slabs were removed from the local inventory, but leave their snow and TNT textures intact.
 
 # Around town
 
