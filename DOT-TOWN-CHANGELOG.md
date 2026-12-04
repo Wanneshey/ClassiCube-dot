@@ -6,7 +6,7 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
-- **18:12 · Build · B#005:** Opened the dry east park walk and built Mira’s new stone and timber keeper nook. Moved Mira unchanged and transferred Jade #7 intact to (158, 33, 92), click-tested it, and removed the retired duplicate and desk pieces. Matched planted approaches at the through road. Kept the other signs, roads and both ponds available. Backup 127 (pre-build 126). Took 8m 50s (18:03:33–18:12:23 CET, start post to private outcome note; Discord end unconfirmed). [Nook](images/buildings/lenswood-park/2026-12-04-B005-mira-desk.jpg) · [Approach](images/buildings/lenswood-park/2026-12-04-B005-east-walk.jpg).
+- **18:12 · Build · B#005:** Opened the dry east park walk and built Mira’s new stone and timber keeper nook. Moved Mira unchanged and transferred Jade #7 intact to (158, 33, 92), click-tested it, and removed the retired duplicate and desk pieces. Matched planted approaches at the through road. Kept the other signs, roads and both ponds available. Backup 127 (pre-build 126). Took 8m 50s to the verified private outcome note. Discord start-to-end was 10m 17s (18:03:33–18:13:50 CET), including recovery of the missing end post; both photos were delivered. [Nook](images/buildings/lenswood-park/2026-12-04-B005-mira-desk.jpg) · [Approach](images/buildings/lenswood-park/2026-12-04-B005-east-walk.jpg).
 
 - **17:37 · N#004 · Refinement (NPC pass):** Added Anke at the Orchard Apiary waxing bench. Verified the hand-drawn straw hat and smock in game and her click dialogue about market candles. Farm path and shed entrance stay clear; no lore or freight route changed. Backup 125. [Portrait](images/npcs/anke/2026-12-04-N004-anke-orchard-apiary.jpg).
 
