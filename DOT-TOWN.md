@@ -152,7 +152,17 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Far Bank Ferry Cottage · next build, site to verify
+## South Street Cartwright Yard · next build, site to verify
+
+Build a working cart-repair yard with a road entrance, covered repair bay and separate visitor access. It's a different job from the railway’s freight wagon and the mill’s grain store: this is where a worn cart comes to have a wheel replaced. No plugin, NPC or numbered clue is needed.
+
+- **Site and road:** Survey the west bank just south of the existing three-wide South Street cobble, around X182–199, Z123–146. Proposed compound center (190, 32, 134), with cart entrance X188–190 at Z122, connecting directly to the existing road at Z121. This is a survey candidate, not claimed open: verify land use, ground, overhangs, current routes and clearance to neighbors and the river. Keep a minimum two-block buffer beyond roof or fence and keep the future mill road corridor open; agree the alignment with the road refinement by using a shared street junction, not a blocking wall. If the plot is occupied, shift to X193–210 over the same Z band only if floodplain, routes and buffer are safe; otherwise use a verified road-frontage plot inland or defer. Don't route carts to it through a footpath, live rail or another yard.
+- **Phase 1, use this build slot:** At compatible ground height (target surface Y31), run three-wide cobble off South Street, then open into a roughly 9×8 turning apron. Center the apron on the same axis as the entrance (candidate X185–193, Z126–134). Match cobble at the mouth, then use coarse dirt between parallel wheel tracks closer to the bay. Fit a repair shelter around X183–196, Z136–144: rugged stone-brick pad, tall open cart mouth facing north near X188–191, framed corners, one braced open side and a complete pitched roof over the work area. In the first finished checkpoint add a static wheel on a trestle, a rim shelf, and a visible axle rest. Shorten no roof support or wall to cram in decoration. Leave an independent dirt-path visitor spur along the east edge, with a viewing point outside the cart envelope. Don't put a stile or step in the main cart lane.
+- **Phase 2, only if Phase 1 is verified and time remains or in a later build:** Finish a compact attached joinery room on the quieter side of the repair bay. Keep a two-block aisle from door to bench. Set out a marking template, loose wooden spokes on a supported rack, wooden offcuts and a chest with its handle facing the aisle. Put an unnumbered worker's-history plaque by the visitor entry: “Cartwright Yard. When the flour carts came down from the bridge, the owner listened for a loose iron rim before he opened the gate.” For a closed-looking joinery entrance, use legacy 601–603 and verify passage.
+- **Palette to use (verified V3):** 242 coarse dirt for worn apron seams; 504 cracked stone brick on the low footing; 353/354 oriented oak log for lengthwise timbers and the static axle; 547 spruce planks for the bench and covered bay; 566 iron-bar post for a grounded jack detail if it reads clearly; 610 hanging lantern mounted below a solid beam; 603 legacy dark oak door only if the enclosed joinery is built. Use ordinary cobblestone for the street connection, full roof blocks for weather closure, and Dirt Path 514 for the independent visitor line.
+- **Before reporting:** From South Street walk to the apron and into the bay, then check the visitor route separately without flight. Verify the roof and lintel straight on, look at bench and floor-level support from visitor height, and check overhead confirmation of the open turning footprint. If phased, finish and save a usable road, open apron and repair bay before calling Phase 1 complete; don't claim the joinery room before it exists.
+
+## Completed build brief: Far Bank Ferry Cottage
 
 Choose one modest, raised east-bank house, not a row of cottages. Its west-facing porch should look across to the mill; the ordinary home shows how the old ferry worked without adding another numbered trail. Keep the abandoned landing as a story detail only: no jetty, dam, water edits, or new NPC in this run.
 
@@ -350,10 +360,12 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 19. **South Street Cobbler · Built.** The leather display, furnished repair bench and history plaque are live.
 
-20. **East River Watermill · Built.** Mill, wheel, furnished mill floor, grain yard, bell and history plaque completed in three verified phases.
+20. **East River Watermill · Built.** Mill, wheel, furnished mill floor, grain yard, bell and history plaque completed in three verified phases. A separate cart road remains a refinement priority.
+
+21. **Far Bank Ferry Cottage · Built.** Raised cottage and footpath south of the timber footbridge; table, bed and lintel fixed. The dark oak legacy door (603) is fitted and passage is verified both ways.
 
 **Upcoming ideas, ranked** (sites tentative):
-1. **Far Bank Ferry Cottage · Ready to survey.** A compact raised home with a porch facing the watermill. Fills an east-bank gap without making the whole shore a continuous neighborhood.
+1. **South Street Cartwright Yard · Ready to survey.** Road entrance and turning apron, repair bay with wheel and axle props, then a later joinery room if space allows.
 2. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
 3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
 4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
