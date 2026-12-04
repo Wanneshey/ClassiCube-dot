@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **13:29 · Direct request:** Replaced the Fountain Garden’s two-tier legacy rails with 56 directional oak fences. Kept the original timber posts, entrance and flowerbeds. Confirmed no legacy rails remain in the garden and saved Backup 92 (pre-edit 91). [Photo](images/fountain-garden).
+
 - **13:22 · Direct request:** Retired the four Eye of Ender variants (734–737) on Dot Town after counting zero placed copies across the entire map. The regular Eye of Ender item and copper ingot remain; no texture tiles were repainted and no other directional definitions changed.
 
 - **13:20 · Refinement · R#001:** Built the three-wide East River Watermill cart road from the South Street junction (171, 32, 120), via the west bend around the cottages and the lantern-marked turn at Z199, to the existing mill loading apron. Click-tested the wayfinder (169, 33, 124), walked the road into the west door without flight, and independently checked the preserved riverside Dirt Path to the north entrance. Backup 89 (pre-pass 88). [Photos](images/east-river-watermill). Took 5m 11s (13:16:16–13:21:27 CET).
