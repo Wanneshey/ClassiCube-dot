@@ -66,7 +66,7 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 - **21:02 · Build:** Planted South Fields Orchard west of the barn (111, 32, 156): four fruit trees, a staked sapling, a broad aisle and a bench with windfall crates. Walked the dirt path and checked the history plaque at (121, 33, 149).
 
-- **20:23 · Refinement:** Recessed the Railway Lending Room’s book return at (69, 33, 104), adding a spruce backing and hanging lantern without blocking the entrance.
+- **20:23 · Refinement:** Recessed the Railway Lending Room’s book return at (69, 33, 104), adding a spruce backing and hanging lantern without blocking the entrance. [Photo](images/railway-lending-room/2026-12-03-lending-room-return-slot.jpg).
 
 - **19:59 · Build:** Opened the Railway Lending Room southwest of the station (entrance 69, 32, 102; walls X61–69, Z98–105). Built the sheltered returns hatch, staggered shelves, green window cushion and lantern-lit lending desk. Walked inside and back out from the street; read the porter’s plaque at (70, 34, 104). Existing lanes and freight routes were left alone. [Photos](images/railway-lending-room).
 - **19:42 · Direct request:** Verified the first unassisted flour delivery in Dot Town. Tuur unloaded a crate, Sofie took it to the Red Oven, the receiving bench and pantry props appeared and cleared, and Sofie returned to the wagon. The separate multi-stop upgrade is not active yet.
