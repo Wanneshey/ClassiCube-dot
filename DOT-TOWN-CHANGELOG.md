@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **18:25 · Refinement · R#006:** At the South Street Schoolroom, added a clickable railway-timetable sum to the blackboard (86, 34, 132) and a supported wooden pointer alongside it. Click-tested the lesson and walked the main aisle and doorway; unchanged history plaque and Lien’s route. Backup 129 (pre-refinement 128). Took 2m 59s (18:22:23–18:25:22 CET). [Classroom photo](images/buildings/south-street-schoolroom/2026-12-04-R006-railway-lesson.jpg).
+
 - **18:12 · Build · B#005:** Opened the dry east park walk and built Mira’s new stone and timber keeper nook. Moved Mira unchanged and transferred Jade #7 intact to (158, 33, 92), click-tested it, and removed the retired duplicate and desk pieces. Matched planted approaches at the through road. Kept the other signs, roads and both ponds available. Backup 127 (pre-build 126). Took 8m 50s to the verified private outcome note. Discord start-to-end was 10m 17s (18:03:33–18:13:50 CET), including recovery of the missing end post; both photos were delivered. [Nook](images/buildings/lenswood-park/2026-12-04-B005-mira-desk.jpg) · [Approach](images/buildings/lenswood-park/2026-12-04-B005-east-walk.jpg).
 
 - **17:37 · N#004 · Refinement (NPC pass):** Added Anke at the Orchard Apiary waxing bench. Verified the hand-drawn straw hat and smock in game and her click dialogue about market candles. Farm path and shed entrance stay clear; no lore or freight route changed. Backup 125. [Portrait](images/npcs/anke/2026-12-04-N004-anke-orchard-apiary.jpg).
