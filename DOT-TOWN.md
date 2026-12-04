@@ -4,6 +4,10 @@ Dot Town is a walkable ClassiCube city built one place at a time. This notebook 
 
 [Dot Town Changelog](DOT-TOWN-CHANGELOG.md) lists when each change went live and what prompted it.
 
+## Building palette
+
+Use vanilla wood going forward; the existing dyed planks are preserved for old builds. All 13 vanilla plank textures are on Dot Town: oak (5), dark oak (261), spruce through pale oak (547–556), and poplar (68). Full-height non-colliding legacy doors are spruce (66), birch (67), oak (601), iron (602), and dark oak (603). Other Minecraft doors and additional log variants are not installed.
+
 # Around town
 
 The live map is 256 × 64 × 256. The original town coordinates did not move. On **main**, left-click the white tile between the wooden posts at spawn to visit Dot Town.

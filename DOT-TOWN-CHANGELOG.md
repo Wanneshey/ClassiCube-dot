@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **14:10 · Direct request · D#005:** Installed all 13 exact vanilla plank textures from Minecraft Java 26.3: nine existing wood types received their proper art, oak, dark oak and pale oak were already exact, and poplar was added as ID 68. Added two-block-high legacy walk-through spruce (66) and birch (67); kept oak, iron and dark oak (601–603). Reused only retired-definition art slots; kept old dyed planks and all existing placements. Inspected swatches, walked through both new doors with flight off, removed the swatches and verified the test area was clear. Backup 97 (pre-edit 96). Additional doors and logs need more confirmed slots. [Photo](images/texture-palette).
+
 - **13:50 · Build · B#001:** Opened South Street Cartwright Yard at (196, 32, 140), with a cobblestone cart turnoff (194,31,122), rutted turning apron, independent east footpath, and a covered timber repair bay. The workshop has an iron-rimmed wheel with a copper hub, a trestle, axle rack, stocked bench and hanging lanterns. Walked both routes without flight, checked the roof and click-tested the history plaque at (203,33,129). Backup 95 (pre-build 93). The enclosed joinery is a separate possible phase. [Photos](images/south-street-cartwright-yard). Took 7m 05s (13:43:01–13:50:06 CET).
 
 - **13:29 · Direct request:** Replaced the Fountain Garden’s two-tier legacy rails with 56 directional oak fences. Kept the original timber posts, entrance and flowerbeds. Confirmed no legacy rails remain in the garden and saved Backup 92 (pre-edit 91). [Photo](images/fountain-garden).
