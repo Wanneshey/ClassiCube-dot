@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **20:23 · Refinement · R#008:** Added a spruce luggage stand, tagged crate and low oak rest beneath the Railway Station waiting room’s west window at (80, 32, 84). Walked the aisle; click-tested the untouched east-window left-luggage tag and Amber dispatch clue. Backup 139 (pre-refinement 138). Took 2m 48s (20:20:33–20:23:21 CET). [Waiting room photo](images/buildings/railway-station/2026-12-04-R008-west-window.jpg).
+
 - **20:05 · Build · B#007:** Replaced the five-wide Lenswood deck with a three-wide spruce boardwalk at (145, 32, 90), a single oak rail, two clear walking lanes and flush landings. Measured the still water before removing the side panels; did not change it. Walk-tested both directions, checked the separate east path, and clicked the sledding plaque and Jade #7. Backup 137 (pre-build 136). Took 4m 03s (20:01:20–20:05:23 CET). [Bank view](images/buildings/lenswood-park/2026-12-04-B007-boardwalk-from-the-bank.jpg) · [Overview](images/buildings/lenswood-park/2026-12-04-B007-boardwalk-overview.jpg).
 
 - **19:38 · Direct request:** Added Leather Boots (69) to the Dot Town palette as a non-colliding placeable sprite with the vanilla Java 26.3 brown leather art. Used a single tile freed by sharing a pixel-identical Iron Axe texture; no existing artwork changed. Verified the new boots at (105, 33, 124) on the cobbler’s drop-off crate. Backup 135 (pre-edit 134). [Photo](images/buildings/south-street-cobbler/2026-12-04-leather-boots.jpg).
