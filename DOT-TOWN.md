@@ -25,7 +25,7 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 
 - **Fountain Garden** (108, 32, 84): Fenced flowerbeds, a fountain, and stone benches. The fountain caught the first green reflection on the night of the comet.
 
-- **Copper Sky Observatory** (84, 32, 108): Copper roof, a lit rooftop telescope, and a reading room with maps, books, and a mineral display. It’s where the comet was recorded. The aisle has a clickable night log on the west side and a labeled lapis comparison sample on the east.
+- **Copper Sky Observatory** (84, 32, 108): Copper roof, a lit rooftop telescope, and a reading room with maps, books, and a mineral display. It’s where the comet was recorded. The aisle has a clickable night log on the west side and a labeled lapis comparison sample on the east. Above the library, a four-star blue panel shows the alignment points used before a watch. The night-chart desk, archive chest, and clickable plaque (86, 34, 102) sit beside the entrance. [Photos](images/copper-sky-observatory).
 
 - **Red Oven Bakery** (108, 32, 108): Red-and-white awning, lit brick ovens, cakes, café tables, and a stocked pantry. A crate mix-up made the bakery part of local history. The flour shelf and clickable morning-order board are on the east wall by the jukebox.
 

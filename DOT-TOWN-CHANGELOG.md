@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **01:22 · Refinement:** Added a four-star chart over the Copper Sky Observatory bookshelves and a night-chart desk, archive chest, lantern and clickable plaque at the entrance (86, 34, 102). Walked the aisle and checked the existing night-log and lapis labels and Green Comet clue. Saved Backup 20. [Photos](images/copper-sky-observatory). Took 5m 10s (01:17:01–01:22:11 CET).
+
 - **01:11 · Build:** Built Pale Gable House in Canal End Courts at (196, 32, 173), with red-brick gables, blue trim, a real wall painting and writing nook, lit hearth, bookshelf-screened bedroom, and a lantern-lit rear workbench reached by the side lane. Walked the front entrance and bedroom unassisted; saved as Backup 19. [Photos](images/pale-gable-house). Took 10m 48s (01:01:00–01:11:48 CET).
 
 - **00:23 · Refinement:** Added a stone catch basin behind the East Sluice Wash Yard (186, 32, 132), with a rain chain from the roof and a half-step to the rim. Verified still water and walked up the step without jumping. The existing public aisle and towpath stayed clear. Saved Backup 18. [Photo](images/east-sluice-wash-yard/2026-12-04-wash-yard-rain-basin.jpg). Took 2m 34s (00:20:53–00:23:27 CET).
