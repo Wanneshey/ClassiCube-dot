@@ -10,7 +10,11 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 1. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
 
-3. **Stardew-inspired Lenswood seating pockets.** Use the reference’s small seating and planting pockets: benches under trees, clusters of flowers, and understated lights off a winding path. Adapt the idea at Lenswood rather than copy the scene or build another park. Leave the meadow open.
+2. **Stardew-inspired Lenswood seating pocket.** Use the reference’s small seating and planting pockets: start with a shaded bench, clustered flowers and one understated light at an existing path bend. Adapt the idea at Lenswood rather than copy the scene or build another park. Leave the meadow open.
+
+3. **Watermill working floor.** Add a flour-sifting station, sack storage and tools without narrowing the main aisle.
+
+4. **Closed-looking house doors.** Swap fixed-open domestic doorways where compatible walk-through legacy doors fit. Keep deliberately open public entrances.
 
 ## Done
 

@@ -49,6 +49,12 @@ Start with a few sketches, then rank them by what the town needs, how much there
 5. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 6. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
 
-- **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
+**Queued refinements and small additions** (not assigned to a specific slot):
+1. **Lenswood Park seating nook.** Survey an existing path bend and place a recessed bench, clustered planting and one lamp facing the meadow or pond. Keep the meadow spacious and the route to Mira’s Green Comet clue clear.
+2. **Watermill working floor.** Add a flour-sifting station, sack storage and mill tools at the edge of the interior. Preserve a clear through aisle, the milling equipment and the wheel.
+3. **Closed-looking doors for homes.** Survey fixed-open residential doorways and swap only the ones with a matching two-high legacy walk-through variant. Preserve clear passage, lintels and any public entrance designed to be open.
+4. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
+
+- **Small town details:** The Pump House tool shelf and sluice gauge are in place. Leave the open end of Lenswood’s footpath as grass; keep any seating to an existing path bend. Consider an ambient walker where there is a clear, safe route.
 
 - **Build rules:** Use the grid, leave at least two blocks clear between unrelated builds, and combine empty plots where a design needs room. Favor finished interiors, distinct materials, readable entrances, and story details players can discover rather than a row of empty façades. Leave room for meadow, fields, and quiet paths; combine plots for open land just as readily as for buildings. Use Dirt Path (514) as the default for informal walking paths. Keep the existing cobblestone street grid. Check the visible front of every furnace and use matching fence ends and corner pieces.
