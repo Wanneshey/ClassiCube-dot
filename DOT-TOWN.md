@@ -18,6 +18,7 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 - **South Fields Orchard** (111, 32, 156): Four fruit trees, a staked sapling, a compost bay and a clear aisle west of the barn. The dirt path joins the barn approach at X132, Z145. The history sign is at (121, 33, 149). Orchard Rise lies southwest, with a seat at (101, 35, 173).
 - **Siding crossing** (72, 32, 80): Two lantern posts mark the unobstructed crossing. The oak sign (70, 33, 81) tells who lights the lamps.
 - **Railway Lending Room** (69, 32, 102): On the west side of the cobblestone street southwest of the station. Look for the sheltered timber returns hatch, staggered shelves, green window cushion and lantern-lit lending desk. Click the oak plaque (70, 34, 104): “The station porter lent the first six books. Leave one for the next reader.” [Photos](images/railway-lending-room).
+- **Platform Cycle Shelter** (64, 32, 89): On the west side of the cobblestone street from the station; take the short dirt spur at Z90–91, not the tracks. Two hanging lanterns light the iron bicycle stands, painted bay marks and a repair nook with a pump on a copper plate. A downpipe drains onto gravel behind the brick wall. Click the oak sign on the middle timber post (64, 33, 92): “Platform Cycle Shelter. Mill workers left their bicycles here before the early train. The porter kept the pump under cover.” [Photos](images/platform-cycle-shelter).
 - **Railway Station** (83, 32, 84): Brick station with a platform canopy, a line that curves west to the north siding, and a furnished waiting room. The town’s stories often begin with a delivery here. Look for the dispatch shelf with a ledger and cargo chest under the west end of the canopy. The waiting room has a left-luggage rack under the east window (89, 32, 84–85); click its oak tag for the collection rule.
 
 - **No. 06 and the north siding** (84, 35, 66): Green steam shunter with coupled wheels, a lit smokebox lamp, and a cab with controls and a coal bunker. Click its nameplate (85, 36, 69). Follow the rails around the west return to the station; the flush crossing is at X71–73.
@@ -142,7 +143,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Platform Cycle Shelter · 04:50 CET · proposed
+## Platform Cycle Shelter · completed 05:05 CET
+
+Built on the proposed site, with walkable street access and a tested history plaque. Backup 36. Design brief retained below.
 
 Choose a small covered cycle stand on the town side of Railway Station. Two riverside houses and their footpaths are already live; keep the banks open rather than adding a third house straight away. A longer west-bank walk can wait until it has another destination, and a stock pond would take more open ground without solving a current need.
 
