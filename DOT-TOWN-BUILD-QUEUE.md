@@ -45,9 +45,11 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 23. **Lenswood Meadow Seat · Refined (R#003).** Small shaded nook, flowers and one lamp on the existing spur; the meadow stays open.
 
+24. **Mill Lane Cottages · First house built (B#003).** Furnished brick house west of the mill road, with an herb strip and covered log store.
+
 **Upcoming ideas, ranked** (sites tentative):
 1. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
-2. **Mill Lane Cottages · First house ready to survey.** A compact west-of-road house and shared entry first, then a different-height neighbour if the site fits.
+2. **Mill Lane Cottages · Second house optional.** Survey a modest different-height neighbour and shared green south of the finished cottage; preserve the first approach and open land.
 3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
 4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.

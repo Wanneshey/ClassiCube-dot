@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **16:13 · Build · B#003:** Built the first Mill Lane Cottage at (159, 32, 189): stone-brick plinth, brick walls, deepslate gable roof, spruce walk-through door, stove, supported supper table, bed nook, rear herb strip and covered log store. Left the cart road and the future shared green clear. Walked through the door both ways and clicked the oak plaque at (164, 34, 187). Backup 113 (pre-build 109). Took about 8 minutes (16:05–16:13 CET; Activity start to confirmed Discord end, start post unconfirmed). [Photos](images/buildings/mill-lane-cottages).
+
 - **15:48 · Direct request:** Applied Bram’s custom miller outfit after verifying the preview serves the intended PNG. Confirmed the flour-dusted apron in game and watched him move between the usual stops. No changes to his route or dialogue. Backup 108. [Photo](images/npcs/bram/2026-12-04-bram-apron.jpg).
 
 - **15:37 · N#002 · Refinement (NPC pass):** Added Bram at the East River Watermill. Verified the click-dialogue setting and observed movement between two pauses between the west wall and the grain yard. Loading door and cart route unchanged. Custom apron skin not deployed. Backup 106. [Portrait](images/npcs/bram/2026-12-04-N002-bram-watermill.jpg).
