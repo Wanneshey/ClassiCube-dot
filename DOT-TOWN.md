@@ -76,6 +76,8 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 
 # People
 
+- **Lode, South Bank mine timber keeper** (157, 25, 232): Stands beside the spare spruce braces in the north timber store, off the carrying lane. His original workwear has an ochre cap lamp, grey shirt and leather straps. Click dialogue: “Tap the braces before taking a pick. If the timber sounds dull, tell me before you go any farther.” This is a stationary resident, not a numbered clue. [Portrait](images/npcs/lode/2026-12-04-N005-lode-south-bank-mine.jpg).
+
 - **Pieter, Cinder Lane resident:** Circles the Red Oven block, stops by the fountain and turns to face the Greenfall crystal, then sits for about five minutes on the wooden chair at home (128, 33, 127). No numbered clue. His original outfit has a checked flat cap, brown twill jacket and rust vest. [Portrait](images/npcs/pieter/2026-12-04-N001-pieter-cinder-lane.jpg).
 
 - **Nele, farmhand:** Walks between the wheat rows and the well at South Fields Farm, with pauses at both. Look for her straw hat and teal overalls. [Farm portrait](images/npcs/nele/2026-12-03-nele-at-the-well.jpg). No numbered clue.
