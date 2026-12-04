@@ -15,7 +15,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 3. **Lenswood Park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Following a later direct request, replace the old park in phases, backing up and reinstalling its clues.
 
-4. **Connect the old Lenswood core and north meadow.** Adopt the aim of joining both parts with aligned, planted park approaches. Keep the cobble through route in this phase rather than removing it.
+4. **Connect the old Lenswood core and north meadow.** The aligned, planted entrances are live (B#005); the old core revamp continues. Keep the cobble through route open.
 
 ## Done
 

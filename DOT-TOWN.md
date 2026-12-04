@@ -75,7 +75,7 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 
 Mira and Mara have custom skins.
 
-- **Mira, park keeper** (140, 32, 93): A stationary character by the Lenswood bridge. She planted three trees, one for the Green Comet and two for wishes it missed. She also sketched the green ripples in the pond; look for her map desk just east of the bridge.
+- **Mira, park keeper** (157, 32, 92): Stands at the new sketch desk under the south-edge oak. Her outfit and dialogue are unchanged: she planted three trees, one for the Green Comet and two for wishes it missed. Approach from the south street or across the east walk. [New desk](images/buildings/lenswood-park/2026-12-04-B005-mira-desk.jpg).
 
 - **The Red Oven baker**: Els handles the bakery doorstep pickup, takes the crate inside and unpacks it at the pantry. The baker also appears in the Green Comet story.
 
@@ -111,7 +111,7 @@ Mira and Mara have custom skins.
 
 6. **Crater (138, 33, 113):** Copper Sky took a chip. It keeps glowing after the lamps go out.
 
-7. **Mira’s desk (154, 33, 95):** Her sketch of the pond ripples points back toward Greenfall. Left-click the jade **7** on the desk.
+7. **Mira’s desk (158, 33, 92):** Her sketch of the pond ripples points back toward Greenfall. Left-click the jade **7** on the desk under the south-edge oak. The old plaque was retired after this replacement was tested.
 
 ## The Amber Trail
 
@@ -182,6 +182,8 @@ Replace the little two-hill park with a larger public green near spawn. Give it 
 - **Rollback and done tests:** Planning saved intact world Backup 118 and confirmed a consistent read-only backup count. Clicked and separately recorded the exact message payload, number/material, position and backing for Jade #7 (154,33,95), park history (139,33,95), and Meadow Seat (148,33,65). A numbered MCGalaxy map backup does not restore message text, so retain the separate live clue inventory and photos. Refresh the backup and survey affected strips and players before demolition; no test restore against the live map. Walk both ways from the spawn-side junction, around the loop, and toward Greenfall and Duck Pond with flight off. Verify displaced clues before removing their old anchors, mirror route/crossings without changing adjoining builds, and save and photograph each coherent stage. Planning made no live edits.
 
 ### Phase 2 start: the south entrance and keeper’s nook
+
+**Built (B#005):** A walk-tested Dirt Path connects the two existing roads inside the east verge at X165–166/Z74–94, with a branch to Mira’s stone apron. Mirrored flower pockets and a new oak lantern plaque at (164, 33, 75) mark the link to North Meadow; both cobble routes remain intact. Mira now stands at (157,32,92), and the click-tested Jade #7 at (158,33,92) has the original text, block ID and facing. The old duplicate and three superseded desk pieces were removed. The sledding-history plaque, meadow plaque, old bridge, the hills and both ponds remain. Backup 127, pre-build 126. [Nook](images/buildings/lenswood-park/2026-12-04-B005-mira-desk.jpg) · [East walk](images/buildings/lenswood-park/2026-12-04-B005-east-walk.jpg).
 
 - **Choice:** Rebuild the old park in connected sections, rather than make another northern addition or flatten the full core at once. Start with the eastern dry route and a new keeper station, then open out the two old hills into one low grassy bank and reshape the old pool around a short walkable boardwalk. The pool and old bridge are not due for removal until the replacement approach is usable.
 - **New compass leg:** Use the surveyed dry inner east verge X164–166 / Z74–94 as the candidate path, leaving the nearby eastern cobble lane and west tree line intact. The survey measured only grass and air in that strip, with three raised grass cells; reread the exact intended layers and use a grassy bend or shallow supported step where needed. Enter from the southern park street without replacing its cobbles and join the north path at an existing cobble junction. Branch west toward the desk from about Z91–93 only after its old hill and furniture are measured. Keep a continuous walkable bypass during work.
