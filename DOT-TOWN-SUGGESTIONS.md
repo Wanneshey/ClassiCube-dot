@@ -8,12 +8,11 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-1. **Street lanterns.** Add a short, regularly spaced run of fixed lantern posts where it helps visitors follow an existing route. Keep open ground and sightlines clear; daylight sensors aren’t part of this plan.
-2. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
+1. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
 
 ## Done
 
-- None of these suggestions has gone live yet.
+- **Street lanterns · R#002.** Four fixed lantern posts, spaced eight blocks apart, now lead toward South Street Road Bridge. Click the credited explainer at (190, 33, 117).
 
 ## Rejected
 
