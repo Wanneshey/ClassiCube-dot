@@ -71,6 +71,8 @@ Mira and Mara have custom skins.
 
 - **Jef, Willow Court basket mender** (215, 32, 147): Stands on the grass beside his drying rack, off the workshop path. He wears a russet apron, linen cap and indigo trousers. Click dialogue: “A split rim is easy to mend. Soak the willow first, or it will snap before it bends.” This is a stationary resident, not a numbered clue. [Portrait](images/jef/2026-12-04-jef-at-willow-court.jpg).
 
+- **Lien, South Street Schoolroom caretaker:** Walks the western grass verge between (78, 32, 123) and the hopscotch yard (82, 32, 138), pausing at both and keeping the doorway clear. Hand-drawn green coat, mustard scarf and brass key. Click dialogue: “I keep the school key and chalk the hopscotch squares again after rain.” No numbered clue. [Portrait](images/lien/2026-12-04-lien-schoolyard.jpg).
+
 - **Copper Sky observers**: The group who fitted the telescope lens and took a small chip from the shard. Ida’s dialogue describes present-day watch practice, not a change to the original clue sequence.
 
 - **Mara, lockkeeper**: Walks a short route along the east towpath between Z135 and Z138. She remembers prying crate 04 out of the sluice.

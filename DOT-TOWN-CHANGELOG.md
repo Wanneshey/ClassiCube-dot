@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **10:35 · Refinement (NPC pass):** Added Lien, the South Street Schoolroom caretaker. Her original green coat, mustard scarf and brass key are live in the renderer-test preview. Verified the outward and return legs between (78, 32, 123) and (82, 32, 138), a yard pause, and her click-text setting about re-chalking the hopscotch squares. The school entrance, buildings and other routes were unchanged. Backup 63 (pre-pass Backup 62). [Portrait](images/lien/2026-12-04-lien-schoolyard.jpg).
+
 - **10:19 · Refinement:** Refined the South Street Cobbler workbench (101, 32, 129). Replaced the oversized display block with a flush stone base and narrow iron press beneath the window; added thread and a tool to the storage shelf above the chest. Verified the view and walk to the workbench and back with flight off. Backup 61 (pre-pass Backup 60). [Photo](images/south-street-cobbler/2026-12-04-cobbler-press-and-thread.jpg). Took 2m 16s (10:17:43–10:19:59 CET).
 
 - **10:03 · Build:** Built the South Street Cobbler (102, 32, 127), with a street-facing leather display, short path, oak canopy, brick flower box and sealed deepslate roof. Inside, a claim ticket marks the drop-off counter and a lantern lights the spruce repair bench, leather, stool, and supply chest. Walked from the street into the workroom and back with flight off, and clicked the history plaque (104, 34, 124). The school and apiary approaches were untouched. Backup 59 (pre-build Backup 58). [Photos](images/south-street-cobbler). Took 7m 01s (09:56:40–10:03:41 CET).
