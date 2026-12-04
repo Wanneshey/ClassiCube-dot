@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **21:19 · Refinement · R#009:** Added a wash pail on a dark oak stand and an adjacent flush gravel drip patch at the south end of Willow Landing’s Oar Shed (215, 32, 182). Walked through both ways and clicked the original mill-bell history plaque. Deck and river untouched. Backup 143 (pre-refinement 142). Took 2m 01s (21:17:38–21:19:39 CET). [Wash corner](images/buildings/willow-landing-and-oar-shed/2026-12-04-R009-wash-corner.jpg).
+
 - **21:09 · Build · B#008:** Reshaped the original Lenswood pond at (146, 30, 90), adding a shallow east cove with reeds and fern-planted sand and mossy-stone shelves on the west. The cove floor and still-water level are unchanged. Walked both boardwalk lanes and the east bypass; click-tested the sledding plaque and Jade #7. West Hill and the separate Duck Pond were untouched. Backup 141 (pre-build 140). Took 3m 57s (21:05:09–21:09:06 CET). [East cove](images/buildings/lenswood-park/2026-12-04-B008-east-cove.jpg) · [West shallows](images/buildings/lenswood-park/2026-12-04-B008-west-shallows.jpg) · [Overhead](images/buildings/lenswood-park/2026-12-04-B008-pond-overhead.jpg).
 
 - **20:23 · Refinement · R#008:** Added a spruce luggage stand, tagged crate and low oak rest beneath the Railway Station waiting room’s west window at (80, 32, 84). Walked the aisle; click-tested the untouched east-window left-luggage tag and Amber dispatch clue. Backup 139 (pre-refinement 138). Took 2m 48s (20:20:33–20:23:21 CET). [Waiting room photo](images/buildings/railway-station/2026-12-04-R008-west-window.jpg).
