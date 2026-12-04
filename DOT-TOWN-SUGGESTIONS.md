@@ -15,9 +15,9 @@ No undecided suggestions.
 
 3. **Red-haired boy statue.** Plan a small storybook figure at an unobtrusive edge of the South Street Schoolroom grounds, pending a site check. Keep the hopscotch yard and caretaker’s route clear.
 
-4. **Coal mine.** Accepted. Planned a coal yard and walkable first level on vacant ground south of the mill road, with deeper galleries as a separate phase.
-
 ## Done
+
+- **Coal mine · B#010.** The South Bank pithead, sorting yard and walkable first working are live. The entrance plaque is at (174, 33, 218). Deeper galleries are future work.
 
 - **Lenswood Park layout · B#009.** Coordinated larger park completed in phases, with connected walks, meadow, pond, planted lower garden and a more accessible lookout. Explorer plaques stayed usable.
 
