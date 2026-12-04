@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **08:06 · Build:** Built Willow Landing and Oar Shed (216, 32, 180) south of the west footbridge approach. A timber shelter covers a bench, spare oars, a rope and a lantern; a flush spruce deck stops at a short rail beside the original sand and reeds. Walked the new dirt spur and deck both ways, tested the history plaque (218, 34, 176), and checked the unchanged still water. Backup 50 (pre-build Backup 49). [Photos](images/willow-landing-and-oar-shed). Took 5m 40s (08:01:18–08:06:58 CET).
+
 - **07:25 · Refinement:** Added an ink pad, paper, shelf support and an oak market-day proof (66, 34, 113) at the Village Print Room’s typesetting counter. Clicked it to verify the print order for the station and Red Oven Bakery, then walked from the street into the aisle and back with flight off. The approach and original history sign stayed unchanged. Backup 48. [Photo](images/village-print-room/2026-12-04-village-print-room-market-proof.jpg). Took 2m 17s (07:22:54–07:25:11 CET).
 
 - **07:09 · Build:** Built the Village Print Room (64, 32, 116), a brick storefront south of the Railway Lending Room. A deepslate roof shelters the timber handpress, drying rack, lantern-lit timetable proof counter and order chest. Walked in and out at street level with flight off and clicked the oak history sign (69, 34, 117). The cobblestone street and the low rise behind the shop were left unchanged. Backup 46. [Photos](images/village-print-room). Took 5m 43s (07:03:37–07:09:20 CET).

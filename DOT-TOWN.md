@@ -10,6 +10,7 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 
 - **Laundry Court house** (184, 32, 172): First house at Canal End Courts, one short footpath south of East Bank Cottage. Inside are a window seat, a lit hearth, and a separate bed nook under a timber beam. The side path winds round to a stone bench, firewood and an herb bed. Read the history plaque at (184, 33, 167). [Photos](images/laundry-court-house).
 - **East River and Footbridge** (225, 33, 165): The river winds from the north edge (222, 30, 0) to the south edge (221, 30, 255), separate from the duck pond. Follow the branching dirt path past Pale Gable House to a spruce crossing with stone steps, rails and lanterns. Both directions were walked without jumping. Read the oak plaque (220, 33, 167), or use the east-bank path to the log seat (233, 32, 173). Turn left beyond the east landing for a narrow dirt walk past River Window House to a stone overlook (235, 32, 151). Sandy shelves, reeds and a low rise leave open sites for future housing on both banks. [Photos](images/east-river).
+- **Willow Landing and Oar Shed** (216, 32, 180): At the west end of the East River Footbridge, follow the narrow dirt path south from (218, 31, 166). The open timber shed shelters a stone bench and a rack of spare oars and rope. The spruce deck ends at a short rail beside the original reeds. Click the oak history plaque at (218, 34, 176). [Photos](images/willow-landing-and-oar-shed).
 - **Willow Court House** (214, 32, 155): Turn north just before the west end of the East River Footbridge. This low brick cottage has a hipped deepslate roof, sandstone sills and a lantern over the open oak door. The basket-mending bench looks across to River Window House. There’s a north-facing bed behind the bookcase and a small cane-drying rack out back. Read the history plaque (212, 34, 160). The river verge stays open. [Photos](images/willow-court-house). The dirt path around the west wall leads to the drying rack and reed crate out back.
 - **River Window House** (244, 33, 157): The first house across the East River Footbridge, on the north side of the east path. Look for blue shutters, a stone plinth, dark gables, and a brick chimney. The west window seat looks toward the bridge. Inside are a map table, painting, lit stove and supper counter, and a bed nook behind the bookcase. Click the flood-history plaque by the door (246, 34, 163). The grassy bank strip stays open. [Photos](images/river-window-house).
 - **Pale Gable House** (196, 32, 173): Laundry Court’s neighbor, with pale render, a stepped red roof and blue window trim. From the front lane, walk through the open oak door to the painting and cartography table, lit stove, and bedroom tucked behind the bookcase. The side path leads to a sheltered rear workbench. Its side lane now continues to the East River Footbridge. [Photos](images/pale-gable-house).
@@ -146,7 +147,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Willow Landing and Oar Shed · ready to survey for the 08:00 build
+## Willow Landing and Oar Shed · completed 08:06 CET
+
+Built on the proposed site, with a walk-tested dry path and working plaque. Backup 50. Design brief retained below.
 
 A tiny public landing where willow baskets once went downstream, not a second bridge or a new row of houses. Give the west-bank walk a destination of its own: a low timber roof, a rack of spare oars, and a place to sit at the edge without blocking the current. A third river house would tighten the bridge cluster; a stock pond still has no purpose. Keep both in reserve instead of spending more open ground.
 
