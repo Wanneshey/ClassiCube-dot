@@ -57,6 +57,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 **Queued refinements and small additions** (not assigned to a specific slot):
 1. **Closed-looking doors for homes · Cinder Lane pilot complete (R#005).** Both Cinder Lane front doors are now Legacy Oak 601 and walk tested. Survey any remaining fixed-open home entrances before swapping; leave distinct public and intentional openings alone.
 2. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
+3. **Storybook statue · Survey first.** Find a small recess near South Street Schoolroom for a red-haired storybook figure. Test the scale in blocks, keep the hopscotch yard, door and caretaker route clear, and add an explainer once built. No build slot assigned.
 
 - **Lenswood Park replacement · Planted shore ready.** One measured east cove, two shallow west edges, with boardwalk, east bypass and both plaques protected. Separate Duck Pond and West Hill are out of scope. [Measured brief](DOT-TOWN.md#next-pass-planted-lenswood-pond-shores).
 

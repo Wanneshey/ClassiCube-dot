@@ -4,7 +4,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-- **Red-haired boy statue.** Proposed a statue; location and scale are not specified.
+No undecided suggestions.
 
 ## Will do
 
@@ -16,6 +16,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 3. **Lenswood Park layout.** Plan a larger coordinated walking route and distinct planted areas inspired by the reference. Following a later direct request, replace the old park in phases, backing up and reinstalling its clues.
 
 4. **Connect the old Lenswood core and north meadow.** The aligned, planted entrances are live (B#005); the old core revamp continues. Keep the cobble through route open.
+
+5. **Red-haired boy statue.** Plan a small storybook figure at an unobtrusive edge of the South Street Schoolroom grounds, pending a site check. Keep the hopscotch yard and caretaker’s route clear.
 
 ## Done
 
