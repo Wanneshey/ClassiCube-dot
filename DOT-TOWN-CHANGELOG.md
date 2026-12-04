@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **13:01 · Direct request · D#003:** Audited all requested retired IDs across Dot Town. Migrated the three instances of 253 to oak fence post 143 (verified 0 old and 16 new), and retired 675, 546, 220–222, 193, 253, 665–669, 687, 648, 127–130, 557 and 545 on Dot Town only. The new atlas changes only the modern iron axe (194) and crying obsidian (90); both were renamed and checked in-game. Sixteen dye sprites are staged but not live pending room in the atlas. Backup 84 (pre-cleanup 82). [Photo](images/palette-updates/2026-12-04-D003-modern-axe-obsidian.jpg).
+
 - **12:38 · Direct request:** Added the legacy dark oak door (ID 603) at (242, 33, 194) in Far Bank Ferry Cottage and capped the opening in matching plaster. Walked through both ways without flight. Backup 81 (pre-change 80). [Photo](images/far-bank-ferry-cottage/2026-12-04-legacy-dark-oak-door.jpg).
 
 - **12:34 · Direct request · D#002:** Corrected the Far Bank Ferry Cottage bed orientation so the pillow is at the wall and the foot faces the room. Closed the gap above the front windows and doorway with a solid horizontal oak beam. Visually checked the bed and walked the entrance in both directions. Backup 79 (pre-fix 78). [Photos](images/far-bank-ferry-cottage).
