@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **10:41 · Direct request:** Extended South Street from X169 to X249 along Z119–121 at Wannes’s request. Built the three-wide cobbled road bridge (233, 33, 120) with half-step approaches, gray stone parapets and four lanterns on sandstone piers. Walked both directions without flight or jumping, confirmed the original road tie-in and still water under the span, and clicked the plaque at (226, 33, 118). Existing East River Footbridge and footpaths unchanged. Backup 65 (pre-build Backup 64). [Photo](images/south-street-road-bridge/2026-12-04-south-street-road-bridge.jpg). Took 2m 49s (10:39:15–10:42:04 CET).
+
 - **10:35 · Refinement (NPC pass):** Added Lien, the South Street Schoolroom caretaker. Her original green coat, mustard scarf and brass key are live in the renderer-test preview. Verified the outward and return legs between (78, 32, 123) and (82, 32, 138), a yard pause, and her click-text setting about re-chalking the hopscotch squares. The school entrance, buildings and other routes were unchanged. Backup 63 (pre-pass Backup 62). [Portrait](images/lien/2026-12-04-lien-schoolyard.jpg).
 
 - **10:19 · Refinement:** Refined the South Street Cobbler workbench (101, 32, 129). Replaced the oversized display block with a flush stone base and narrow iron press beneath the window; added thread and a tool to the storage shelf above the chest. Verified the view and walk to the workbench and back with flight off. Backup 61 (pre-pass Backup 60). [Photo](images/south-street-cobbler/2026-12-04-cobbler-press-and-thread.jpg). Took 2m 16s (10:17:43–10:19:59 CET).
