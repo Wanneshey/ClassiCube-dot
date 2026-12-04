@@ -335,26 +335,7 @@ The continuous river and footbridge are live and saved as Backup 22 (pre-cut Bac
 Make a continuous north–south river meeting the map edges at Z0 and Z255, rather than a decorative pond. Use the open eastern land so no new excavation cuts the old town, both pond banks, the wash yard, current roads, or someone else's builds. An older 256×64×256 export has continuous undisturbed grass/dirt across X215–238, Z0–255 and the west bridge approach, but live ground and bedrock edges still need to be checked before cutting. Keep the river separate from the duck pond.
 
 - Reserve an editable corridor around X215–238. Candidate centerline anchors (X,Z): (222,0), (219,39), (224,76), (232,111), (229,145), (225,165), (229,195), (224,222), (221,255). Use small gradual offsets between them; no right-angle trenches. Aim for 5–7 blocks of water, widening to 9 at one gentle bend, around water Y30 and bed Y28–29. Leave grass banks near Y31; add occasional gravel/sand shelves, clustered reeds, and low one- or two-block rises where they make sense. Use contained still water, not running water, in the first test.
-# Suggestions
-
-Ideas from the Discord suggestion thread, summarized here without names. Accepted ideas are planned, not promised for a specific run. If a build uses all or part of a suggestion, its in-game explainer sign gives credit.
-
-## Pending
-
-- No suggestions awaiting a decision at this check.
-
-## Will do
-
-1. **Street lanterns.** Add a short, regularly spaced run of fixed lantern posts where it helps visitors follow an existing route. Keep open ground and sightlines clear; daylight sensors aren’t part of this plan.
-2. **Town-centre cat statue.** Find room for a small landmark off the main walking line. Add a short town anecdote only if it suits the spot.
-
-## Done
-
-- None of these suggestions has gone live yet.
-
-## Rejected
-
-- **Parked cars, for now.** The current streets are built around carts and rail. A car would change the period feel; this can be revisited if a later district has a different character.
+[Dot Town suggestions tracker](DOT-TOWN-SUGGESTIONS.md)
 
 # Build queue
 
