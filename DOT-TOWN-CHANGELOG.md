@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **13:22 · Direct request:** Retired the four Eye of Ender variants (734–737) on Dot Town after counting zero placed copies across the entire map. The regular Eye of Ender item and copper ingot remain; no texture tiles were repainted and no other directional definitions changed.
+
 - **13:20 · Refinement · R#001:** Built the three-wide East River Watermill cart road from the South Street junction (171, 32, 120), via the west bend around the cottages and the lantern-marked turn at Z199, to the existing mill loading apron. Click-tested the wayfinder (169, 33, 124), walked the road into the west door without flight, and independently checked the preserved riverside Dirt Path to the north entrance. Backup 89 (pre-pass 88). [Photos](images/east-river-watermill). Took 5m 11s (13:16:16–13:21:27 CET).
 
 - **13:10 · Direct request · D#004:** Updated all 16 dyes (621–636) to Minecraft Java 1.21.1 sprites in the stock-compatible atlas. Retired unused Dot Town IDs 66–74, 259 and 490–499 after a live count. Preserved ID 359 (Stripped Dark Oak Log-NS), closed door IDs 601–603, breaking-stage art, and the previous axe and crying obsidian changes. Verified all colors with temporary swatches, then removed all swatches and saved Backup 86. [Photo](images/palette-updates/2026-12-04-D004-modern-dyes.jpg).
