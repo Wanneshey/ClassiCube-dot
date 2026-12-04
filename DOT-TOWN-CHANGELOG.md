@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **01:11 · Build:** Built Pale Gable House in Canal End Courts at (196, 32, 173), with red-brick gables, blue trim, a real wall painting and writing nook, lit hearth, bookshelf-screened bedroom, and a lantern-lit rear workbench reached by the side lane. Walked the front entrance and bedroom unassisted; saved as Backup 19. [Photos](images/pale-gable-house). Took 10m 48s (01:01:00–01:11:48 CET).
+
 - **00:23 · Refinement:** Added a stone catch basin behind the East Sluice Wash Yard (186, 32, 132), with a rain chain from the roof and a half-step to the rim. Verified still water and walked up the step without jumping. The existing public aisle and towpath stayed clear. Saved Backup 18. [Photo](images/east-sluice-wash-yard/2026-12-04-wash-yard-rain-basin.jpg). Took 2m 34s (00:20:53–00:23:27 CET).
 
 - **00:10 · Build:** Built Laundry Court house, the first home at Canal End Courts (184, 32, 172). Connected the East Bank footpath to a level open doorway and added the window seat, lit hearth, timber-partitioned sleeping nook, and a rear bench and herb bed. Walked through the door, checked the hearth and chests from the aisle and read the history plaque (184, 33, 167). Saved Backup 17. The second plot stays open. [Photos](images/laundry-court-house). Took 7m 12s (00:02:53–00:10:05 CET).
