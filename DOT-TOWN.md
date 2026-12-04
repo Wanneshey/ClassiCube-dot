@@ -493,3 +493,7 @@ For a future freight platform, put a handcart and scale where unloading actually
 - Raised stone plinth with moss marks, timber and plaster walls, stepped brick roof, brick chimney and covered window seat. Lit kitchen, stocked shelf, supper table, and a sleeping alcove with bed, chest, candle and framed picture.
 - Click-verified history plaque (241, 34, 195): “Far Bank Ferry Cottage. The ferryman kept the rope high when the river rose. On still mornings he could hear the mill bell before he could see the boats.”
 - Walk-tested in both directions. Backup 76 (pre-build 75). [Photos](images/buildings/far-bank-ferry-cottage).
+
+## Approved suggestions: Two small statues
+
+A manual planning pass grouped two accepted suggestions into one build. The Fountain Garden cat gets a three-wide, low stone plinth at (105, 32, 89), with terracotta, pale sandstone and dark eyes. It belongs inside the fence, clear of the entrance; move the two poppies within the bed if needed. The red-haired reader goes on the school’s southeast green at (101, 32, 144), with a warm face, blue coat and an open book. The surveyed four-by-three patch is clear over grass, away from Lien, the entrance and hopscotch. Give each a supported nameplate with an explainer and the contributor’s credit. Check both sculptures from street level and oblique angles. Keep inert mine props and broader door swaps in the queue; they do not belong in this outdoor build.
