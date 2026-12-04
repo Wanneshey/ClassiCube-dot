@@ -147,6 +147,19 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## South Street Schoolroom · ready to survey
+
+A one-room village school with a coat lobby and a grassy play yard. It gives the south street a public interior rather than another shop or a third river house. A mending shop is a useful second idea, but the Print Room and Willow Court already cover workshop visits. A riverside green is worth preserving, not furnishing just to fill space.
+
+- **Site to survey:** Walls X81–92, Z125–134, center near (86, 32, 129). Roof no farther than X80–93, Z124–135. The earlier saved map shows grass here and an east-west cobblestone street at Z119–121. Verify live grade, no existing work and two blocks of separation before building. Use a short two-wide grass-only Dirt Path from the street edge near X86–87, Z122–124; never overwrite the street. If something occupies the site, inspect X95–106 at the same setback; don't shift into the fields or remove a rise.
+- **Street front and yard:** Warm brick above a stone base, tall two-block classroom windows in pairs, contrasting cut-stone sills, and a recessed north entrance under a short lintel. Use a sealed dark roof with stepped gable ends and a single ridge, no half-slab gaps. Leave most of the south yard as grass. A worn entrance patch and a two-block-wide bench off the main approach are enough; one low grass rise toward the back is optional if it doesn't interrupt circulation.
+- **Coat lobby:** Inside the north door, set a shallow wall bench and an offset peg rail with one colored cloth strip. A bag or storage chest belongs at the far end, not at the door swing. Keep two blocks clear from the street to the center aisle. Place a lantern on the bench or suspend one from a solid beam; only one model per function.
+- **Classroom:** A central aisle opens between two pairs of paired desks, facing a low, 3-wide dark slate board on the south wall. Put one pale chalk mark or chalk rest near the bottom, not a row of signs imitating writing. Give different desks one exercise sheet, one slate, and one empty surface. Put a small bookcase and framed map or cartography table under the taller side windows. Leave one side aisle usable at ground level and at least two blocks clear in front of the board.
+- **Palette to use (verified V3):** 507 Cut Sandstone for window sills; 547 Spruce Planks for deep desk tops and peg rail backing; 548 Birch Planks for the lighter classroom floor; 387 Black Carpet for a writing slate laid on a desk, not a vertical chalkboard; 384 White Carpet for an exercise sheet; 671 Cartography Table for a map station; 610 hanging Lantern for a solid lobby beam; 514 Dirt Path for the street link. Use a freestanding dark block for the board and verify the actual open door orientation.
+- **Local history:** One unnumbered oak plaque next to the entrance if a visitor can read it safely: “South Street Schoolroom. The print shop made our first exercise books. The youngest pupils learned their sums from the old railway timetables.” This echoes the Print Room but isn't a new numbered clue; no schoolkeeper NPC in this build.
+- **Acceptance:** Walk the path in and out with flight off, stop at a desk, cross the room to the board and visit the map corner without jumping. Confirm the road is unchanged, all windows sit above the desks, the roof is sealed, and the play yard remains mostly open. Click the plaque, save, and capture street and classroom views. If splitting the work, checkpoint only the completed, walkable phase.
+
+
 ## Willow Landing and Oar Shed · completed 08:06 CET
 
 Built on the proposed site, with a walk-tested dry path and working plaque. Backup 50. Design brief retained below.
@@ -284,10 +297,13 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 16. **Village Print Room · Built and refined.** The handpress, drying rack and clickable market-day proof are live, with a walk-tested street entrance.
 
+17. **Willow Landing and Oar Shed · Built.** The short west-bank spur, dry deck, hanging light, spare-oar rack and clickable plaque are live. Leave the channel and reed pockets intact.
+
 **Upcoming ideas, ranked** (sites tentative):
-1. **Willow Landing and Oar Shed · Ready to survey.** A compact west-bank destination for a narrow southbound walk. Keep the existing bank, channel and bridge clear.
-2. **Longer west-bank walk · Develop later.** The workshop access is built, and Willow Landing may warrant a short south spur. Defer a longer path unless there is another destination.
-3. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
+1. **South Street Schoolroom · Ready to survey.** One classroom, coat lobby, and open yard just off the cobbled street.
+2. **South Street mending shop · Develop later.** A compact cobbler or umbrella repair shop would support ordinary street life. Give it a distinct workbench and an entrance that doesn't crowd the classroom or repeat the Print Room.
+3. **Riverside green and longer west-bank walk · Wait for another destination.** Willow Landing already gives the bridge a short south spur; keep open floodplain rather than paving the whole bank.
+4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
 
