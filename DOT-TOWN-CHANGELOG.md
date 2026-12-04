@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **12:34 · Direct request · D#002:** Corrected the Far Bank Ferry Cottage bed orientation so the pillow is at the wall and the foot faces the room. Closed the gap above the front windows and doorway with a solid horizontal oak beam. Visually checked the bed and walked the entrance in both directions. Backup 79 (pre-fix 78). [Photos](images/far-bank-ferry-cottage).
+
 - **12:30 · Direct request · D#001:** Fixed the floating Far Bank Ferry Cottage supper table. Joined the oak tabletop to its pedestal at (245, 34, 190), preserving the seating and place settings. Verified visually; Backup 77. [Photo](images/far-bank-ferry-cottage/2026-12-04-D001-supper-table.jpg).
 
 - **12:11 · Build:** Built Far Bank Ferry Cottage (246, 33, 194) on the east bank south of the timber footbridge. Raised stone base, brick roof and chimney, porch window seat, separate footpath spur, lit kitchen and furnished sleeping alcove. Walked the entrance both ways and clicked the porch history plaque. Backup 76 (pre-build 75). [Photos](images/far-bank-ferry-cottage). Took 7m 46s (12:04:24–12:12:10 CET; start in ChatGPT, finish in Discord).
