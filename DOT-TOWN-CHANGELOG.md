@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **04:35 · Refinement (NPC pass):** Added Jef just off Willow Court’s drying-rack path at (215, 32, 147). Verified his original leather-apron skin and basket-mending click text in game. His position is stationary; no scripts, clue changes or freight edits. Backup 34. [Portrait](images/jef/2026-12-04-jef-at-willow-court.jpg).
+
 - **04:20 · Refinement:** Added a narrow Dirt Path from Willow Court’s front walk around the west wall (X206, Y31, Z149–161) to its basket-making drying rack, with a reed-filled crate at (217, 32, 148). Walked the route with flight off and kept the river verge grassy. Backup 32 (pre-pass Backup 31). [Photo](images/willow-court-house/2026-12-04-willow-court-workshop-path.jpg). Took 2m 58s (04:17:54–04:20:52 CET).
 
 - **04:05 · Build:** Built Willow Court House (214, 32, 155) at the west approach to the East River Footbridge, with a hipped roof, sandstone window trim, a sheltered entrance and furnishings. The basket-mending bench has a river view, cane crate and rope; a drying rack stands out back. Verified the lit stove, north-facing bed, clear aisle and flood-season plaque (212, 34, 160). The bank remains open. Backup 30 (pre-build Backup 29). [Photos](images/willow-court-house). Took 8m 4s (03:57:36–04:05:40 CET).

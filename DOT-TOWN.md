@@ -62,6 +62,8 @@ Mira and Mara have custom skins.
 
 - **Ida, Copper Sky Observatory night-watch keeper** (87, 33, 103): Stands beside the night chart desk in a navy coat with a teal scarf and star badge. Her click dialogue reads: “The clock tells me when to start a watch. The four stars tell me where to point.” She does not give a numbered clue. [Portrait](images/ida/2026-12-04-ida-observatory.jpg).
 
+- **Jef, Willow Court basket mender** (215, 32, 147): Stands on the grass beside his drying rack, off the workshop path. He wears a russet apron, linen cap and indigo trousers. Click dialogue: “A split rim is easy to mend. Soak the willow first, or it will snap before it bends.” This is a stationary resident, not a numbered clue. [Portrait](images/jef/2026-12-04-jef-at-willow-court.jpg).
+
 - **Copper Sky observers**: The group who fitted the telescope lens and took a small chip from the shard. Ida’s dialogue describes present-day watch practice, not a change to the original clue sequence.
 
 - **Mara, lockkeeper**: Walks a short route along the east towpath between Z135 and Z138. She remembers prying crate 04 out of the sluice.
