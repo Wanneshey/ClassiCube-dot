@@ -340,56 +340,7 @@ Make a continuous north–south river meeting the map edges at Z0 and Z255, rath
 
 # Build queue
 
-Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
-
-1. **East Sluice Wash Yard · Built.** The shelter, tubs, drying rail and plaque are live. Leave the towpath open; a second yard or washer NPC can wait.
-
-2. **South Fields Farm · Built.** Barn, lane, well, wheat rows, and Nele’s route are live. Keep the pasture open; a kitchen wing or orchard can wait.
-
-3. **Cinder Lane and Station Street Clockmaker · Finished.** Both homes are built, and the Clockmaker and its four-stop Violet Trail are playable. Keep the cottage yards open. Numbered Violet signs are live.
-
-4. **North Siding Goods Bay · Built.** The sorting canopy, clerk’s nook and dirt-lane approach are live.
-
-5. **Freight-to-bakery delivery loop · V2 live.** Three crates, separate drops and Els’s doorstep pickup are verified. The LAN test verified crate loading and the wagon’s round trip; saved mid-cycle states still halt safely after restarting. Daytime test-only recovery comes before any live change.
-
-6. **Railway Lending Room · Built.** The return slot, window seat and porter’s plaque are live.
-
-7. **South Fields Orchard and Orchard Rise · Built.** Keep open pasture between the trees, barn and low hills.
-8. **Lenswood Duck Pond · Built and refined.** Preserve the meadow and accessible bench path.
-9. **East Bank Cottage · Built.** Keep the lane, linen yard and nearby open land clear.
-10. **Canal End Courts · Houses built.** Laundry Court and Pale Gable are live; keep the shared green open.
-11. **East River and Footbridge · Built.** Water reaches both map edges and foot traffic crosses from Canal End; keep both banks accessible.
-12. **River Window House and east-bank overlook · Built.** West window overlooks the bridge. The northbound dirt walk and stone overlook are live; no new work needed on this phase.
-
-13. **Willow Court House and workshop path · Built.** The dirt path reaches the drying rack and reed crate without paving the bank. Jef has his own entry under residents.
-
-14. **Platform Cycle Shelter · Built.** Three stands, repair pump and a walk-tested street spur are live.
-
-15. **Orchard Apiary and Wax Shed · Built.** Two capped nests, wax bench and clickable history plaque are live. The farm-path spur is walkable.
-
-16. **Village Print Room · Built and refined.** The handpress, drying rack and clickable market-day proof are live, with a walk-tested street entrance.
-
-17. **Willow Landing and Oar Shed · Built.** The short west-bank spur, dry deck, hanging light, spare-oar rack and clickable plaque are live. Leave the channel and reed pockets intact.
-
-18. **South Street Schoolroom · Built and refined.** One classroom, coat lobby, grassy play yard and walk-tested street entrance are live.
-
-19. **South Street Cobbler · Built.** The leather display, furnished repair bench and history plaque are live.
-
-20. **East River Watermill · Built.** Mill, wheel, furnished mill floor, grain yard, bell and history plaque completed in three verified phases. A separate three-wide cart road now connects the west yard to South Street; the riverside footpath remains.
-
-21. **Far Bank Ferry Cottage · Built.** Raised cottage and footpath south of the timber footbridge; table, bed and lintel fixed. The dark oak legacy door (603) is fitted and passage is verified both ways.
-
-**Upcoming ideas, ranked** (sites tentative):
-1. **Bridge Market Hall · Ready to survey.** Covered flour, fruit and candle stalls north of South Street.
-2. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
-3. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
-4. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
-5. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
-6. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
-
-- **Small town details:** The Pump House tool shelf and sluice gauge are in place. Let Lenswood’s new footpath open into grass without another fixture or building. Consider an ambient walker where there is a clear, safe route.
-
-- **Build rules:** Use the grid, leave at least two blocks clear between unrelated builds, and combine empty plots where a design needs room. Favor finished interiors, distinct materials, readable entrances, and story details players can discover rather than a row of empty façades. Leave room for meadow, fields, and quiet paths; combine plots for open land just as readily as for buildings. Use Dirt Path (514) as the default for informal walking paths. Keep the existing cobblestone street grid. Check the visible front of every furnace and use matching fence ends and corner pieces.
+[View the Dot Town build queue](DOT-TOWN-BUILD-QUEUE.md) for ranked ideas and completed projects.
 
 # Railway extension ideas
 
