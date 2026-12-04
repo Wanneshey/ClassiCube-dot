@@ -10,6 +10,8 @@ No undecided suggestions.
 
 - **Fountain Cat · Stone finish.** Refinish the B#012 terracotta statue in gray stone in a refinement pass. Try medium-gray stone for the body, light smooth stone for the muzzle and dark deepslate for the eyes. Keep the existing silhouette, poppies, open path and credited plaque. Check the face and contrast at street level before keeping the new finish.
 
+- **Fountain Cat · More room.** In the same refinement as the stone finish, survey a more open town-centre spot near the garden, with room to see the statue from several sides. Keep the existing paths and flowerbeds intact, and carry over its credited plaque. Do not remove the earlier statue until the new footprint is verified.
+
 - **Mining prop at South Bank.** A small inert crate display beside the winch supplies fits as set dressing. Check there is room off the carrying lane before placing it; no active TNT or physics changes. Not yet built.
 
 
