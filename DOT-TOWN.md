@@ -49,6 +49,7 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 - **Greenfall Crater** (132, 32, 108): A glowing green shard in a deepslate basin. Take the copper markers from Lenswood to the lit eastern overlook; there are benches by the crater.
 
 - **Lenswood Park** (143, 32, 84): Two hills, oak trees, a pond and boardwalk, a walkable hill path, and a lookout. Mira keeps a field desk beside the pond.
+- **Lenswood Meadow Seat** (151, 32, 65): Off the existing north meadow spur, a bench under a young oak looks out over the open grass. A single lantern and two loose flower-and-fern clusters mark the nook. The clickable plaque is at (148, 33, 65). [Photo](images/buildings/lenswood-park/2026-12-04-R003-lenswood-meadow-seat.jpg).
 
 - **Amber Glasshouse** (156, 33, 109): Copper-framed glass roof, irrigated wheat and flower beds, hanging lanterns, and a potting bench. Its south entrance is where the Amber Trail starts.
 

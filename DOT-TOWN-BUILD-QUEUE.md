@@ -43,6 +43,8 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 22. **Bridge Market Hall · Built (B#002).** The covered flour, fruit and candle stalls are live north of South Street, with a walk-tested approach between the lanterns and a clear aisle to the meadow.
 
+23. **Lenswood Meadow Seat · Refined (R#003).** Small shaded nook, flowers and one lamp on the existing spur; the meadow stays open.
+
 **Upcoming ideas, ranked** (sites tentative):
 1. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
 2. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
@@ -51,10 +53,9 @@ Start with a few sketches, then rank them by what the town needs, how much there
 5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
 
 **Queued refinements and small additions** (not assigned to a specific slot):
-1. **Lenswood Park seating nook.** Survey an existing path bend and place a recessed bench, clustered planting and one lamp facing the meadow or pond. Keep the meadow spacious and the route to Mira’s Green Comet clue clear.
-2. **Watermill working floor.** Add a flour-sifting station, sack storage and mill tools at the edge of the interior. Preserve a clear through aisle, the milling equipment and the wheel.
-3. **Closed-looking doors for homes.** Survey fixed-open residential doorways and swap only the ones with a matching two-high legacy walk-through variant. Preserve clear passage, lintels and any public entrance designed to be open.
-4. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
+1. **Watermill working floor.** Add a flour-sifting station, sack storage and mill tools at the edge of the interior. Preserve a clear through aisle, the milling equipment and the wheel.
+2. **Closed-looking doors for homes.** Survey fixed-open residential doorways and swap only the ones with a matching two-high legacy walk-through variant. Preserve clear passage, lintels and any public entrance designed to be open.
+3. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Leave the open end of Lenswood’s footpath as grass; keep any seating to an existing path bend. Consider an ambient walker where there is a clear, safe route.
 
