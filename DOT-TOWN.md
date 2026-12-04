@@ -243,6 +243,30 @@ Replaced the steep old hill and small platform with a two-block-high summit and 
 - **Palette:** 65 full stone brick and 156 lower stone brick for matched level changes; 504 cracked and 505 mossy stone-brick accents near portal, 17 axial oak with supported end posts for props, 260 deepslate for roof and rock faces, 242 coarse dirt for yard ruts, 610 hanging lantern (solid support above) and 609 sitting lantern on ledges, 64 crate. For a coal seam use verified vanilla black wool or existing coal ore/coal-block only if that exact ID is confirmed in game; no atlas addition is necessary. A tiny minecart is optional, not the build milestone.
 - **Acceptance:** Walk from the existing mill-road junction into the yard without climbing, then to the sorting bay and back; if the incline is open, walk down and up without flight or jumping and check a visitor cannot fall from an unguarded approach. Validate both lanes and headroom, click the explainer, leave the original mill routes available, save a verified backup and report photographs. Log exact completed stages; do not mark the suggestion Done until there is a usable mine and the credited sign has been clicked. If a substantial stage needs more time, checkpoint clear, safe live progress before continuing.
 
+### Stage 2: Branching galleries
+
+Direct planning pass, 4 December 2026. Proposed geometry, not built.
+
+```text
+                         N  (smaller Z)
+                         ↑
+     Z230                [Timber and tools]
+                               │
+                               │ North branch
+     Z238  [Coal face] ────────┼──────── [First working] ── stair ↑
+     Z240      X145         X155              X169–172
+                     Main gallery west from the first working
+                                      │
+                                      │ South branch at X161
+     Z249                         [Winch bay]
+```
+
+- Existing first working is X169–172, Z237–241, with floor blocks at Y24 and visitor feet at Y25. Candidate main gallery: X145–168, Z238–240, with clear air at Y25–28 and intact rock at Y24 and Y29. Use the west wall, not the east seam; retain coal to read as an active face.
+- North branch: X154–156, Z230–237, small timber-and-tools bay at the far end. South branch: X160–162, Z241–248, winch and staged coal tubs at the far end. Widen only the two end bays after checking the shell and headroom. Offset the junctions so the main gallery does not read as one large crossroads. Keep the main lane clear. Neither branch needs a surface entrance.
+- Before opening the first wall, take a safe world backup, check who is nearby, and survey the volume plus a solid perimeter. The route may pass below other builds only if there are at least two verified solid layers separating it from the lowest foundations, cellars, rivers, or utility runs; undersides and depths are unverified here. Check for existing voids, carvings, message blocks and water. If the shell fails, shorten or shift the branch rather than borrow surface space or breach an existing build.
+- Use a timber portal that reads as part of the existing mine; posts land on full stone, crossbeams seat on the posts, and hanging lanterns attach under beams. Stagger supports and ore patches. Keep lights and props off the middle lane. Show a short mine rail and coal face at the far end; use crates, stacked cut logs and supported practical fixtures to make the other rooms distinct.
+- Visual review before declaring completion: front of portal from the stairs, main gallery looking both ways, and each branch viewed from its junction and bay. Check for clipped beams, floating props, light placements, roof gaps and legible direction changes. Walk the central lane and both branches once, back to the entrance. Save and take screenshots at the junction and each visually distinct end. If the phase needs splitting, leave a closed rock face at the unfinished leg, not an empty dead end.
+
 ## Mill Lane Cottages · First house built (B#003)
 
 The first cottage at (159, 32, 189) faces the west verge of the watermill cart road. A short dirt footpath at Z188 leads to a closed-looking walk-through spruce door. The brick gables sit under a stepped deepslate roof. Inside: a lit stove, supper table and stools, apple shelf, and a bed nook with a framed picture. The sheltered log stack and kitchen garden are round the back. The explainer is at (164, 34, 187). The area south of the cottage remains open for a different-height neighbour and shared green. [Photos](images/buildings/mill-lane-cottages).
