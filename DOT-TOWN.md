@@ -59,6 +59,8 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 
 - **Cinder Lane’s red-roofed cottage** (138, 33, 130): The second house, on a pale masonry base beside the first. Look for the window box, raised stoop and open oak door. The candlelit table, aisle-facing furnace and red bed lead through to a small fenced garden on a dirt path. The passage between the houses stays open.
 
+- **Bridge Market Hall** (202, 32, 111): Covered flour, fruit and candle stalls north of South Street. Walk between the lamps to enter or come in from the meadow. The market history plaque is at (199, 34, 116). [Photos](images/buildings/bridge-market-hall).
+
 # People
 
 - **Pieter, Cinder Lane resident:** Circles the Red Oven block, stops by the fountain and turns to face the Greenfall crystal, then sits for about five minutes on the wooden chair at home (128, 33, 127). No numbered clue. His original outfit has a checked flat cap, brown twill jacket and rust vest. [Portrait](images/npcs/pieter/2026-12-04-N001-pieter-cinder-lane.jpg).
@@ -158,16 +160,11 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Next build plan · Bridge Market Hall
+No new active build brief. The next planning pass will draw from the [build queue](DOT-TOWN-BUILD-QUEUE.md).
 
-Make a small covered market where people crossing South Street can buy flour, fruit and candles. It fills a civic gap between specialized shops, with a place to browse and step out of a cart’s way. No NPC or numbered trail needed.
+## Bridge Market Hall · Built (B#002)
 
-- **Site to verify:** Try the west bank north of South Street, X192–213 Z103–116, centered near (202,32,110). The older map shows grass and air here; survey the live footprint, roof overhangs, current lanes, and the back edge toward Lenswood meadow before editing. The new Cartwright Yard is across the street; keep its lanes separate. Connect a three-wide paved threshold to South Street at Z119, keep the riverside verge grassy, and do not extend paving into the pond meadow. If the primary frontage has been occupied, reduce to two bays in a clear section of the same block rather than creating a second street or moving anyone's build.
-- **Approach after the lantern refinement:** Survey a cart-width paved threshold at X201–203, Z116–118, between the north-verge lamps at X199 and X207. Leave the lamps and street intact. Align the public aisle to that break, with a second opening onto mown grass, not another road. Keep stock to one side so someone browsing the flour scale cannot block the crossing.
-- **Street and structure:** South-facing three-bay hall, roughly X195–209, Z107–115, with uninterrupted carriage street outside and a 3-block central pedestrian aisle inside. Give the front a low brick/plinth rhythm and sturdy timber posts, with a stepped or staggered roof sealed using overlapping full courses rather than side-by-side slabs. Place a seated bench on the quiet end; give the opposite end a stock-in counter, not a second cart apron. Preserve two clear blocks to neighboring structures and keep the green north of the building open.
-- **Inside:** Flour counter with raised weighing stone and sacks in supported crates; orchard table with two or three apples and an open crate rather than a solid mass of red blocks; chandler's stall with honeycomb and candles on separate supported shelves. Behind the stalls, leave space to pass one person and mark out the public aisle with pale masonry insets. At an entrance post, a clickable oak sign can read: “Bridge Market. On rainy mornings the weigh stone went under cover first; only then did the orchard tables open.”
-- **Palette to use:** 504 Cracked Stone Bricks on low plinth; 353/354 oriented oak logs for aisle beams; 548 Birch Planks for counters; 64 Crate for stores; 119 Apple and 678 Honeycomb as small displayed goods; 610 hanging lantern mounted below a full beam; 727–730 oak wall sign matching the real backing face. Use dark roofing only if it looks distinct beside Cartwright Yard; otherwise sample a full warmer material first.
-- **Verification:** Walk from South Street through the aisle and out through a second opening without flying. Inspect supports, shelf props and roof seams at player height, confirm the back opens onto grass rather than a second paved apron, and test the sign. If a substantial phase takes longer, finish and save a usable two-bay hall instead of claiming an unfurnished shell is complete.
+The three-bay market at (202, 32, 111) stands on the north side of South Street. Enter on the cobbled threshold between the new lamps. Under its stepped brick roof are a flour weigh stone, apple tables and a candle-and-wax counter. A sandstone aisle leads right through to the open grass near the pond. Click the history plaque at (199, 34, 116). Both directions were walk-tested. [Photos](images/buildings/bridge-market-hall).
 
 ## South Street Cartwright Yard · Phase 1 complete (B#001)
 

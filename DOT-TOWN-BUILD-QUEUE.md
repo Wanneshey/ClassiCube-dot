@@ -41,13 +41,14 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 21. **Far Bank Ferry Cottage · Built.** Raised cottage and footpath south of the timber footbridge; table, bed and lintel fixed. The dark oak legacy door (603) is fitted and passage is verified both ways.
 
+22. **Bridge Market Hall · Built (B#002).** The covered flour, fruit and candle stalls are live north of South Street, with a walk-tested approach between the lanterns and a clear aisle to the meadow.
+
 **Upcoming ideas, ranked** (sites tentative):
-1. **Bridge Market Hall · Ready to survey.** Covered flour, fruit and candle stalls north of South Street.
-2. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
-3. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
-4. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
-5. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
-6. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
+1. **Cartwright joinery · Optional later extension.** The repair bay and road are already complete; recheck the nearby clear land before adding a room.
+2. **Small residential court · Develop later.** Two ordinary homes with different heights and a shared green; survey a site away from the busiest river approach.
+3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
+4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
+5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
 
 **Queued refinements and small additions** (not assigned to a specific slot):
 1. **Lenswood Park seating nook.** Survey an existing path bend and place a recessed bench, clustered planting and one lamp facing the meadow or pond. Keep the meadow spacious and the route to Mira’s Green Comet clue clear.

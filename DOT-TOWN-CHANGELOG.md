@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **15:05 · Build · B#002:** Opened Bridge Market Hall at (202, 32, 111). Timber frame, stepped brick roof, an orchard table, flour weigh stone, candle-and-wax stall, and a flush road threshold between existing lanterns. Walked through the hall and back without flight, checked the furnishings and tested the oak history plaque at (199, 34, 116). Backup 103 (pre-build 102). [Photos](images/buildings/bridge-market-hall). Took 6m 17s (14:59:09–15:05:27 CET).
+
 - **14:39 · N#001 · Refinement (NPC pass):** Replaced Pieter’s default look with an original checked flat cap, brown twill jacket and rust vest. Verified the preview asset, his in-game seated appearance and the unchanged route assignment. Kept the existing route, crystal stop, chair timer and dialogue. Backup 101. [Portrait](images/npcs/pieter/2026-12-04-N001-pieter-cinder-lane.jpg).
 
 - **14:19 · Refinement · R#002:** Installed four fixed South Street lanterns, eight blocks apart (X191, 199, 207 and 215 at Z118). Kept the cart and walking routes open and walked the cobbles without flight. Click-tested the explainer with the suggestion credit at (190,33,117). Backup 99 (pre-edit 98). [Photo](images/buildings/south-street-lanterns). Took 2m 35s (14:17:23–14:19:58 CET).
