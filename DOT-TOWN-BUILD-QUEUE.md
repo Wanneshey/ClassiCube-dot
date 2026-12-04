@@ -58,7 +58,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 1. **Closed-looking doors for homes · Cinder Lane pilot complete (R#005).** Both Cinder Lane front doors are now Legacy Oak 601 and walk tested. Survey any remaining fixed-open home entrances before swapping; leave distinct public and intentional openings alone.
 2. **Town-centre cat statue.** Survey a small recess off the walking line and choose a low, readable silhouette; no need to build another square.
 
-- **Lenswood Park replacement · East Bank Green ready to survey.** B#005 opened the dry route and preserved Jade #7 in Mira’s new nook. Next: reduce only the old east hill into a broad grassy shoulder and viewing turnout. Keep the south oak, through road, and both ponds and bridges untouched. [Active brief](DOT-TOWN.md#next-pass-replace-the-old-east-hill-with-east-bank-green).
+- **Lenswood Park replacement · East Bank Green built (B#006).** The low eastern bank and lantern seat are finished. Next, survey the old central pond and bridge and plan a safe staged exchange. Preserve the west sledding hill and history plaque, Mira, the independent Duck Pond and through paths. [East Bank brief and outcome](DOT-TOWN.md#next-pass-replace-the-old-east-hill-with-east-bank-green).
 
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Leave the open end of Lenswood’s footpath as grass; keep any seating to an existing path bend. Consider an ambient walker where there is a clear, safe route.
 
