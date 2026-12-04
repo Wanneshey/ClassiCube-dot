@@ -136,6 +136,17 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## River Window House · first East River home (planned for 02:50 CET)
+
+Choose a private home on the east bank over a west-bank twin (hold for contrast) or another station building (useful but less timely). Make the river visible and useful from inside, not just another cottage with water behind it.
+
+- **Site to survey:** Walls X239–248, Z153–162, and roof/trim within X238–249, Z152–163; proposed center (244,33,157). Survey all four corners, ground and verge. Keep Zone Z164–166 open for the bridge approach, and X233–237 open as a grassy walking/view strip. Extend the path from X240 around Z165 only far enough to reach the south door at X244, Z162, without touching the log seat or low rise south of the approach. If occupied, consider the broad west-bank meadow near X210–219, Z146–155 only after a fresh survey; don’t force a building into the bench area.
+- **Street and silhouette:** Raise the home one block on stone; keep a full-height landing before the first half-step, as Dirt Path is slightly lower than grass. Make a lower pale sandstone sill line, warm terracotta walls, and a dark gable roof with a chimney whose stack meets the interior stove. Use spruce timbers and inset blue-green shutters. Put the broad, west-facing window at X239 around Z156–158 and a narrower east kitchen window so it is lit from both sides. A small waterside planting strip should stop at the wall and not fill the shared verge.
+- **Front and hearth:** Open south door into a two-block-wide clear aisle. Right: stove at X247 facing the aisle, chimney behind, shelf and a chest with the latch visible. Put a single candle on the supper counter, with a knee-high seat, a rug that doesn’t interrupt the walkway, and a worn boot spot by the door. Left: deep west window, glazed panes, low reading bench and a small chart or book surface. Put an actual painting where it reads from the door, not over the river view.
+- **Sleeping nook:** Separate the rear north end with a partial bookcase or timber screen. Use an actual two-piece bed, bedside chest and lantern or candle; leave enough room to walk to the bed without jumping. One optional unnumbered history detail could be a dark band in the old stone sill: “The first owners set the floor above the spring water. At dusk you can still see the bridge lamps from this seat.” Don’t create a numbered clue or character just to furnish the house.
+- **Palette to use:** 65 Stone Brick for raised footing, 156 lower stone-brick slab for steps, 507 Cut Sandstone for window sills, 204 White Terracotta for lower walls or panels, 485 Light Blue Stained Wood for shutters, 437/438 deepslate slabs for non-gapped eaves if needed, 547 Spruce Planks for trim and window seat, and 762 Furnace facing west (verify flame from aisle). Also verify exact bed, painting and door orientations in game before placing.
+- **Acceptance:** Walk from bridge lane to the front door and inside without flying or jumping. Check the west window’s view toward river, stove flame, rear nook access, roof edges and chimney. Keep the existing bridge sign, seat, slopes and bank clear. Photograph both the bridge-side exterior and usable interior. If the run must split, preserve a clear entrance, save at a stable stage and record what remains.
+
 ## East River · completed 02:10 CET
 
 The continuous river and footbridge are live and saved as Backup 22 (pre-cut Backup 21). The surveyed design notes below are retained for reference. Riverside houses are still unbuilt; keep their approach and the meadow open.
@@ -182,10 +193,11 @@ Start with a few sketches, then rank them by what the town needs, how much there
 8. **Lenswood Duck Pond · Built and refined.** Preserve the meadow and accessible bench path.
 9. **East Bank Cottage · Built.** Keep the lane, linen yard and nearby open land clear.
 10. **Canal End Courts · Houses built.** Laundry Court and Pale Gable are live; keep the shared green open.
+11. **East River and Footbridge · Built.** Water reaches both map edges and foot traffic crosses from Canal End; keep both banks accessible.
 
 **Upcoming ideas, ranked** (sites tentative):
-1. **East River · Priority crossing reach.** Survey and back up first; build the pilot, verify the bridge and leave both banks open. Extend the river to both map edges in later stages.
-2. **Riverbank houses · After continuous water and access.** Survey one footprint per bank. Set buildings back from the walking path and fit the foundations to the land instead of flattening the banks.
+1. **River Window House · Ready to survey.** First home east of the footbridge, with a window seat facing the water and an indoor hearth.
+2. **West-bank house and shared river walk · Develop later.** A distinct counterpart after the first east-bank home; preserve the open views and choose a different form.
 3. **Platform cycle shelter · Ready to develop.** A compact station amenity with brackets, a rain roof and repair pump; avoid traffic and freight routes.
 4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
 
