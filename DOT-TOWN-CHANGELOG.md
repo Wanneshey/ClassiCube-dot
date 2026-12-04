@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 4 December 2026
 
+- **13:50 · Build · B#001:** Opened South Street Cartwright Yard at (196, 32, 140), with a cobblestone cart turnoff (194,31,122), rutted turning apron, independent east footpath, and a covered timber repair bay. The workshop has an iron-rimmed wheel with a copper hub, a trestle, axle rack, stocked bench and hanging lanterns. Walked both routes without flight, checked the roof and click-tested the history plaque at (203,33,129). Backup 95 (pre-build 93). The enclosed joinery is a separate possible phase. [Photos](images/south-street-cartwright-yard). Took 7m 05s (13:43:01–13:50:06 CET).
+
 - **13:29 · Direct request:** Replaced the Fountain Garden’s two-tier legacy rails with 56 directional oak fences. Kept the original timber posts, entrance and flowerbeds. Confirmed no legacy rails remain in the garden and saved Backup 92 (pre-edit 91). [Photo](images/fountain-garden).
 
 - **13:22 · Direct request:** Retired the four Eye of Ender variants (734–737) on Dot Town after counting zero placed copies across the entire map. The regular Eye of Ender item and copper ingot remain; no texture tiles were repainted and no other directional definitions changed.
