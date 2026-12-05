@@ -51,6 +51,8 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 **Upcoming ideas, ranked** (sites tentative):
 
+- **Bridgehead Lantern Inn · Ready.** Surveyed flat west bridgehead site and road connection; open the furnished wayside inn and separate cart pull-in together. [Next build brief](DOT-TOWN.md#bridgehead-lantern-inn).
+
 - **East Bank Fire Watch · Built (B#015).** Open cart bay, furnished watch room and a bell turret north of the bridge; river verge stays open. [Result](DOT-TOWN.md#east-bank-fire-watch).
 - **South Bank Coal Mine · Stage 2 open (R#010).** Three-wide west gallery, worked coal face, north timber store and south winch bay with backed wayfinding signs. Original surface and stairs unchanged. [Galleries](DOT-TOWN.md#stage-2-branching-galleries).
 1. **South Street Cartwright Joinery · Built (B#013).** Marking bench, spoke rack, covered stock intake and independent east visitor path. [Result](DOT-TOWN.md#south-street-cartwright-joinery).
