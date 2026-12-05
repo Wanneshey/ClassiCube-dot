@@ -11,6 +11,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
+- **TNT-style display at the mine face** (accepted in part). Add recognizable inert props at a surveyed dead-end working face, away from the visitor path and distinct from the existing supply crates. No active TNT or physics changes.
+
 
 
 
