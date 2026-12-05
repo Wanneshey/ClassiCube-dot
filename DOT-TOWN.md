@@ -291,6 +291,20 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
+### South Fields Stock Pond and Common
+
+**Selected:** An old stock-watering common south of Orchard Rise. Its pond, low banks, field gate and open cattle shelter give the farm a new destination without squeezing another building between the orchard and barn. An isolated livestock shelter would be a roof without a route, and a third cottage would be too close to the existing houses. Leave those options in the queue. No community proposal fits this build; the accepted house-door conversions belong in refinement.
+
+**Surveyed in Dot Town, 5 December:** X111–133/Z182–202 is 483/483 grass at Y31; every cell is air at Y32–38, and Y29–30 are entirely dirt. The orchard-side X117–118/Z170–182 passage is 26 grass cells with 78 air cells overhead. Avoid the old hill at X106–112/Z175–181 and preserve existing flowers and routes. Start the new Dirt Path at the nearest safe junction; use only the surveyed strip and inspect its northern end visually before touching it.
+
+**Shape, not a rectangle:** Dig an irregular shallow basin at Y31 and use still water at Y30 with the Y29 bottom intact. Suggested width by rows: Z189 X121–125; Z190 X119–127; Z191–194 X118–129; Z195–196 X119–128; Z197 X121–126. Blend two or three shallow sand/gravel shelves (12/13) and a few cane or grass clusters into the edge; don't place a continuous trim. A 1-block-high grassy bank on the south makes a windbreak, with a second tier only on a few cells and no flattening outside the footprint. Let most of the new common be grass.
+
+**Field details:** From the north, a two-wide dirt track (514) reaches the open gateway near X117–118/Z184 and bends along the pond rather than wading into it. Only short runs of oak fences or mossy walls near the gate and shelter; use actual corner and end variants (143, 567–572, 441–444), not a full ring around the common. Set an open-sided timber shelter at X112–116/Z191–196 with paired supported beams and a fully capped low roof. Detail it with a supported trough, feed shelf, hay and one lantern (610). Pick hay variant direction from the catalog. Keep a clean standing area and preserve sightlines between the approach and the water. Use a backed oak plaque with local history: “The drovers watered here before taking the field road to market. After the flood, they rebuilt the bank by hand.” No NPCs, moving water, scripts or new blocks.
+
+**Verification:** Recheck the surveyed plot, edge soils and current map before editing; back up as normal. Inspect north gate, shelter and pond from ground level. Look for wrong fence ends, unsupported roof or trough, deep straight cuts and flood into the grass. Then walk the path, check still water and tag, save, photograph from two distinct perspectives and record the actual duration. No world edits were made in planning.
+
+## Completed build plan: East Bank Fire Watch
+
 ### East Bank Fire Watch
 
 **Built (B#015):** Opened the East Bank Fire Watch at (245, 32, 113), just north of South Street Road Bridge. Brick walls and a closed stepped deepslate roof frame a copper-belled turret, a wide pump-cart bay and a spruce watch room with a bucket rack, seating and a lit watch table. Walked both entrances from the road and clicked the plaque at (247, 33, 115). The grassy river verge stayed open. Backup 180 (pre-build 178). [Road view](images/buildings/east-bank-fire-watch/2026-12-05-B015-overview.jpg) · [Watch room](images/buildings/east-bank-fire-watch/2026-12-05-B015-interior.jpg) · [Bell turret](images/buildings/east-bank-fire-watch/2026-12-05-B015-tower.jpg)

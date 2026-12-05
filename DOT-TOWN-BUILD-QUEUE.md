@@ -54,7 +54,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 1. **South Street Cartwright Joinery · Built (B#013).** Marking bench, spoke rack, covered stock intake and independent east visitor path. [Result](DOT-TOWN.md#south-street-cartwright-joinery).
 2. **Mill Lane Gardener’s Cottage · Built (B#011).** Furnished second home, covered potting bench and raised seed beds connected by a short path. Keep the shared green open. [Result](DOT-TOWN.md#next-build-plan-mill-lane-gardeners-cottage).
 3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
-4. **South Fields field gate and stock pond · Wait.** Preserve orchard and meadow room until a new route or grazing area actually needs it.
+4. **South Fields Stock Pond and Common · Next build.** Surveyed pasture, shallow stock pond, open gate and cattle shelter with broad grass margins. [Current brief](DOT-TOWN.md#south-fields-stock-pond-and-common).
 5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
 
 **Queued refinements and small additions** (not assigned to a specific slot):
