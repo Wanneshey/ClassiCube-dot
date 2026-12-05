@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 5 December 2026
 
+- **06:09 · Build · B#017:** Opened the Mill Road Cooperage at (179, 32, 186), west of the mill. A three-wide cobble spur joins the existing road directly to the cart bay. Stone-brick footings and terracotta panels support a spruce frame and capped deepslate roof. Inside are a dry stave rack, iron hooping jig, oak cask form on a low cradle, spare stock and lanterns. Walked in from the road and click-tested the history plaque at (174, 34, 185); closed the eave seam after reviewing the front. Backup 193 (pre-build 191). Took 5m 36s (06:03:46–06:09:22 CET). [Cart entrance](images/buildings/mill-road-cooperage/2026-12-05-B017-road.jpg) · [Workshop](images/buildings/mill-road-cooperage/2026-12-05-B017-workshop.jpg) · [Gable and cart spur](images/buildings/mill-road-cooperage/2026-12-05-B017-gable.jpg)
+
 - **05:38 · N#009 · Refinement (NPC pass):** Added Hanne by the hitching rail at South Fields Common (125, 32, 186). Verified the hand-drawn olive raincoat and blue scarf and configured market-route dialogue. The path and other residents were unchanged. Backup 190. [Portrait](images/npcs/hanne/2026-12-05-N009-hanne-stock-pond.jpg).
 
 - **05:18 · Refinement · R#015:** Added an oak hitching rail on mossy cobble footings at (125, 32, 187), a supported sitting lantern and a stone bench with a spruce back facing the pond. A short gravel pull-off reaches the bench without narrowing the gate or shelter route. Verified from the shoreline. Backup 188. Took 2m 12s (05:16:26–05:18:38 CET). [Hitching rail and bench](images/buildings/south-fields-stock-pond/2026-12-05-R015-rail-and-seat.jpg)

@@ -56,7 +56,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 3. **Riverside green · Keep open.** The west-bank mill path is built. Keep both banks mostly open, adding narrow local links instead of paving the floodplain.
 4. **South Fields Stock Pond and Common · Built (B#016).** Shallow stock pond, orchard-side field track and furnished livestock shelter with broad grass margins. [Result](DOT-TOWN.md#south-fields-stock-pond-and-common).
 5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
-6. **Mill Road Cooperage · Next build.** Surveyed shop bound for timber racks, a hooping bench and a cart spur off the existing watermill road. [Current brief](DOT-TOWN.md#mill-road-cooperage).
+6. **Mill Road Cooperage · Built (B#017).** Glazed barrel shop with a dry stave rack, hooping station, and three-wide cart spur off the watermill road. [Result](DOT-TOWN.md#mill-road-cooperage).
 
 **Queued refinements and small additions** (not assigned to a specific slot):
 1. **Closed-looking doors for homes · Cinder Lane pilot complete (R#005).** Both Cinder Lane front doors are now Legacy Oak 601 and walk tested. Survey any remaining fixed-open home entrances before swapping; leave distinct public and intentional openings alone.
