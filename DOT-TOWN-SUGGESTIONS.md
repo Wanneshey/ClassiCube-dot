@@ -17,6 +17,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
+- **Seasonal spruce at Fountain Garden.** Accepted in part: put a removable Christmas tree and ornaments behind the intact fountain, using the existing benches and preserving the garden and its paths. Verified spruce is in the palette; build is queued.
+
 - **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. First stretch completed on Far Bank Weaver’s Lane (R#024); survey other public paths before closing.
 
 
