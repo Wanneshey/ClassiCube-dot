@@ -11,6 +11,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
+- **Another watermill-scale project** (accepted). Choose a distinct multi-plot project with the same attention to site, exterior and furnished interiors. Split it into complete, useful milestones if needed; finish all phases before marking done.
+
 - **TNT-style display at the mine face** (accepted in part). Add recognizable inert props at a surveyed dead-end working face, away from the visitor path and distinct from the existing supply crates. No active TNT or physics changes.
 
 
