@@ -4,6 +4,8 @@
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
 
+**Next major build: West Rise Town Hall and Square.** Phase 1 is a public hall, furnished clerk and records rooms, and a proper road join. Later: council chamber and belfry, then square and archive garden. [Staged brief](DOT-TOWN.md#west-rise-town-hall-and-square).
+
 1. **East Sluice Wash Yard · Built.** The shelter, tubs, drying rail and plaque are live. Leave the towpath open; a second yard or washer NPC can wait.
 
 2. **South Fields Farm · Built.** Barn, lane, well, wheat rows, and Nele’s route are live. Keep the pasture open; a kitchen wing or orchard can wait.

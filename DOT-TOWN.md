@@ -303,6 +303,38 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
+### West Rise Town Hall and Square
+
+**Status: surveyed, not built.** One multi-plot public place, with a working public hall first, a usable council chamber and civic belfry second, and a public square and little archive garden third. The first milestone must feel like a complete destination, not a few markers or a half-open shell. The road serves the hall as well as future development west of Station Street.
+
+**Why here:** A railway viaduct would need to alter approach tracks or invent a new grade; save it for a railway extension that actually needs it. A river-end district has real potential but first needs its road and hydrology tested on a larger copy of the map. A civic hall gives both banks a shared destination, complements the Print Room and post office without duplicating them, and uses the existing hillside without filling Lenswood or the east river meadows. The west bluff and existing street are not obstacles to flatten away. Reserve open ground at the far end of the river; expand only for a defined district after a successful copy test with unchanged old coordinates, river, signs, roads and NPC routes. No live resize in this build.
+
+**Surveyed site, 5 December:** West of Station Street, X35–57/Z84–106 is 529 grass cells at Y31, grass and air only at Y32–34, and entirely air at Y34. The rise reaches Y33; check every support within the hall footprint, and leave the visible shoulder beyond the walls intact. X58–69/Z95–97 is 36 grass at Y31, 36 air at Y32. X71–74 in that same strip is 12 existing cobbles and 12 air. Recheck X70 as a separate narrow join, all higher volume and the road sightline before work, and do not overwrite existing cobbles or nearby property. If anyone has built on the survey bounds, wait or re-plan rather than clearing it.
+
+```text
+                               N (Z decreases)
+                             northern grass
+       X35  ┌───────────────── X49 ─┐   X53–57 terrace
+            │ rear  /  archives   │     court / benches
+            │ public hall + desk  ├─ porch ── graded lane ── X71–74 road
+            │ stair at south side │      route centered on Z96
+            └─────────────────────┘
+                          south shoulder left green
+```
+
+**Phase 1, complete public hall:** Try walls X36–49/Z87–103 and a raised finished floor surface at Y35 (floor blocks Y34), with the front facing east and a centered wide opening at Z94–98. Probe and fill the floor’s gaps from actual ground using a stepped, closed stone plinth; preserve existing ground outside the structure and avoid floating supports. Keep porch X50–52, hall approach X53–57, and tie a three-wide cobble road to Station Street along Z95–97. Reuse existing gentle grade where useful; put a clearly walkable half-step or stair approach only by the last rise, not an abrupt cart-lane lip. Set a grounded porch over three shallow recessed bays, taller window openings above a continuous sill, a dark solid roof with a genuine eave, and a covered corner seat. Inside: recessed clerk desk and open queue space, low petition table with a ledger and ink tray, a backed noticeboard at reading height, benches with visible legs, and a shelf for rolled survey maps. Fit the rear records room with shallow shelves, a lit plan table and a small lockbox; keep an aisle, not a solid row of props. Pair brick and pale stone at trim rather than making the entire hall one featureless block color. Finish and light the roof, put any not-yet-built stair opening behind a real closed partition, and walk the whole public ground floor before ending. Stage 1 is not all of the suggestion.
+
+**Phase 2, council and belfry:** On the established structure add a distinct raised council room with a north-lit deliberation table, seven seats, wall charts and a small public listening bench with its own stair landing. Put a restrained civic bell in a narrow square tower by the entrance, backed by an actual beam above an open but guarded gallery. Rework only the deliberate upper roof junction; inspect the tower mass both from the street and beyond the hall. Architectural reference: [Belgian civic belfries, UNESCO](https://whc.unesco.org/en/list/943/). Borrow the tower’s civic role and readable vertical landmark, not a church silhouette. The new stair and gallery must be usable from below; if the roof cannot safely close, keep the established lower hall open and stop at a weather-tight partition.
+
+**Phase 3, square and archive garden:** Finish the east terrace as a small civic forecourt, not a fully paved plaza. Give it a modest inset cobble pattern, space to turn or pass, a low planted rain garden and covered notice area. Continue a quiet footpath around one side to a short surveyor's bench and a few raised herb beds without encroaching on the lending room, cycle shelter or hills. If an open-area standing sign (405 or 406) can be clicked cleanly without a palette/settings change, use it for the forecourt; otherwise use a backed oak sign. A varnished public map table and a modest street-facing planter make better finishing details than extra spectacle.
+
+**Palette and checks:** Brick 45, Cut Sandstone 507 for dressings, Polished Deepslate 259 for foundations or inset floor, Deepslate Bricks 703 for roof, Oak Planks 5 or Dark Oak Planks 261 for warm/worn interiors, lantern 609 on a surface and 610 under its support. Pick specific stairs, full infill and visible furnace/table facing from the current catalog. No colored planks. At player height, inspect all three front bays, every roof join, furniture supports, interior sightlines and plaque readability. Validate the road join and ascending and descending access; preserve outdoor grass and nearby buildings. Click any installed sign. Photograph from the road and inside, save and report each substantial milestone, preserving a resume note with exact remaining work if a continuation is needed.
+
+**History and attribution:** Use a plain readable plaque at or below eye height: “West Rise Town Hall. The first council borrowed the mill’s bell to call both banks to the same meeting. The clerk still keeps the old ferry map.” Add the verified proposal credit from the private inbox on the explainer’s last line; do not copy it to GitHub or Discord reports. This is town history, not a numbered clue. If a substantial phase is still underway when the next run comes due, finish it carefully first and delay only the conflicting occurrence. Mark the larger suggestion Done only after the finished hall, council/belfry, and square are visible, usable and published.
+
+
+## Completed build plan: Nursery Lane Terraces
+
 ### Nursery Lane Terraces
 
 **Built (B#021):** Opened Nursery Lane Terraces southeast of West Town Plant Nursery. The lower brick cottage (66, 32, 148) has a correctly faced lit stove, backed painting, two-piece bed, supported table and linen yard. The pale cottage (76, 33, 146) sits one block higher, with a reading nook, furnished bed area, grounded stoop, and a planted rear terrace. The dirt lane preserves the nursery keeper’s grass route and the school playground path. Walked both legacy doors in both directions and clicked the backed history plaque at (71, 33, 145). Backup 212 (pre-build 211). [Lane](images/buildings/nursery-lane-terraces/2026-12-05-B021-lane.jpg) · [Brick cottage](images/buildings/nursery-lane-terraces/2026-12-05-B021-brick-cottage.jpg) · [Pale cottage](images/buildings/nursery-lane-terraces/2026-12-05-B021-pale-cottage.jpg)
