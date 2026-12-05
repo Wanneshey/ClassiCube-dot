@@ -15,7 +15,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 
-- **Mining prop at South Bank.** A small inert crate display beside the winch supplies fits as set dressing. Check there is room off the carrying lane before placing it; no active TNT or physics changes. Not yet built.
 
 
 
@@ -23,6 +22,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **Mining prop at South Bank · R#013.** Three inert decorative supply crates and a tagged display are live off the winch-bay carrying lane.
 
 - **Shielded Lenswood lamps · R#012.** Two iron-and-oak lights mark the boardwalk approaches. The North Meadow stayed unlit.
 

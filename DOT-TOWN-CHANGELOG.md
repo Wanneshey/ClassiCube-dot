@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 5 December 2026
 
+- **03:25 · Refinement · R#013:** Added three ordinary decorative empty supply crates beside the winch, off the carrying lane at (159, 25, 248). The backed oak tag (159, 26, 247) was click-tested; it describes how the crew used the crates for chalk and axle pins. The center lane was walked and the winch and other props were left alone. Backup 181. Took 0m 51s (03:24:55–03:25:47 CET). [Winch supply shelf](images/buildings/south-bank-coal-mine/2026-12-05-R013-crates.jpg)
+
 - **03:10 · Build · B#015:** Opened the East Bank Fire Watch at (245, 32, 113), just north of South Street Road Bridge. Brick walls and a closed stepped deepslate roof frame a copper-belled turret, a wide pump-cart bay and a spruce watch room with a bucket rack, seating and a lit watch table. Walked both entrances from the road and clicked the plaque at (247, 33, 115). The grassy river verge stayed open. Backup 180 (pre-build 178). Took 5m 31s (03:05:13–03:10:44 CET). [Road view](images/buildings/east-bank-fire-watch/2026-12-05-B015-overview.jpg) · [Watch room](images/buildings/east-bank-fire-watch/2026-12-05-B015-interior.jpg) · [Bell turret](images/buildings/east-bank-fire-watch/2026-12-05-B015-tower.jpg)
 
 - **02:33 · N#007 · Refinement (NPC pass):** Added Koen at the South Street Cartwright Joinery (192, 32, 151), beside the stock rack and off the doorway lines. Verified his hand-drawn workwear and configured dialogue. No movements, other NPCs or freight changed. Backup 178. [Portrait](images/npcs/koen/2026-12-05-N007-koen-cartwright-joinery.jpg).
