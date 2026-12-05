@@ -285,6 +285,8 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ### South Street Cartwright Joinery
 
+**Built (B#013):** The clear fallback plot behind the existing bay received the joinery at (196, 32, 154), with walls X191–201/Z150–157 and roof X190–202/Z149–158. The stone-skirted brick room houses a marking bench with ax and clamp, cut-spoke rack and hardware chest. The rough stock lane branches west of the existing bay and returns to a three-wide covered intake near (194, 32, 150); the separate east path reaches the walk-through spruce door at (201, 32, 154). Both entrance passages and the backed plaque at (200, 33, 149) were verified. The repair bay and original apron were kept. Backup 171 (before work 170). [Overview](images/buildings/south-street-cartwright-yard/2026-12-05-B013-overview.jpg) · [Bench](images/buildings/south-street-cartwright-yard/2026-12-05-B013-workbench.jpg) · [Intake](images/buildings/south-street-cartwright-yard/2026-12-05-B013-stock-door.jpg).
+
 *For the 01:00 Belgian-time build on 5 December. Planning only; no work is live.*
 
 **Why this first:** South Street already has a working cart-repair yard and a road, but nowhere dry to shape replacement spokes. An enclosed joinery with a covered wood intake completes that work cycle. The stock pond can wait because the farm already has a well and ample open ground; the boat-repair shelter needs a use that does not repeat Willow Landing. The approved Fountain Cat stone finish and roomier site, home-door pilot and mine props remain refinements, not substitutes for a substantial build.
@@ -321,7 +323,7 @@ The three-bay market at (202, 32, 111) stands on the north side of South Street.
 
 The open repair bay at (196,32,140) is reached from South Street by its own cobblestone turnoff at (194,31,122), with a separate east footpath and lantern-marked history sign at (203,33,129). Inside: copper-hubbed wheel on a trestle, axle rack, rim shelf and tool bench. Both routes were walk-tested; the sign is clickable. Backup 95. [Photos](images/buildings/south-street-cartwright-yard).
 
-**Optional later phase:** A compact enclosed joinery could add a marking template, spoke rack and storage, if a later site survey leaves the cart envelope and visitor footpath clear.
+**Phase 2:** The [South Street Cartwright Joinery](#south-street-cartwright-joinery) is now open behind the bay (B#013).
 
 ## Completed build brief: Far Bank Ferry Cottage
 

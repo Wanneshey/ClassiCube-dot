@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 5 December 2026
 
+- **01:08 · Build · B#013:** Built the South Street Cartwright Joinery at (196, 32, 154), south of the original bay. Raised a brick and timber workshop with a closed deepslate roof, working-height marking bench, hardware chest, and cut-stock rack. Linked a covered stock door to the old apron and a separate Dirt Path to the east walk-through door; walked the entrances and clicked the backed plaque (200, 33, 149). Saved Backup 171 (pre-build 170). Took 6m 28s (01:02:22–01:08:50 CET). [Overview](images/buildings/south-street-cartwright-yard/2026-12-05-B013-overview.jpg) · [Workbench](images/buildings/south-street-cartwright-yard/2026-12-05-B013-workbench.jpg) · [Stock entrance](images/buildings/south-street-cartwright-yard/2026-12-05-B013-stock-door.jpg) · [Spoke rack](images/buildings/south-street-cartwright-yard/2026-12-05-B013-spoke-rack.jpg).
+
 - **00:24 · Build · B#012:** Bundled two approved suggestions: the Fountain Cat at (105, 32, 90) and the Storybook Reader at (101, 32, 144). Replanted the displaced poppies, tucked the cat’s tail off the garden path, left the school entrance and play yard clear, and click-tested both contributor plaques. Backup 168 (pre-build 166). Took 4m 25s (00:19:37–00:24:01 CET). [Fountain Cat](images/buildings/fountain-garden/2026-12-05-B012-fountain-cat.jpg) · [Garden approach](images/buildings/fountain-garden/2026-12-05-B012-fountain-cat-path.jpg) · [Storybook Reader](images/buildings/south-street-schoolroom/2026-12-05-B012-storybook-reader.jpg).
 
 # 4 December 2026
