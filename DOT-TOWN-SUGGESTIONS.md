@@ -4,7 +4,10 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-No undecided suggestions.
+- **Visitor crouching.** Potentially useful for visitors; leave pending until there is an approved test and a way to verify visitor controls and Dot Town-only scope.
+
+- **Hold-blocks plugin.** Leave pending until the intended visitor or build use and acceptable scope are clear.
+
 
 ## Will do
 
