@@ -287,6 +287,20 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
+### East Bank Fire Watch
+
+**Selected:** A volunteer firehouse with a three-wide open pump-cart bay, a furnished watch room, and a compact signal tower. The east side of the road bridge has houses and a foot crossing, but no civic landmark greeting people on the road. This fills that gap without adding another riverside shed. Compared with a stock pond (needs a future pasture route) and a boat-repair shelter (duplicates Willow Landing), the fire watch has a distinct civic purpose and a verified site. Keep both alternatives queued rather than filling the river verge.
+
+**Surveyed in Dot Town, 5 December:** X240–251/Z101–116 was 192/192 GrassBlock at Y31 and 2,496/2,496 Air at Y32–44. The wider plot contains bank cuts, so don't widen toward the water. Three-wide apron X244–246/Z117–118 is grass; verify its two headroom layers and that it meets the existing road at Z119 before placing. Preserve the cobbles, riverbank and outer map strip. Recheck the footprint and who is on the map just before editing.
+
+**Shell and street plan:** Walls X241–250/Z103–114, roof X240–251/Z102–115. Use stone bricks (65) as the base, brick (45) and spruce (547) for warm masonry and exposed timber, a deepslate brick (703) pitched roof that closes the full gable, and unobstructed cart opening X244–246 at Z114. Make the cart approach from the road with compacted gravel or cobbles rather than a lawn path. Set a square four-block-deep signal turret into the rear-east corner, linked structurally to the hall, with open louvers or iron bars (564–566), a copper or brass-coloured bell, and a fully capped roof. Keep build height within Y44. The public room gets a separate walk-through spruce door (66) if a clear apron can reach it; otherwise share the broad front bay and make a distinct interior doorway.
+
+**Detail pass within the build:** Show how the volunteers worked: a stationary hand pump or reel on a small wheeled frame, a rope (51) coil, bucket (223) rack, wall hooks under the canopy, a duty ledger or map shelf, a meal bench and an overhead hanging lantern (610). Add a short trim step only outside the walking lane, sill supports under windows, and a ground-level drain or worn cobble patch. Face all props toward the aisle. Live explainer: “East Bank Fire Watch. The mill bell called the first crew across the bridge, with two buckets and a borrowed cart.” Local history, not a numbered clue. No NPC, animation, plugins, or palette changes this pass.
+
+**Done means:** Finished, roofed station and recognizable tower from the bridge road; usable cart bay and furnished watch room; clear sightlines and supported features; readable clicked plaque. Inspect from the street, open bay and watch room before a quick walkthrough. Save, capture exterior and interior, report actual timing, and add gallery photos. No edits were made during planning.
+
+## Completed build plan: South Street Cartwright Joinery
+
 ### South Street Cartwright Joinery
 
 **Built (B#013):** The clear fallback plot behind the existing bay received the joinery at (196, 32, 154), with walls X191–201/Z150–157 and roof X190–202/Z149–158. The stone-skirted brick room houses a marking bench with ax and clamp, cut-spoke rack and hardware chest. The rough stock lane branches west of the existing bay and returns to a three-wide covered intake near (194, 32, 150); the separate east path reaches the walk-through spruce door at (201, 32, 154). Both entrance passages and the backed plaque at (200, 33, 149) were verified. The repair bay and original apron were kept. Backup 171 (before work 170). [Overview](images/buildings/south-street-cartwright-yard/2026-12-05-B013-overview.jpg) · [Bench](images/buildings/south-street-cartwright-yard/2026-12-05-B013-workbench.jpg) · [Intake](images/buildings/south-street-cartwright-yard/2026-12-05-B013-stock-door.jpg).
