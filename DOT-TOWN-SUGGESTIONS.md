@@ -13,7 +13,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-- **New numbered story trail.** The Blanket with No Name has four planned stops. Its dyehouse and first credited clue are live (B#027); two intermediate clues, the final warming room and the full walk-through remain open.
+- **New numbered story trail.** The Blanket with No Name has four planned stops. Its dyehouse and first credited clue are live (B#027); the final warming room and fourth clue are also live (B#028). The two intermediate clues and full walk-through remain open.
 
 - **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. First stretch completed on Far Bank Weaver’s Lane (R#024); survey other public paths before closing.
 
