@@ -301,6 +301,8 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ### East Road Post Office
 
+**Built (B#020):** Opened East Road Post Office at (245, 32, 132) south of the road bridge. The brick-and-birch hall has a lined deepslate roof, a red letter box, waiting bench, two low counters, a parcel pigeonhole wall and a clerk’s desk. Separate short cobble approaches reach the porch and covered parcel landing without changing the through road. Walked both entrances and clicked the backed ferryman history plaque at (249, 34, 126). Backup 210 (pre-build 208). [Road approach](images/buildings/east-road-post-office/2026-12-05-B020-approach.jpg) · [Sorting wall](images/buildings/east-road-post-office/2026-12-05-B020-sorting.jpg) · [Parcel landing](images/buildings/east-road-post-office/2026-12-05-B020-landing.jpg)
+
 **Status: ready for site survey, not built.** A public room for letters and parcels where the road bridge reaches the east bank. Build and furnish the place in one useful opening: a readable front porch, a public hall with a clearly separated sorting counter, and a short covered parcel landing with its own approach. This is not a second freight shed: letters, private pigeonholes and a letter slot are the visual story. No freight, NPC, plugin or numbered clue changes.
 
 **Choice:** The east bank has houses and a fire watch but no everyday public service; post helps connect those streets and supports later optional stories. A riverside boathouse still duplicates Willow Landing, and an enclosed bathhouse would sit too close to the purpose of the East Sluice Wash Yard. House-door suggestions remain an approved refinement, not a new build. The two pending plugin ideas do not determine construction.

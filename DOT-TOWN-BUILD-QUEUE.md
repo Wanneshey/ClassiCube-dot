@@ -59,7 +59,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 6. **Mill Road Cooperage · Built (B#017).** Works yard and cask-making workshop are live on the existing mill road. [Result](DOT-TOWN.md#mill-road-cooperage).
 7. **Mill Lane Stone Yard · Built (B#018).** Full cutting workshop and open sorting court, with a direct route from the mill road. [Result](DOT-TOWN.md#mill-lane-stone-yard).
 8. **West Town Plant Nursery · Built (B#019).** Furnished shop, a shade rack, planted beds and a loop on the west side. [Result](DOT-TOWN.md#west-town-plant-nursery).
-9. **East Road Post Office · Next build.** Survey the south side of the road bridge for a public letter hall and separate parcel landing. [Current brief](DOT-TOWN.md#east-road-post-office).
+9. **East Road Post Office · Built (B#020).** A public hall with a red letter box, sorting wall, and separate covered parcel landing. [Result](DOT-TOWN.md#east-road-post-office).
 
 - **Riverside bathhouse · Wait.** Revisit only with a use and location distinct from East Sluice Wash Yard.
 

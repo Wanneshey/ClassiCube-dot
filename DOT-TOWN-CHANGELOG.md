@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 5 December 2026
 
+- **09:17 · Build · B#020:** Opened East Road Post Office at (245, 32, 132) south of the road bridge. The brick-and-birch hall has a lined deepslate roof, a red letter box, waiting bench, two low counters, a parcel pigeonhole wall and a clerk’s desk. Separate short cobble approaches reach the porch and covered parcel landing without changing the through road. Walked both entrances and clicked the backed ferryman history plaque at (249, 34, 126). Backup 210 (pre-build 208). Took 7m 18s (09:10:37–09:17:55 CET). [Road approach](images/buildings/east-road-post-office/2026-12-05-B020-approach.jpg) · [Sorting wall](images/buildings/east-road-post-office/2026-12-05-B020-sorting.jpg) · [Parcel landing](images/buildings/east-road-post-office/2026-12-05-B020-landing.jpg)
+
 - **08:42 · N#012 · Refinement (NPC pass):** Added Otto on the grass beside West Town Plant Nursery (59, 32, 134). Verified both pauses and the return around the nursery beds, his original green shirt and straw hat, and the hedge-growing dialogue. Kept the visitor path and other residents unchanged. Backup 207. [Portrait](images/npcs/otto/2026-12-05-N012-otto-nursery.jpg).
 
 - **08:23 · Refinement · R#018:** Replaced the fixed-open pair at East Bank Cottage (179, 34, 148) with a single full-height Legacy Oak door. Verified that it looks closed and can be walked through both ways; left the existing sign, stone stoop, lamp and linen yard untouched. Backup 206 (pre-edit 205). Took 2m 52s (08:20:56–08:23:48 CET). [Front door](images/buildings/east-bank-cottage/2026-12-05-R018-legacy-oak-door.jpg).
