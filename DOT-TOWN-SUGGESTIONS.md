@@ -18,7 +18,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 
-2. **Closed-looking house doors.** Both Cinder Lane fronts now use verified walk-through oak doors (R#005). Other compatible fixed-open domestic doors remain to survey; keep deliberately open public entrances. Pale Gable and Willow Court followed in R#016; other compatible home entrances remain to survey.
+2. **Closed-looking house doors.** Both Cinder Lane fronts now use verified walk-through oak doors (R#005). Other compatible fixed-open domestic doors remain to survey; keep deliberately open public entrances. Pale Gable and Willow Court followed in R#016; other compatible home entrances remain to survey. River Window House and Laundry Court followed in R#017.
 
 
 ## Done
