@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 5 December 2026
 
+- **05:07 · Build · B#016:** Opened the South Fields Stock Pond and Common at (123, 31, 193). A two-wide dirt track from Orchard Rise leads through paired oak gateposts to a shallow still-water pond, irregular sand and gravel shelves, reeds and a low grassy rise. A spruce livestock shelter on mossy cobble footings has a stepped deepslate roof, a stone feeding ledge, hay and a hanging lantern. The gate at (117, 32, 184) was walked and the drovers’ plaque at (116, 33, 183) was click-tested. Most of the pasture remains open. Backup 187 (pre-build 185). Took 9m 37s (04:58:04–05:07:41 CET). [Overview](images/buildings/south-fields-stock-pond/2026-12-05-B016-overview.jpg) · [Gate and plaque](images/buildings/south-fields-stock-pond/2026-12-05-B016-gateway.jpg) · [Shoreline](images/buildings/south-fields-stock-pond/2026-12-05-B016-bank.jpg)
+
 - **04:22 · Refinement · R#014:** Added a matching sitting lantern on a mossy stone-brick plinth at the west bench (102, 32, 86), extended the flush stone footing toward the poppies, and planted three ferns along the bed edge. The basin, plaques and main paths were unchanged. Backup 184. Took 4m 15s (04:18:18–04:22:34 CET). [West bench](images/buildings/fountain-garden/2026-12-05-R014-west-bench.jpg)
 
 - **03:36 · N#008 · Refinement (NPC pass):** Added Daan beside the East Bank Fire Watch bucket rack at (247, 32, 105). Verified the original brass-and-russet workwear and configured dialogue. Existing doors, cart and other residents were not changed. Backup 183. [Portrait](images/npcs/daan/2026-12-05-N008-daan-fire-watch.jpg).
