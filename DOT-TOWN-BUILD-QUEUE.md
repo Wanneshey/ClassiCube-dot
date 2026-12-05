@@ -60,7 +60,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 7. **Mill Lane Stone Yard · Built (B#018).** Full cutting workshop and open sorting court, with a direct route from the mill road. [Result](DOT-TOWN.md#mill-lane-stone-yard).
 8. **West Town Plant Nursery · Built (B#019).** Furnished shop, a shade rack, planted beds and a loop on the west side. [Result](DOT-TOWN.md#west-town-plant-nursery).
 9. **East Road Post Office · Built (B#020).** A public hall with a red letter box, sorting wall, and separate covered parcel landing. [Result](DOT-TOWN.md#east-road-post-office).
-10. **Nursery Lane Terraces · Next build.** Survey a small lane beyond the nursery for two complete houses of different shapes and elevations. [Current brief](DOT-TOWN.md#nursery-lane-terraces).
+10. **Nursery Lane Terraces · Built (B#021).** A brick cottage and a raised pale cottage with finished interiors and a lane from the nursery. [Result](DOT-TOWN.md#nursery-lane-terraces).
 
 - **Riverside bathhouse · Wait.** Revisit only with a use and location distinct from East Sluice Wash Yard.
 
