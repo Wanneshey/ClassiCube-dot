@@ -2,9 +2,26 @@
 
 Search this page by block ID or name. Directional and upper/lower variants have their own IDs; use the exact ID when placing with commands.
 
-**Scope:** 720 assigned IDs in the Dot Town palette, plus Air (0). Reconstructed on 5 December 2026 (Belgian time) from a saved Dot Town world and the subsequent recorded palette edits, not a fresh live export. The four Blanket plaques later used IDs 621–624; 47 IDs remain free. This does not describe the server’s other maps.
+**Scope:** The block-by-block catalog below is for Dot Town. It lists 673 map-local custom definitions plus Air (0), reflecting the 6 December 2026 palette cleanup and the installation of spruce leaves and both tuff brick variants.
 
-This is a catalog, not a list of recommended materials. It includes legacy, decorative, and functional blocks still defined on the map. Prefer the vanilla wood colors for new builds; older dyed planks remain listed for existing work.
+This is a catalog, not a list of recommended materials. Use the vanilla wood colors for new builds.
+
+## Open block IDs by map
+
+Live server snapshot, 6 December 2026 (Belgian time). The table includes all six maps listed by the server, including test/archive maps for reference only.
+
+| Map | Map-local custom definitions | Open IDs for new blocks |
+| --- | ---: | ---: |
+| `dot-town` | 673 | **88** |
+| `main` | 733 | **34** |
+| `dot-town-east-dec5-test` | 728 | 39 |
+| `dot-town-resize-check` | 747 | 20 |
+| `dot-town-v3-catalog` | 744 | 23 |
+| `dot-town-v3-old` | 252 | 515 |
+
+Open IDs count only IDs 66–767. Air (0) and the standard ID range (1–65) are reserved for this tally. Dot Town has six IDs in the standard range with no custom override after the wool cleanup; those are not included in its 88 open IDs. No global custom definitions were active at the time of this check.
+
+Block IDs and texture tiles are separate limits. Dot Town has eight confirmed spare atlas tiles after the spruce and tuff additions; texture capacity on the other maps was not audited. Rotations can share the same texture tiles but each variant still takes a block ID.
 
 ## Quick picks
 
@@ -17,6 +34,7 @@ This is a catalog, not a list of recommended materials. It includes legacy, deco
 | Dark oak fence | Post 160, straight N–S 573 / E–W 574, corners 575–578 |
 | Trapdoors (closed / open N / E / S / W) | Oak 70 / 71 / 72 / 73 / 74; Spruce 127 / 128 / 129 / 130 / 193; Dark Oak 220 / 221 / 222 / 490 / 491 |
 | Deepslate | Cobbled 260, polished 259, bricks 703, lower/upper slabs 437/438 |
+| Spruce and tuff | Spruce Leaves 131; Tuff Bricks 132; Chiseled Tuff Bricks 133 |
 
 ## Categories
 
@@ -232,8 +250,6 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 416 | Sandstone Slab-U |
 | 44 | Smooth Stone Slab-D |
 | 400 | Smooth Stone Slab-U |
-| 649 | Sponge Slab-D |
-| 650 | Sponge Slab-U |
 | 156 | Stone Brick Slab-D |
 | 402 | Stone Brick Slab-U |
 
@@ -250,15 +266,11 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 695 | Birch Log-NS |
 | 696 | Birch Log-WE |
 | 548 | Birch Planks |
-| 477 | #Black Stained Planks |
-| 486 | #Blue Stained Planks |
-| 478 | #Brown Stained Planks |
 | 495 | Cherry Log-UD |
 | 496 | Cherry Log-NS |
 | 497 | Cherry Log-WE |
 | 555 | Cherry Planks |
 | 551 | Crimson Planks |
-| 484 | #Cyan Stained Planks |
 | 273 | Dark Oak Log-UD |
 | 355 | Dark Oak Log-NS |
 | 356 | Dark Oak Log-WE |
@@ -266,16 +278,10 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 252 | Dark Oak Wood-UD |
 | 369 | Dark Oak Wood-NS |
 | 370 | Dark Oak Wood-WE |
-| 476 | #Gray Stained Planks |
-| 483 | #Green Stained Planks |
 | 697 | Jungle Log-UD |
 | 698 | Jungle Log-NS |
 | 699 | Jungle Log-WE |
 | 549 | Jungle Planks |
-| 485 | #Light Blue Stained Planks |
-| 475 | #Light Gray Stained Planks |
-| 482 | #Lime Stained Planks |
-| 488 | #Magenta Stained Planks |
 | 492 | Mangrove Log-UD |
 | 493 | Mangrove Log-NS |
 | 494 | Mangrove Log-WE |
@@ -287,19 +293,15 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 251 | Oak Wood-UD |
 | 367 | Oak Wood-NS |
 | 368 | Oak Wood-WE |
-| 480 | #Orange Stained Planks |
 | 458 | Painting Planks |
 | 498 | Pale Oak Log-UD |
 | 499 | Pale Oak Log-NS |
 | 734 | Pale Oak Log-WE |
 | 556 | Pale Oak Planks |
-| 489 | #Pink Stained Planks |
 | 735 | Poplar Log-UD |
 | 736 | Poplar Log-NS |
 | 737 | Poplar Log-WE |
 | 68 | Poplar Planks |
-| 487 | #Purple Stained Planks |
-| 479 | #Red Stained Planks |
 | 691 | Spruce Log-UD |
 | 692 | Spruce Log-NS |
 | 693 | Spruce Log-WE |
@@ -317,8 +319,6 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 372 | Stripped Oak Wood-WE |
 | 445 | Stripped Oak Wood-UD |
 | 552 | Warped Planks |
-| 474 | White Stained Planks |
-| 481 | #Yellow Stained Planks |
 
 ## Carpets, fabrics and color blocks
 
@@ -359,7 +359,6 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 592 | Light Blue Concrete Powder |
 | 215 | Light Blue Terracotta |
 | 28 | Light Blue Wool |
-| 27 | Light Cyan Wool |
 | 385 | Light Gray Carpet |
 | 325 | Light Gray Concrete |
 | 582 | Light Gray Concrete Powder |
@@ -375,7 +374,6 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 595 | Magenta Concrete Powder |
 | 218 | Magenta Terracotta |
 | 32 | Magenta Wool |
-| 25 | Neon Green Wool |
 | 390 | Orange Carpet |
 | 330 | Orange Concrete |
 | 587 | Orange Concrete Powder |
@@ -396,11 +394,7 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 586 | Red Concrete Powder |
 | 209 | Red Terracotta |
 | 21 | Red Wool |
-| 33 | Rose Wool |
-| 26 | Spring Green Wool |
 | 468 | Terracotta |
-| 29 | Ultramarine Wool |
-| 30 | Violet Wool |
 | 384 | White Carpet |
 | 324 | White Concrete |
 | 581 | White Concrete Powder |
@@ -467,23 +461,7 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 505 | Mossy Stone Bricks |
 | 144 | Nether Bricks |
 | 49 | Obsidian |
-| 559 | #Off Redstone Dust |
-| 657 | #Off Redstone Dust Corner-SE |
-| 658 | #Off Redstone Dust Corner-SW |
-| 659 | #Off Redstone Dust Corner-NW |
-| 660 | #Off Redstone Dust Corner-NE |
-| 651 | #Off Redstone Dust Dot |
-| 653 | #Off Redstone Dust Line-WE |
-| 654 | #Off Redstone Dust Line-NS |
 | 471 | Off Redstone Repeater |
-| 560 | #On Redstone Dust |
-| 661 | #On Redstone Dust Corner-SE |
-| 662 | #On Redstone Dust Corner-SW |
-| 663 | #On Redstone Dust Corner-NW |
-| 664 | #On Redstone Dust Corner-NE |
-| 652 | #On Redstone Dust Dot |
-| 655 | #On Redstone Dust Line-WE |
-| 656 | #On Redstone Dust Line-NS |
 | 472 | On Redstone Repeater |
 | 259 | Polished Deepslate |
 | 604 | Prismarine |
@@ -503,6 +481,8 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 383 | Smooth Stone |
 | 1 | Stone |
 | 65 | Stone Bricks |
+| 132 | Tuff Bricks |
+| 133 | Chiseled Tuff Bricks |
 | 580 | Stone Pressure Plate |
 
 ## Metal, minerals and ores
@@ -606,6 +586,7 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 238 | Mushroom Stem |
 | 241 | Mycelium |
 | 18 | Oak Leaves |
+| 131 | Spruce Leaves |
 | 6 | Oak Sapling |
 | 294 | Peony |
 | 38 | Poppy |
@@ -729,11 +710,6 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 170 | Leather |
 | 69 | Leather Boots |
 | 224 | Milk Bucket |
-| 134 | Netherite Axe |
-| 200 | Netherite Hoe |
-| 133 | Netherite Pickaxe |
-| 132 | Netherite Shovel |
-| 131 | Netherite Sword |
 | 454 | Painting-N |
 | 455 | Painting-E |
 | 456 | Painting-S |
@@ -782,10 +758,6 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 743 | Dispenser-W |
 | 173 | Egg |
 | 203 | End Portal |
-| 230 | End Portal Frame-S |
-| 738 | End Portal Frame-E |
-| 739 | End Portal Frame-N |
-| 740 | End Portal Frame-W |
 | 175 | Ender Pearl |
 | 245 | Feather |
 | 54 | Fire |
@@ -801,7 +773,6 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 267 | Lava Spawner (Indev-Infdev) |
 | 62 | Magma Block |
 | 190 | Missing Block |
-| 686 | Missing Item |
 | 243 | Monster Spawner |
 | 201 | Nether Portal-NS |
 | 202 | Nether Portal-WE |
@@ -830,6 +801,6 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 
 ## Maintenance
 
-After a palette change, update the affected IDs and the snapshot note together. If a newer ClassicWorld export is available, use its block definitions as the baseline. Do not copy atlas tile numbers into the ID column: block IDs and texture indices are separate.
+After a palette change, update the affected IDs and capacity snapshot together. If a newer ClassicWorld export is available, use its block definitions as the baseline. Do not copy atlas tile numbers into the ID column: block IDs and texture indices are separate.
 
 [Back to the Dot Town notebook](DOT-TOWN.md)
