@@ -4,6 +4,8 @@
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
 
+**Next build: Fountain Garden Christmas tree · Ready.** Seasonal spruce on the surveyed lawn behind the fountain. Preserve the paths, beds, fence, and stone cat. Spruce Leaves (131) are verified; the design uses red and white wool and warm lanterns. Use the existing benches and record a reversible placement list. [Build brief](DOT-TOWN.md#next-build-plan).
+
 **West Rise Town Hall and Square · Completed (B#022–B#024).** Public hall, graded approach, furnished council chamber, civic belfry, north square and archive garden are open. [Civic project and photos](DOT-TOWN.md#west-rise-town-hall-and-square).
 
 1. **East Sluice Wash Yard · Built.** The shelter, tubs, drying rail and plaque are live. Leave the towpath open; a second yard or washer NPC can wait.
