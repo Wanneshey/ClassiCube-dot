@@ -11,6 +11,10 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
+- **New numbered story trail.** Connect newer buildings through a coherent story, using a purpose-built stop only if needed. No site or run assigned.
+
+- **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. No site or run assigned.
+
 
 
 
