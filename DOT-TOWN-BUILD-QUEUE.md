@@ -58,7 +58,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
 6. **Mill Road Cooperage · Built (B#017).** Works yard and cask-making workshop are live on the existing mill road. [Result](DOT-TOWN.md#mill-road-cooperage).
 7. **Mill Lane Stone Yard · Built (B#018).** Full cutting workshop and open sorting court, with a direct route from the mill road. [Result](DOT-TOWN.md#mill-lane-stone-yard).
-8. **West Town Plant Nursery · Next build.** Survey a west-side site for a furnished open-front plant shop, low terraces and a complete pedestrian loop. [Current brief](DOT-TOWN.md#west-town-plant-nursery).
+8. **West Town Plant Nursery · Built (B#019).** Furnished shop, a shade rack, planted beds and a loop on the west side. [Result](DOT-TOWN.md#west-town-plant-nursery).
 
 **Queued refinements and small additions** (not assigned to a specific slot):
 1. **Closed-looking doors for homes · Cinder Lane pilot complete (R#005).** Both Cinder Lane front doors are now Legacy Oak 601 and walk tested. Survey any remaining fixed-open home entrances before swapping; leave distinct public and intentional openings alone.

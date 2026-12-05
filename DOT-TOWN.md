@@ -299,6 +299,8 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ### West Town Plant Nursery
 
+**Built (B#019):** Opened West Town Plant Nursery at (58, 32, 128). A two-wide dirt spur meets the cobbled street south of the Village Print Room. The brick-and-spruce shop has a lined deepslate roof, glazed windows, a low dark-oak counter, a seed shelf, and an east-facing tool chest. Behind it are a shaded seedling rack, a tilled ground-level bed and a raised stone stock bed on a walkable loop. Walked both openings, checked the front and ceiling seams, and clicked the backed flood-history sign (62, 33, 130). Backup 204 (pre-build 203). [Road approach](images/buildings/west-town-plant-nursery/2026-12-05-B019-approach.jpg) · [Seed shop](images/buildings/west-town-plant-nursery/2026-12-05-B019-shop.jpg) · [Terraces](images/buildings/west-town-plant-nursery/2026-12-05-B019-terraces.jpg)
+
 **Status: ready for site survey, not built.** A working outdoor nursery where ordinary residents buy replacement plants for gardens, window boxes and flood-damaged hedges. Build the low roofed shop, two visibly different growing terraces and the walk between them together. Not another glasshouse, orchard or park. No new NPC or numbered clue in this phase.
 
 **Why this comes next:** The nursery gives the west end a destination after two builds on Mill Lane, and it adds terrain rather than another level box. A boat repair shelter would duplicate the oar shed, and a second market would compete with the Bridge Market Hall. The approved house-door survey is useful but stays in refinement; no other community proposal is both approved and unfinished. Do not assign suggestion credit to this original plan.
