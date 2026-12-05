@@ -51,6 +51,9 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 **Upcoming ideas, ranked** (sites tentative):
 
+- **Far Bank Dyehouse · Ready.** First build for The Blanket with No Name: surveyed workspace with a separate drying yard and handcart lane. [Story plan and first build](DOT-TOWN.md#far-bank-dyehouse--the-blanket-with-no-name-stage-1).
+- **River-End Warming Room · Surveyed, wait for Dyehouse.** Final story stop south of Rise House, with furnished public bench room; choose and walk the connecting lane before clue placement.
+
 - **Far Bank Weaver’s Lane · Built (B#026).** Both furnished homes, the ferry footpath and bench green are open. [Build and photos](DOT-TOWN.md#far-bank-weavers-lane).
 
 - **Bridgehead Lantern Inn · Built (B#025).** Completed west bridgehead inn with stocked common room, two guest alcoves and separate cart pull-in. [Build and photos](DOT-TOWN.md#bridgehead-lantern-inn).
