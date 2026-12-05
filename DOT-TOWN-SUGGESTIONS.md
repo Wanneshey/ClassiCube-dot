@@ -11,6 +11,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
+- **Lower playground swing seats** (accepted). Fit upper slabs one block below the original seats; check the hangers reach, clearance stays safe and both lower seats read properly from the school path.
+
 - **Authentic artwork for the west mine-face display** (accepted in part). Replace the generic red props with recognizable in-game TNT artwork only if it can be verified inert. Keep the existing inspection tag and clear approach; no live TNT or changes to world physics.
 
 - **Another watermill-scale project** (accepted). Choose a distinct multi-plot project with the same attention to site, exterior and furnished interiors. Split it into complete, useful milestones if needed; finish all phases before marking done.
