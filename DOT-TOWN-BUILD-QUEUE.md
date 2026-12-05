@@ -57,7 +57,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 4. **South Fields Stock Pond and Common · Built (B#016).** Shallow stock pond, orchard-side field track and furnished livestock shelter with broad grass margins. [Result](DOT-TOWN.md#south-fields-stock-pond-and-common).
 5. **Riverbank boat-repair shelter · Wait.** Would duplicate Willow Landing’s oar shed unless there is a separate use and landing site.
 6. **Mill Road Cooperage · Built (B#017).** Works yard and cask-making workshop are live on the existing mill road. [Result](DOT-TOWN.md#mill-road-cooperage).
-7. **Mill Lane Stone Yard · Next build.** Survey west of Mill Lane for a split-level mason’s court and an enclosed cutting workshop; keep the common open. [Current brief](DOT-TOWN.md#mill-lane-stone-yard).
+7. **Mill Lane Stone Yard · Built (B#018).** Full cutting workshop and open sorting court, with a direct route from the mill road. [Result](DOT-TOWN.md#mill-lane-stone-yard).
 8. **West Town Plant Nursery · Develop.** Compare an ordinary greenhouse and outdoor bed terraces well away from the established orchard and school. Leave room for grass and a destination-led pedestrian route.
 
 **Queued refinements and small additions** (not assigned to a specific slot):
