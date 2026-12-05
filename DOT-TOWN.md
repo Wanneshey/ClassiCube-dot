@@ -22,6 +22,8 @@ Use vanilla wood going forward; the existing dyed planks are preserved for old b
 
 The live map is 256 × 64 × 256. The original town coordinates did not move. On **main**, left-click the white tile between the wooden posts at spawn to visit Dot Town.
 
+- **Far Bank Dyehouse** (246, 33, 95): Follow the path from the east road end past the fire watch. Click the history plaque beside the south step or the Blanket 1/4 sign under the indoor cloth rack. North half-step exits into the drying yard. [Dyehouse exterior](images/buildings/far-bank-dyehouse/2026-12-05-B027-entry.jpg) · [Vat and first story sign](images/buildings/far-bank-dyehouse/2026-12-05-B027-vat-and-cloth.jpg) · [North drying yard](images/buildings/far-bank-dyehouse/2026-12-05-B027-drying-yard.jpg)
+
 - **Far Bank Weaver’s Lane** (240, 32, 219): Just south of the ferry cottage, a window loom and a raised brick hearth face a shared foot lane and bench green. Both homes are open and have clickable history plaques beside their doors. The [bench green and gentler path bends](images/buildings/far-bank-weavers-lane/2026-12-05-R024-green.jpg) mark the rest stop; click the lantern post plaque (240, 33, 217). [Lane and shared green](images/buildings/far-bank-weavers-lane/2026-12-05-B026-lane.jpg) · [Window loom](images/buildings/far-bank-weavers-lane/2026-12-05-B026-loom-interior.jpg) · [Rise House hearth](images/buildings/far-bank-weavers-lane/2026-12-05-B026-rise-interior.jpg)
 
 - **Bridgehead Lantern Inn** (211, 32, 129): Off the cobbled road on the west bridgehead. A hitch rail and hay mark the separate cart pull-in. The supper bench, lit range and two guest rooms are open; click the eye-height ferry history plaque (212, 33, 128). [Road and cart apron](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-exterior.jpg) · [Lit range](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-kitchen.jpg) · [Guest room](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-guest-room.jpg)
@@ -313,9 +315,15 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
+_No unbuilt brief selected yet._
+
+## In progress: The Blanket with No Name
+
 ### Far Bank Dyehouse · The Blanket with No Name, stage 1
 
-**Ready for construction, not yet live.** A compact linen dyehouse and north drying yard just north of East Bank Fire Watch. This is the first of two new buildings for a separate, four-stop story, **The Blanket with No Name**. The dyehouse will make sense as a workplace long before the whole story opens.
+**Built (B#027):** Opened Far Bank Dyehouse at (246, 33, 95), north of the fire watch. Its raised frame has deepslate roof tiles, covered chimney, indigo lintels and two stone half-step thresholds. A graded foot lane branches off South Street at (250, 31, 120) without changing the existing road. Inside are a static indigo vat, squeeze press, cloth receiving table and two-colour drying rack; the outdoor rack stands on grounded stone posts. The public history plaque (248, 33, 96) and credited Blanket 1/4 (248, 34, 92) were click-tested, and both entrances were walked. The other three stops are not live yet. Backup 249 (pre-build 248). [Dyehouse exterior](images/buildings/far-bank-dyehouse/2026-12-05-B027-entry.jpg) · [Vat and first story sign](images/buildings/far-bank-dyehouse/2026-12-05-B027-vat-and-cloth.jpg) · [North drying yard](images/buildings/far-bank-dyehouse/2026-12-05-B027-drying-yard.jpg)
+
+**Stage 1 design record:** A compact linen dyehouse and north drying yard just north of East Bank Fire Watch. This is the first of two new buildings for a separate, four-stop story, **The Blanket with No Name**. The dyehouse will make sense as a workplace long before the whole story opens.
 
 **Why this story first.** A missing survey benchmark could have linked the stone yard and Town Hall but is too close to the existing waterline and civic history. A misrouted crate would use the post office, but repeats the Green Comet’s misdelivery and the freight routine. The blanket starts with a physically visible puzzle, uses a home as well as a workplace, and ends with a real addition to the town rather than a second guessing game.
 
