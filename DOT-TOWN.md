@@ -78,6 +78,8 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 
 # People
 
+- **Daan, East Bank fire watch volunteer** (247, 32, 105): Stays by the bucket rack behind the watch bench, clear of the cart bay and visitor entrance. He wears a hand-drawn brass cap and russet tunic with a brass badge. Click dialogue: “One ring sends us to the bridge. Two means fetch the cart. We hang the buckets full before supper.” No numbered clue. [Portrait](images/npcs/daan/2026-12-05-N008-daan-fire-watch.jpg).
+
 - **Koen, South Street cartwright** (192, 32, 151): Stands beside the cut-stock rack in the joinery, clear of the two entrances. He wears a hand-drawn checked work cap, indigo shirt and tan leather apron with a measuring rule. Click dialogue: “I sort the straightest stock first. A spoke cut across the grain won’t last a winter on South Street.” He stays at the rack and has no numbered clue. [Portrait](images/npcs/koen/2026-12-05-N007-koen-cartwright-joinery.jpg).
 
 - **Lode, South Bank mine timber keeper** (157, 25, 232): Stands beside the spare spruce braces in the north timber store, off the carrying lane. His original workwear has an ochre cap lamp, grey shirt and leather straps. Click dialogue: “Tap the braces before taking a pick. If the timber sounds dull, tell me before you go any farther.” This is a stationary resident, not a numbered clue. [Portrait](images/npcs/lode/2026-12-04-N005-lode-south-bank-mine.jpg).
