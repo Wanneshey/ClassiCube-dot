@@ -51,6 +51,8 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 **Upcoming ideas, ranked** (sites tentative):
 
+- **Lower East River Boatworks · Next, surveyed.** A dry-bank workshop, repair cradle and visitor approach south of the watermill. No river or map expansion work in this phase. [Build brief](DOT-TOWN.md#lower-east-river-boatworks--dry-yard-phase).
+
 - **Far Bank Dyehouse · Open (B#027).** Working rooms, drying rack and Blanket 1/4 are live. The remaining three numbered stops are open (B#028 and R#026). [Story plan and photos](DOT-TOWN.md#far-bank-dyehouse--the-blanket-with-no-name-stage-1).
 - **River-End Warming Room · Open (B#028).** Public hearth, seats, porch and Blanket 4/4 are live. All four accessible story stops are now open (R#026). [Room and clue plan](DOT-TOWN.md#river-end-warming-room--the-blanket-with-no-name-stage-2).
 
