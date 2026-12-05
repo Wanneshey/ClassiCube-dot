@@ -316,7 +316,31 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
-_No unbuilt brief selected yet._
+### River-End Warming Room · The Blanket with No Name, stage 2
+
+**Ready to build after a fresh site check.** A public room where a muddy visitor can leave their boots, warm up, and sit beside someone they do not know. It finishes a story that already has an opening and a walking route. Comparison: the dyehouse cart-road idea deserves its own alignment and expansion survey, not a road squeezed against the river; another cottage would add housing but leave the current story unfinished. Keep both in reserve instead of extending the trail past its ending.
+
+**Siting and approach.** Last measured candidate: X239–252, Z237–249, all grass at Y31 and clear Y32–45. Recheck the footprint and every connecting cell before edits. Put the **12×9 shell at X240–251, Z240–248**, with a north doorway at X245–246, Z240 and an eave maximum of X239–252/Z239–249. Allow X243–248, Z237–239 for a little dry landing, not a road. Approach south from the Rise House lane near its existing end; measure Z232–239, keeping off the private garden and preserving any slope. Step with one lower stone-brick slab or an even stone threshold if needed. If a plant or private path occupies the approach, bend around it over verified dry ground. If a whole plot is newly occupied, keep sign 4 unplaced and survey a nearby southern site; do not change another build or make the river narrower.
+
+**What to build.**
+1. **From the lane:** sturdy dark base, warm pale infill, a brick gable stack and deeper eave over the door. Add boots beside a supported scraper or rack, an amber lamp under its beam and a low sheltered bench with solid legs; leave both doorway cells clear and give the north-facing approach an unambiguous end. This is a public room, so an open doorway is deliberate; no house door required. Use actual vanilla finishes, not coloured planks.
+2. **Inside:** finish the floor joists and wall openings before furnishing. Put the heat source in an east or southeast brick recess with a clearly inward-facing opening, a noncombustible stone apron, and a raised log basket next to it. Keep a two-wide aisle from entry to the wide south window. Put supported bench seats on two sides of the room: one short undraped seat by the heat, one long seat facing the blue-and-white cloth panel. Add a low tea shelf or spruced tray and a tight pile of fuel; all lanterns, rails, fabric, seats, and tools must visibly meet their supports. Leave some blank wall to draw attention to the cloth.
+3. **Final discovery:** attach a small patchwork panel with 5–7 clearly joined wool squares; an indigo band is visible from the sign, and one white square stays plain. Mount Blanket sign 4 (ID 624) against the east backing of the panel at eye height (Y34 if floor surface Y32; recheck visitor view), separate from the public history sign by the door. Preserve the hint at the dyehouse and all NPC routes and dialogue.
+
+**Exact clue text and proposed locations** (spoilers). Only use air cells beside a solid backing for new signs; East is +X. If geometry needs another mount, reuse the existing number's atlas tile with the correct wall sign orientation in a separate calibrated definition. Do not copy another storyline's sign. Site 4 can open as a place before the trail is announced as complete.
+
+| Number | Site | Text |
+| --- | --- | --- |
+| 1 | Dyehouse (248, 34, 92), already installed as ID 621 | Blanket 1/4 The dyehouse set aside one indigo strip with no address. The East Road Post Office kept the record. Preserve its existing final credit. |
+| 2 | East Road Post Office, public side of window or writing desk, backed to the east and at eye height; verify an open cell clear of Ada | Blanket 2/4 The clerk left one line blank on purpose. Not everyone who needed the cloth had an address. The unmatched strips went to the low cottage on Weaver's Lane. |
+| 3 | Low Weaver's Cottage, eye-height on the visitor side of the loom or cloth sample, clear of Veerle and original plaque | Blanket 3/4 Veerle stitched the scraps from both banks together, without a family crest. Follow the lane past Rise House. The new warming room has the finished blanket. |
+| 4 | New warming room, beside the low cloth display, even with its backing | Blanket 4/4 The indigo strip joins both banks. There is no name because the blanket belongs to whoever needs the bench. One white square was left for the next person. |
+
+**Palette to use (verified IDs):** Polished Deepslate **259** for the plinth and hearth edging; Brick **45** for chimney and fire surround; Light Gray Terracotta **205** for lit infill; Spruce Log **691/693** for upright frame and east-west roof ties; Spruce Trapdoor Closed **127** as the tea tray or rack and not as an unsupported bench; Glass Pane-WE **562** for the broad south window (verify joins); Oak Slab-U **403** for sitting surfaces over real posts; Hanging Lantern **610** under a beam. Cloth artwork uses White Wool 36 and Blue Wool 58; use the existing indigo/cream sign textures, not new tiles.
+
+**Hold point and verification.** Save a pre-change backup. Put together the full shell, interior and pedestrian arrival before calling the pass a build. Inspect both eave ends, chimney seam, bracket and bench supports at eye level; walk the lane in both directions. Save and photograph the north arrival and the warm room from the door. If time permits, survey and install signs 2 and 3 in that order; if not, reserve them for a focused refinement. Do not mark the accepted Blanket trail suggestion Done until all four clickable signs, the route and the final reveal are verified together.
+
+**Road proposal still pending (separate).** Existing usable dyehouse approach is a pedestrian/handcart path along the east side. Survey a three-wide cart alignment east of the fire watch from the existing South Street terminal, with a turning pocket and room to keep the current walking line; the last check only verified two clear columns by the boundary. Do not expand the live world, copy another map, or take out the walking link in this build. If the third column or turning area cannot fit, prepare an eastward expansion option separately, keeping coordinates, NPC routes, and both river mouths intact.
 
 ## In progress: The Blanket with No Name
 

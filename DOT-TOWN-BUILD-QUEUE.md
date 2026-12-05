@@ -52,7 +52,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 **Upcoming ideas, ranked** (sites tentative):
 
 - **Far Bank Dyehouse · Open (B#027).** Working rooms, drying rack and Blanket 1/4 are live. The final room and intermediate signs are still planned. [Story plan and photos](DOT-TOWN.md#far-bank-dyehouse--the-blanket-with-no-name-stage-1).
-- **River-End Warming Room · Surveyed, wait for Dyehouse.** Final story stop south of Rise House, with furnished public bench room; choose and walk the connecting lane before clue placement.
+- **River-End Warming Room · Next, surveyed.** A complete public room with hearth, window bench and sheltered entry south of Rise House. Check the narrow pedestrian approach and install the final Blanket sign. The dyehouse cart-road idea is separate and pending. [Build brief](DOT-TOWN.md#river-end-warming-room--the-blanket-with-no-name-stage-2).
 
 - **Far Bank Weaver’s Lane · Built (B#026).** Both furnished homes, the ferry footpath and bench green are open. [Build and photos](DOT-TOWN.md#far-bank-weavers-lane).
 
