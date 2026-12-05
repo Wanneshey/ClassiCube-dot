@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 5 December 2026
 
+- **02:33 · N#007 · Refinement (NPC pass):** Added Koen at the South Street Cartwright Joinery (192, 32, 151), beside the stock rack and off the doorway lines. Verified his hand-drawn workwear and configured dialogue. No movements, other NPCs or freight changed. Backup 178. [Portrait](images/npcs/koen/2026-12-05-N007-koen-cartwright-joinery.jpg).
+
 - **02:26 · Refinement · R#012:** Added two oak-trapdoor-hooded hanging lanterns on iron-bar posts at (142, 34, 86) and (151, 34, 93), on the boardwalk approaches. The North Meadow and existing lights were left alone. The east stone foot carries the credited sign at (152, 32, 94), which was click-tested. Backup 177. Took 1m 43s (02:24:43–02:26:26 CET). [West](images/buildings/lenswood-park/2026-12-05-R012-west.jpg) · [East](images/buildings/lenswood-park/2026-12-05-R012-east.jpg)
 
 - **02:10 · Build · B#014:** South of the school at (90, 32, 154), a Dirt Path joins a 15×13 yard with a low red slide, two spruce seats hung on ropes, a timber balance beam with step-ups, and a lantern-lit bench. The original hopscotch yard and caretaker loop were left intact. The plaque at (84, 33, 152) was click-tested; Backup 176. Took 4m 32s (02:06:02–02:10:34 CET). [Overview](images/buildings/south-street-school-playground/2026-12-05-B014-overview.jpg) · [Swings](images/buildings/south-street-school-playground/2026-12-05-B014-swings.jpg) · [Slide and beam](images/buildings/south-street-school-playground/2026-12-05-B014-slide.jpg)
