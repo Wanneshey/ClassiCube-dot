@@ -17,8 +17,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-- **New numbered story trail.** The Blanket with No Name has four planned stops. Its dyehouse and first credited clue are live (B#027); the final warming room and fourth clue are also live (B#028). The two intermediate clues and full walk-through remain open.
-
 - **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. First stretch completed on Far Bank Weaver’s Lane (R#024); survey other public paths before closing.
 
 
@@ -36,6 +34,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **New numbered story trail (R#026).** The Blanket with No Name is complete: Far Bank Dyehouse, East Road Post Office, Weaver’s Cottage and River-End Warming Room. All four numbered plaques are live and their visitor triggers verified.
 
 - **A watermill-scale project · B#022–B#024.** West Rise Town Hall opened in three phases: the public hall, the council wing and belfry, then the square and archive garden. Both grounds were walked, the new plaque was click-tested, and the original credited hall plaque remains. [Project and photos](DOT-TOWN.md#west-rise-town-hall-and-square).
 
