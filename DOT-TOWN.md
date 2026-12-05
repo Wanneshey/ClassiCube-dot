@@ -309,7 +309,21 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
-_No unbuilt brief selected yet._
+### Far Bank Weaver’s Lane
+
+**Ready.** Two ordinary homes with a shared grass green on the strip south of Far Bank Ferry Cottage. This is a residential lane, not another public workshop or cart road. The low house has one modest loom by its window; the second sits one block higher in a grass rise, with a different roofline and a well-used kitchen. A small public history sign can explain why a pair of houses grew along the ferryman’s old walking route. No new quest needed.
+
+**Surveyed in game, 14:50 Belgian-time planning run:** Plot A X239–250/Z207–217 (all 132 ground cells grass at Y31); Plot B X242–251/Z222–232 (all 110 grass). X239–251/Y32–43/Z207–232 is entirely air. The approach strip X236–238/Z200–228 is continuous grass at Y31 and clear at Y32–34. The ferry cottage ends around Z199; before replacing any turf at the tie-in, inspect the existing spur near the cottage's west shoulder. Leave the old path, plaque, both water edges and the opposite mill shore undisturbed. Keep eaves at X252 or west, and keep the green between the houses as open grass, not a row of props.
+
+| Element | Plan |
+|---|---|
+| Low weaver’s home | A roughly 10×9 stone-footed spruce house within Plot A, west-facing, offset door and supported low bench. Divide the ground floor with an actual bed, a rug and a window loom built as a supported wood frame with visible yarn, rather than a shop counter. Add a table with legs and a west reading window; put the hanging lantern under a beam. |
+| Raised brick home | A squat brick house within Plot B on one block of new grass and masonry skirt, reached by an inset step or graded verge rather than a floating doorstep. Pale lintels, an asymmetrical chimney, a correctly oriented stove, a real bed and a shelf/painting make it look occupied. |
+| Shared lane | Narrow dirt path along the west approach, two short spurs at the doors, one shaded seat. Keep a grass interval between the plots, visually distinct roof heights and some empty river margin. Place any click plaque at eye level from its actual approach, supported on a solid face. |
+
+**Start palette:** spruce planks 547, brick 45, stone bricks 65, cut sandstone 507, dirt path 514, legacy spruce door 66 or oak 601, sitting/hanging lanterns 609/610 and orientation-matched paintings 454–457. Check direction of bed halves and stove from the visitor aisle. Leave at least two unoccupied blocks between buildings, with paths that actually end at a door or rest point. Review both gables, sign face, tabletop legs, lantern mounts and entrance rises from eye height before a short walk-through and photographs. Build both houses if ready, or publish a complete furnished first home and lane as a substantial first stage with the second house explicitly queued; do not report an empty shell as complete.
+
+**Alternatives deferred:** a market annex would crowd the existing hall, and a lumber yard would duplicate the joinery and consume the far-bank open space with a cart approach. Neither depends on or displaces a pending visitor suggestion.
 
 ## Completed build plan: Bridgehead Lantern Inn
 
