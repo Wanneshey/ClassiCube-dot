@@ -57,7 +57,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 **Queued refinements and small additions** (not assigned to a specific slot):
 1. **Closed-looking doors for homes · Cinder Lane pilot complete (R#005).** Both Cinder Lane front doors are now Legacy Oak 601 and walk tested. Survey any remaining fixed-open home entrances before swapping; leave distinct public and intentional openings alone.
-2. **Fountain Cat · Built (B#012).** A small garden landmark with a credited plaque.
+2. **Fountain Cat · Refined (R#011).** Rebuilt in gray stone across the road north of the garden, with its credited plaque and a restored flowerbed at the old site.
 3. **Storybook Reader · Built (B#012).** A red-haired reader off the school play yard and caretaker route.
 
 - **Lenswood Park replacement · Complete (B#004–B#009).** North Meadow, Mira’s connected east walk, East Bank Green, narrow boardwalk, planted shores and the lower West Hill lookout and garden loop are live. Historic signs and the through cobble road were preserved. Keep remaining open park ground rather than adding another hardscape pass. [West Hill and Lookout](DOT-TOWN.md#west-hill-and-lookout--built-b009).

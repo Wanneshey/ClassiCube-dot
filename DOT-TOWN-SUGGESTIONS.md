@@ -15,9 +15,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 - **School playground.** Survey a separate patch near the school for a colorful slide, swings and balance feature. Preserve hopscotch, the school doorway and caretaker route. Try existing hanger blocks before adding a chain definition.
 
-- **Fountain Cat · Stone finish.** Refinish the B#012 terracotta statue in gray stone in a refinement pass. Try medium-gray stone for the body, light smooth stone for the muzzle and dark deepslate for the eyes. Keep the existing silhouette, poppies, open path and credited plaque. Check the face and contrast at street level before keeping the new finish.
 
-- **Fountain Cat · More room.** In the same refinement as the stone finish, survey a more open town-centre spot near the garden, with room to see the statue from several sides. Keep the existing paths and flowerbeds intact, and carry over its credited plaque. Do not remove the earlier statue until the new footprint is verified.
 
 - **Mining prop at South Bank.** A small inert crate display beside the winch supplies fits as set dressing. Check there is room off the carrying lane before placing it; no active TNT or physics changes. Not yet built.
 
@@ -28,7 +26,9 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Done
 
-- **Fountain Cat · B#012.** Low terracotta landmark with a sandstone muzzle, near the garden entrance at (105, 32, 90). Existing path is clear.
+- **Fountain Cat stone finish and open site · R#011.** The cat was rebuilt in stone at (118, 32, 66) north of Fountain Garden. Its credited plaque was moved intact, and the original flowerbed was restored.
+
+- **Fountain Cat · B#012.** The original terracotta statue was built by the fountain, then replaced by the stone version in R#011.
 
 - **Storybook Reader · B#012.** Red-haired reader beside the South Street Schoolroom, off the play yard and caretaker route; click the credited plaque at (100, 32, 143).
 
