@@ -297,6 +297,28 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
+### West Town Plant Nursery
+
+**Status: ready for site survey, not built.** A working outdoor nursery where ordinary residents buy replacement plants for gardens, window boxes and flood-damaged hedges. Build the low roofed shop, two visibly different growing terraces and the walk between them together. Not another glasshouse, orchard or park. No new NPC or numbered clue in this phase.
+
+**Why this comes next:** The nursery gives the west end a destination after two builds on Mill Lane, and it adds terrain rather than another level box. A boat repair shelter would duplicate the oar shed, and a second market would compete with the Bridge Market Hall. The approved house-door survey is useful but stays in refinement; no other community proposal is both approved and unfinished. Do not assign suggestion credit to this original plan.
+
+**Site to survey:** Try X44–58/Z125–140 west of the existing railway street and south of the Village Print Room. This is a candidate envelope, not a confirmed empty plot. Inventory ground elevation and all blocks, signs and routes; trace an existing cobble edge before placing any spur. Keep at least two unbuilt cells between the outer wall/terraces and neighboring structures or routes. Use the east end of the plot for access if it can meet an existing street or pedestrian connector at grade; don't run a long isolated new road. If occupied or poorly linked, survey a similar-sized patch X41–55/Z99–114 west of Railway Lending Room and the Print Room with the same constraints. If neither works, move the entire brief to a verified site or defer; do not cannibalize a route or building.
+
+**Plot arrangement (relative to east entrance):** Set the front shop at the low east side, about 8×6 blocks plus its fully capped roof. Make a low brick and spruce frontage, a three-block-wide fully framed opening, a glazed side window, and an eave with a single warm hanging lantern. Carry a two-wide dirt path through the plot with a return via the grass edge rather than a dead end. On the west side, raise the rear bed one block (two only if the terrain calls for it); use a short uneven stone-brick retaining edge and a one-block-wide planted shoulder, not a straight new cliff or wall across the verge. Keep a grass pocket at the south bend and enough turn space at the shade rack.
+
+**Shop detail:** put a grounded sorting counter by the main opening with a shelf recess beneath it and two dry empty boxes, a tool chest beneath the back window, a small wall shelf holding seed stock, and a backed sign near eye level; keep the passage and door sightline clear. One side displays shade plants under an open slatted rack; leave the opposite side low so the planted terrace reads outside. Check every roof eave for half-block gaps and every prop for a solid support.
+
+**Beds detail:** make one low bed with paired rows of tilled soil and one rear stock bed with staggered starts and deliberate gaps, not continuous rows of identical flowers. Cap a rectangular soil tray with spruce trapdoors against actual backing where the appearance works; use plain boards if the trapdoors show the wrong face. Put a small tamped turn-in beside the rear rack and one taller seedling against the low bank without blocking the views. Keep the plot open outside the cultivated strips.
+
+**Palette to use (categorized live catalog):** 45 Bricks for low shop walls; 547 Spruce Planks for bench and fascia; 692 Spruce Log N–S and 693 E–W for correctly turned framing; 562 Glass Pane W–E for the street window if it aligns with the wall (561 for N–S); 127 closed Spruce Trapdoor for a low tray edge; 407 Farmland beneath starts and 242 Coarse Dirt in the adjacent worked patch. Route with 514 Dirt Path, use 610 hanging lantern (609 only on a solid surface).
+
+**Explainer:** Use an ordinary wall-backed clickable sign at the approach, not a trail marker: “West Town Plant Nursery. When the river took the garden hedges, the town raised the young replacements here one row at a time.” Set and click-test the sign from the actual route before saving. No player builds or established history signs move.
+
+**Visual finish:** Inspect from the street first, then inside with the counter and rear wall in view, then low outside the higher bed. Check the roof seams, contact points, pane orientation, and whether the two levels read. Walk the connecting path and confirm the approach is clear. Save, capture exterior/interior/terrace views, and use the scheduled Discord and GitHub reporting with actual duration.
+
+## Completed build plan: Mill Lane Stone Yard
+
 ### Mill Lane Stone Yard
 
 **Built (B#018):** Opened Mill Lane Stone Yard at (158, 32, 208), on a surveyed substitute plot south of the cottages. A three-wide cobble spur joins the mill road to a framed bay. The brick workshop has a capped deepslate roof, a window-lit cutting bench with an iron gauge, a rack of worked samples and a tool chest. In the sorting court, two grounded stone stacks flank the clear cart lane; a low grass rise and retaining stones sit behind the shop. Walked in from the road and click-tested the oak floodgate-history plaque at (163, 34, 210). Backup 198 (pre-build 197). [Road approach](images/buildings/mill-lane-stone-yard/2026-12-05-B018-approach.jpg) · [Cutting bench](images/buildings/mill-lane-stone-yard/2026-12-05-B018-cutting-bench.jpg) · [Sorting court](images/buildings/mill-lane-stone-yard/2026-12-05-B018-sorting-court.jpg)
