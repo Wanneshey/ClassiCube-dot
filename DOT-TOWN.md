@@ -78,6 +78,8 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 
 # People
 
+- **Greet, Mill Lane mason** (160, 32, 210): Stands beside the sample bench in a stone-dusted apron and indigo kerchief, clear of the cart bay. Click dialogue: “The river left a line no one could ignore. I cut it into stone so the next bridge crew would know where to start.” No numbered clue. [Portrait](images/npcs/greet/2026-12-05-N011-greet-stone-yard.jpg).
+
 - **Joris, Mill Road cooper** (177, 32, 185): Stands beside the hooping bench in a canvas apron and blue work shirt, clear of the cart bay. Click dialogue: “A loose hoop rings higher than a tight one. I tap each cask before it goes back up to the mill.” No numbered clue. [Portrait](images/npcs/joris/2026-12-05-N010-joris-cooperage.jpg).
 
 - **Hanne, South Fields drover** (125, 32, 186): Stays by the hitching rail in an olive raincoat and slate-blue scarf, off the main shelter path. Click dialogue: “We watered the cattle here before market. On wet mornings I used to tie a blue rag to the rail so the next drover could find the gate.” No numbered clue. [Portrait](images/npcs/hanne/2026-12-05-N009-hanne-stock-pond.jpg).
