@@ -4,6 +4,10 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
+- **Shape the East River bed.** Consider shallower margins and a deeper channel in selected spots, pending a survey of water behavior and clearances from crossings and waterworks.
+
+- **Vary East River bed and bank materials.** Consider scattered sand and gravel patches, not a continuous border. Test alongside the depth proposal in an unobstructed reach.
+
 - **Far-bank road to the dyehouse.** Consider map expansion and a cart road to the dyehouse in place of its current approach path. Pending a survey for a route that protects the riverbank, bridge and existing buildings.
 
 - **Visitor crouching.** Potentially useful for visitors; leave pending until there is an approved test and a way to verify visitor controls and Dot Town-only scope.
