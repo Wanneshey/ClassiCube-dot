@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 5 December 2026
 
+- **16:42 · Direct request:** Set Dot Town’s cloud height to 120 and outside water height to 31 without editing river or pond blocks or other maps. Added four indigo-and-cream Blanket message-block definitions (621–624; tiles 258–261), without removing anything. Updated the existing dyehouse clue in place and verified its original text and credit; 2–4 are available for the remaining story sites. Backup 256 (pre-sign 254). [First numbered plaque](images/buildings/far-bank-dyehouse/2026-12-05-blanket-numbered-sign.jpg).
+
 - **16:29 · Refinement · R#025:** Replaced 42 grass cells with dirt path from the east road bridge, through the lantern gap beside the East Road Post Office at (239, 31, 122), to the existing River Window House trail at (235, 31, 160). The two turns leave the lantern, stonework and plants untouched. Both joins were inspected; this is route access, not an additional Blanket clue. Backup 253 (pre-edit 252). Took 5m 09s (16:24:27–16:29:36 CET). [Footway from the bridge](images/buildings/far-bank-footway/2026-12-05-R025-post-office-turn.jpg)
 
 - **16:18 · Direct request:** Re-seated the five plaques on Weaver’s Lane, Weaver’s Green and Far Bank Dyehouse, including Blanket 1/4. The directional wall-sign IDs indicate the side of the block they occupy, not the viewing direction: east-backed uses ID728 and north-backed uses ID727. Coordinates, wording and contributor credits stayed unchanged. Backup 251 (pre-edit 250). [Cottage mount](images/buildings/far-bank-weavers-lane/2026-12-05-flush-sign.jpg) · [Dyehouse mount](images/buildings/far-bank-dyehouse/2026-12-05-flush-sign.jpg).

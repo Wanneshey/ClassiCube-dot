@@ -2,7 +2,7 @@
 
 Search this page by block ID or name. Directional and upper/lower variants have their own IDs; use the exact ID when placing with commands.
 
-**Scope:** 716 assigned IDs in the Dot Town palette, plus Air (0). Reconstructed on 5 December 2026 (Belgian time) from a saved Dot Town world and the subsequent recorded palette edits, not a fresh live export. The 51 unassigned IDs match the last in-game palette audit (backup 157). This does not describe the server’s other maps.
+**Scope:** 720 assigned IDs in the Dot Town palette, plus Air (0). Reconstructed on 5 December 2026 (Belgian time) from a saved Dot Town world and the subsequent recorded palette edits, not a fresh live export. The four Blanket plaques later used IDs 621–624; 47 IDs remain free. This does not describe the server’s other maps.
 
 This is a catalog, not a list of recommended materials. It includes legacy, decorative, and functional blocks still defined on the map. Prefer the vanilla wood colors for new builds; older dyed planks remain listed for existing work.
 
@@ -168,6 +168,10 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | ---: | --- |
 | 519 | Amber Trail 1 Sign-N |
 | 520 | Amber Trail 2 Sign-N |
+| 621 | Blanket 1 Sign-E |
+| 622 | Blanket 2 Sign-E |
+| 623 | Blanket 3 Sign-E |
+| 624 | Blanket 4 Sign-E |
 | 298 | Dark Oak Sign-NS |
 | 406 | Dark Oak Sign-WE |
 | 515 | Green Comet 1 Sign-N |
