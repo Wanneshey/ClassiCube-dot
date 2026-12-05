@@ -293,6 +293,20 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
+### Mill Road Cooperage
+
+**Selected:** A working barrel shop with a dry stave rack, hooping station and cart bay. The mill can supply its grain casks here, and empty casks can go back out toward town. The first east-bank site at X239–253/Z171–186 would press on the cottage and riverside footpath; the mill-road site has a real cart connection without widening a river walk. The boat-repair shelter still overlaps the oar shed, and a dairy beside the new Common would crowd the open pasture. No community suggestion was used; the remaining accepted house doors belong in a refinement pass.
+
+**Surveyed 5 December:** West of the mill, X174–184/Z181–190 has 110/110 grass at Y31 and 1,320/1,320 air cells at Y32–43. The wider X173–188/Z179–194 plot is mostly grass with six coarse-dirt cells and three low plants: preserve those margins until individually checked. The existing mill cart road is cobblestone at X170, Z186–188; X171 is grass on all three rows. X168–172/Z186–188 has clear headroom at Y32–34. Leave the opposite cottage, its turnout, the mill loading apron, and the river verge alone. Recheck X172–174 and the corners live before connecting the apron.
+
+**Layout and materials:** West-facing cart bay at X175, Z186–188, with timber jambs and a header high enough to read as a freight door. Main walls approximately X175–183/Z182–189, then cap a continuous pitched roof within X174–184/Z181–190. Use cobble (4) or packed gravel (13) for a three-wide spur from X171–174 and a cobble apron at the opening. Keep any visitor door separate only if it can have a real short path and clear space; otherwise the wide opening is enough. Stone brick skirt (65), spruce framing (691–693), pale or brown terracotta panels (468 or 208), staggered deepslate roof (260/437) with capped gables. Avoid a tall turret or a flat, empty shed.
+
+**Workshop detail:** On the north side put a covered rack of horizontally stacked split oak staves (354 or 358), a bench laid out for drawknife work, and wall-backed iron hoops (564/565 where the axis matches). Give the back wall a lit hooping jig: side-on oak rounds with visible end grain, a low braced work surface, and two hoops against solid backing, not floating accessories. Set out a finished cask on a low cradle away from the cart route, and a small chest for spare hoops. Use the actual timber/iron forms rather than inventing a catalog barrel. Optional backed oak lore plaque: “The mill sent its empty casks back by this road. Before market, the cooper checked every hoop with a wooden mallet.” No added NPC or changes to the freight plugin.
+
+**Verification:** Take a road-height photo of the entrance, then inspect the bench, rack, roof joins and support blocks up close. Check both photo sightlines and walk the cart route from the cobbles. Click-test any lore plaque. If a phase has to stop, finish and save the accessible shell, record the remaining fixtures, and do not call the whole workshop done. Nothing was built during planning.
+
+## Completed build plan: South Fields Stock Pond and Common
+
 ### South Fields Stock Pond and Common
 
 **Rest spot (R#015):** Added an oak hitching rail on mossy cobble footings at (125, 32, 187), a supported sitting lantern and a stone bench with a spruce back facing the pond. A short gravel pull-off reaches the bench without narrowing the gate or shelter route. Verified from the shoreline. Backup 188. [Hitching rail and bench](images/buildings/south-fields-stock-pond/2026-12-05-R015-rail-and-seat.jpg)
