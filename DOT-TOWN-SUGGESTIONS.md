@@ -13,7 +13,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 - **Shielded Lenswood lamps.** At two or three useful turns, compare iron-bar posts and oak trapdoor casings with fixed lanterns. Keep the open meadow dark and the walking line clear.
 
-- **School playground.** Survey a separate patch near the school for a colorful slide, swings and balance feature. Preserve hopscotch, the school doorway and caretaker route. Try existing hanger blocks before adding a chain definition.
 
 
 
@@ -25,6 +24,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **School playground · B#014.** Linked a separate play yard to the school, with a red slide, two rope swings, balance beam and seating. Preserved the hopscotch and caretaker route.
 
 - **Fountain Cat stone finish and open site · R#011.** The cat was rebuilt in stone at (118, 32, 66) north of Fountain Garden. Its credited plaque was moved intact, and the original flowerbed was restored.
 

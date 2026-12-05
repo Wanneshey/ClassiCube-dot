@@ -65,3 +65,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 - **Small town details:** The Pump House tool shelf and sluice gauge are in place. Leave the open end of Lenswood’s footpath as grass; keep any seating to an existing path bend. Consider an ambient walker where there is a clear, safe route.
 
 - **Build rules:** Use the grid, leave at least two blocks clear between unrelated builds, and combine empty plots where a design needs room. Favor finished interiors, distinct materials, readable entrances, and story details players can discover rather than a row of empty façades. Leave room for meadow, fields, and quiet paths; combine plots for open land just as readily as for buildings. Use Dirt Path (514) as the default for informal walking paths. Keep the existing cobblestone street grid. Check the visible front of every furnace and use matching fence ends and corner pieces.
+
+### Completed community build
+
+- **South Street School Playground · Built (B#014).** Separate play yard near the school. [Build notes](DOT-TOWN.md#south-street-school-playground-b014).
