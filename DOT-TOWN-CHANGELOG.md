@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 5 December 2026
 
+- **03:10 · Build · B#015:** Opened the East Bank Fire Watch at (245, 32, 113), just north of South Street Road Bridge. Brick walls and a closed stepped deepslate roof frame a copper-belled turret, a wide pump-cart bay and a spruce watch room with a bucket rack, seating and a lit watch table. Walked both entrances from the road and clicked the plaque at (247, 33, 115). The grassy river verge stayed open. Backup 180 (pre-build 178). Took 5m 31s (03:05:13–03:10:44 CET). [Road view](images/buildings/east-bank-fire-watch/2026-12-05-B015-overview.jpg) · [Watch room](images/buildings/east-bank-fire-watch/2026-12-05-B015-interior.jpg) · [Bell turret](images/buildings/east-bank-fire-watch/2026-12-05-B015-tower.jpg)
+
 - **02:33 · N#007 · Refinement (NPC pass):** Added Koen at the South Street Cartwright Joinery (192, 32, 151), beside the stock rack and off the doorway lines. Verified his hand-drawn workwear and configured dialogue. No movements, other NPCs or freight changed. Backup 178. [Portrait](images/npcs/koen/2026-12-05-N007-koen-cartwright-joinery.jpg).
 
 - **02:26 · Refinement · R#012:** Added two oak-trapdoor-hooded hanging lanterns on iron-bar posts at (142, 34, 86) and (151, 34, 93), on the boardwalk approaches. The North Meadow and existing lights were left alone. The east stone foot carries the credited sign at (152, 32, 94), which was click-tested. Backup 177. Took 1m 43s (02:24:43–02:26:26 CET). [West](images/buildings/lenswood-park/2026-12-05-R012-west.jpg) · [East](images/buildings/lenswood-park/2026-12-05-R012-east.jpg)

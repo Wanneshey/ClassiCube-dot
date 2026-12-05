@@ -49,7 +49,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 **Upcoming ideas, ranked** (sites tentative):
 
-- **East Bank Fire Watch · Next build.** Surveyed 12×16 lawn north of South Street Road Bridge. Open pump-cart bay, watch room and a compact bell turret. [Current brief](DOT-TOWN.md#east-bank-fire-watch).
+- **East Bank Fire Watch · Built (B#015).** Open cart bay, furnished watch room and a bell turret north of the bridge; river verge stays open. [Result](DOT-TOWN.md#east-bank-fire-watch).
 - **South Bank Coal Mine · Stage 2 open (R#010).** Three-wide west gallery, worked coal face, north timber store and south winch bay with backed wayfinding signs. Original surface and stairs unchanged. [Galleries](DOT-TOWN.md#stage-2-branching-galleries).
 1. **South Street Cartwright Joinery · Built (B#013).** Marking bench, spoke rack, covered stock intake and independent east visitor path. [Result](DOT-TOWN.md#south-street-cartwright-joinery).
 2. **Mill Lane Gardener’s Cottage · Built (B#011).** Furnished second home, covered potting bench and raised seed beds connected by a short path. Keep the shared green open. [Result](DOT-TOWN.md#next-build-plan-mill-lane-gardeners-cottage).

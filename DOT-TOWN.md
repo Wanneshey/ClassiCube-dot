@@ -289,6 +289,8 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ### East Bank Fire Watch
 
+**Built (B#015):** Opened the East Bank Fire Watch at (245, 32, 113), just north of South Street Road Bridge. Brick walls and a closed stepped deepslate roof frame a copper-belled turret, a wide pump-cart bay and a spruce watch room with a bucket rack, seating and a lit watch table. Walked both entrances from the road and clicked the plaque at (247, 33, 115). The grassy river verge stayed open. Backup 180 (pre-build 178). [Road view](images/buildings/east-bank-fire-watch/2026-12-05-B015-overview.jpg) · [Watch room](images/buildings/east-bank-fire-watch/2026-12-05-B015-interior.jpg) · [Bell turret](images/buildings/east-bank-fire-watch/2026-12-05-B015-tower.jpg)
+
 **Selected:** A volunteer firehouse with a three-wide open pump-cart bay, a furnished watch room, and a compact signal tower. The east side of the road bridge has houses and a foot crossing, but no civic landmark greeting people on the road. This fills that gap without adding another riverside shed. Compared with a stock pond (needs a future pasture route) and a boat-repair shelter (duplicates Willow Landing), the fire watch has a distinct civic purpose and a verified site. Keep both alternatives queued rather than filling the river verge.
 
 **Surveyed in Dot Town, 5 December:** X240–251/Z101–116 was 192/192 GrassBlock at Y31 and 2,496/2,496 Air at Y32–44. The wider plot contains bank cuts, so don't widen toward the water. Three-wide apron X244–246/Z117–118 is grass; verify its two headroom layers and that it meets the existing road at Z119 before placing. Preserve the cobbles, riverbank and outer map strip. Recheck the footprint and who is on the map just before editing.
