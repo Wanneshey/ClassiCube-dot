@@ -295,6 +295,24 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
+### Mill Lane Stone Yard
+
+**Status: ready for site survey, not built.** Dot Town needs a place that actually makes the dressed stone seen on the bridge and floodgate. A split-level mason’s yard gives visitors a building, a working court, and a reason for a cart road. It is not a second mine: no excavation or extension into the coal works.
+
+**Site and circulation:** Start by surveying X146–159/Z197–210 west of the existing mill road and east of South Fields. Nominal workshop X147–154/Z199–206, roof X146–155/Z198–207, sorting court X156–159/Z200–207. Verify the mill road seam at Z201–203 and join it with a three-wide cobble spur over unused grass only; keep road and field path continuous. Check the stock pond, mill apron, mine approaches, fencing, signs and routes from ground level first. Preserve two clear blocks to neighboring builds and a broad grass verge toward the common. If the east end has no practical road seam, survey north at X145–158/Z188–197 without crowding the cooperage; if neither suits, do not move a road or stock fence to force it.
+
+**Working yard:** Leave the east unloading apron at street grade, with a flush approach to an open three-wide bay. Give the rear west side a broad one-block rise of full grass blocks and a low stone retaining wall; the public face and cart lane remain level. Rough stock stands on wood sleepers against the side wall; lay finished samples horizontally on a low ledge under the eave rather than paving the whole court. Leave clear standing room around both. Use a short dirt path along the outside edge only if that gives walkers a separate entry with a real destination.
+
+**Inside:** Put the cutting bench below a south-facing window, with a supported stonecutter, iron straightedge and offcuts. Opposite it, build a rack with a rough blank, a dressed course and one carved marker on separate, grounded shelves. The back wall gets a low tool chest and a lantern on a real beam. Use loaded walls, stone feet and a fully capped pitched slate roof; inspect lower eaves for clear sky gaps. The workshop and finished-material court should be usable together before calling the pass complete.
+
+**Palette to use:** 259 Polished Deepslate for the roof; 691 Spruce Log-UD for supported bay posts; 692/693 horizontal spruce for beams (check the axis in game); 674 Stonecutter Base for the bench; 508 Chiseled Stone Bricks for a bridge marker; 610 Lantern-U under a beam; 609 Lantern-D on the grounded sample ledge; Dirt Path 514 only on a separate visitor approach where it leads somewhere.
+
+**Local history, not a numbered clue:** On a backed sign beside the workshop entrance: “Mill Lane Stone Yard. The floodgate marks were cut here. The mason left one notch unfinished until the new bridge was high enough.” Put a carved sample within the sign’s line of sight. A mason resident could come later; don’t change freight or add a new route in this build.
+
+**Finished check:** Look from the existing street, under the eaves, and beside the tools before walking from road to apron and inside. Verify the backed sign, supports under shelves, cart opening, lantern orientation, and that paths and stock do not intrude on the common. Save and capture the approach, working court, and cutting bench.
+
+## Completed build plan: Mill Road Cooperage
+
 ### Mill Road Cooperage
 
 **Built (B#017):** Opened the Mill Road Cooperage at (179, 32, 186), west of the mill. A three-wide cobble spur joins the existing road directly to the cart bay. Stone-brick footings and terracotta panels support a spruce frame and capped deepslate roof. Inside are a dry stave rack, iron hooping jig, oak cask form on a low cradle, spare stock and lanterns. Walked in from the road and click-tested the history plaque at (174, 34, 185); closed the eave seam after reviewing the front. Backup 193 (pre-build 191). [Cart entrance](images/buildings/mill-road-cooperage/2026-12-05-B017-road.jpg) · [Workshop](images/buildings/mill-road-cooperage/2026-12-05-B017-workshop.jpg) · [Gable and cart spur](images/buildings/mill-road-cooperage/2026-12-05-B017-gable.jpg)
