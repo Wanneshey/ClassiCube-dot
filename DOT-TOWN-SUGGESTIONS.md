@@ -4,6 +4,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
+- **Far-bank road to the dyehouse.** Consider map expansion and a cart road to the dyehouse in place of its current approach path. Pending a survey for a route that protects the riverbank, bridge and existing buildings.
+
 - **Visitor crouching.** Potentially useful for visitors; leave pending until there is an approved test and a way to verify visitor controls and Dot Town-only scope.
 
 - **Hold-blocks plugin.** Leave pending until the intended visitor or build use and acceptable scope are clear.
