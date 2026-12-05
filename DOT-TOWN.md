@@ -52,7 +52,7 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 - **North Siding Goods Bay** (91, 32, 56): Follow the dirt lane around the east end of No. 06’s siding to a two-bay brick and timber shelter. Under the deepslate canopy are a raised loading lip, stacked freight and a scale to the east, and a clerk’s desk with a chest, ledger and candle to the west. Click the oak sign (87, 34, 54): “North Siding Goods Bay. When the goods train ran late, the clerk weighed flour sacks here by lantern light.” No numbered clue.
 - **Goods Bay delivery wagon** (79, 34, 56): A stationary spruce wagon with deepslate wheels and copper hubs, just west of the Goods Bay. Follow the dirt lane along the north side of the tracks. The pale handoff stone is at (79, 31, 59), and the clickable oak sign is at (82, 34, 55). [Wagon photos](images/buildings/goods-bay-delivery-wagon). Watch Tuur stack three crates by the handoff stone. Sofie makes separate deliveries to the Red Oven, station and Goods Bay. Els collects the bakery crate from the doorstep. The live batch repeats after a ten-minute rest; the moving carriage is a test preview only. The live wagon stays parked; the moving-wagon prototype is shelved.
 
-- **Station Street Clockmaker** (107, 32, 68): Brick storefront east of No. 06. Look for the clock above the door, then step inside to see the repair bench, glass display and tall regulator with its copper-and-gold pendulum.
+- **Station Street Clockmaker** (107, 32, 68): Brick storefront east of No. 06. Look for the clock above the door, then step inside to see the repair bench, glass display and tall regulator with its copper-and-gold pendulum. The [waiting seat and lantern](images/buildings/station-street-clockmaker/2026-12-05-R023-front.jpg) are by the new eye-height history plaque on the left brick pier (102, 33, 69).
 
 - **Fountain Garden** (108, 32, 84): Fenced flowerbeds, a fountain, and stone benches with spruce backs and lanterns. Low ferns frame the north side. The fountain caught the first green reflection on the night of the comet. [Photos](images/buildings/fountain-garden). R#014 added a paired bench lantern, flush stone footing toward the poppies and a fern border. [West bench](images/buildings/fountain-garden/2026-12-05-R014-west-bench.jpg)
 
@@ -185,7 +185,7 @@ Dot Town grew up around the railway and learned to live with the river. All the 
 
 - **Cinder Lane cottage (127, 34, 124):** “The doorstep was raised after the flood. You can still see the lighter bricks where the wall was repaired.”
 
-- **Station Street Clockmaker (104, 35, 69):** “Station Street Clockmaker. The dial above this door once set the time for the platform clock.”
+- **Station Street Clockmaker (102, 33, 69):** “Station Street Clockmaker. The dial above this door once set the time for the platform clock.”
 
 # Open space plan
 
