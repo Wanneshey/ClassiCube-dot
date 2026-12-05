@@ -51,7 +51,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 **Upcoming ideas, ranked** (sites tentative):
 
-- **Far Bank Weaver’s Lane · Ready.** Two surveyed far-bank homes south of the ferry cottage, a narrow foot lane, a shared grass green and one raised foundation. [Next build brief](DOT-TOWN.md#far-bank-weavers-lane).
+- **Far Bank Weaver’s Lane · Built (B#026).** Both furnished homes, the ferry footpath and bench green are open. [Build and photos](DOT-TOWN.md#far-bank-weavers-lane).
 
 - **Bridgehead Lantern Inn · Built (B#025).** Completed west bridgehead inn with stocked common room, two guest alcoves and separate cart pull-in. [Build and photos](DOT-TOWN.md#bridgehead-lantern-inn).
 

@@ -22,6 +22,8 @@ Use vanilla wood going forward; the existing dyed planks are preserved for old b
 
 The live map is 256 × 64 × 256. The original town coordinates did not move. On **main**, left-click the white tile between the wooden posts at spawn to visit Dot Town.
 
+- **Far Bank Weaver’s Lane** (240, 32, 219): Just south of the ferry cottage, a window loom and a raised brick hearth face a shared foot lane and bench green. Both homes are open and have clickable history plaques beside their doors. [Lane and shared green](images/buildings/far-bank-weavers-lane/2026-12-05-B026-lane.jpg) · [Window loom](images/buildings/far-bank-weavers-lane/2026-12-05-B026-loom-interior.jpg) · [Rise House hearth](images/buildings/far-bank-weavers-lane/2026-12-05-B026-rise-interior.jpg)
+
 - **Bridgehead Lantern Inn** (211, 32, 129): Off the cobbled road on the west bridgehead. A hitch rail and hay mark the separate cart pull-in. The supper bench, lit range and two guest rooms are open; click the eye-height ferry history plaque (212, 33, 128). [Road and cart apron](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-exterior.jpg) · [Lit range](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-kitchen.jpg) · [Guest room](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-guest-room.jpg)
 
 - **South Street Lanterns** (191–215, 35, 118): Four fixed lamps mark the approach to the road bridge; the cart lane stays open. Click the credited oak sign by the first lamp at (190, 33, 117). [Photo](images/buildings/south-street-lanterns).
@@ -309,9 +311,15 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
+_No unbuilt brief selected yet._
+
+## Completed build plan: Far Bank Weaver’s Lane
+
 ### Far Bank Weaver’s Lane
 
-**Ready.** Two ordinary homes with a shared grass green on the strip south of Far Bank Ferry Cottage. This is a residential lane, not another public workshop or cart road. The low house has one modest loom by its window; the second sits one block higher in a grass rise, with a different roofline and a well-used kitchen. A small public history sign can explain why a pair of houses grew along the ferryman’s old walking route. No new quest needed.
+**Built (B#026):** Opened Far Bank Weaver’s Lane (240, 32, 219), south of the ferry cottage. The low spruce weaver’s home (240, 32, 211) has a working bench, window loom, books, chest and red bed. Raised brick Rise House (242, 33, 227) has a walk-up stone step, a brick chimney with lit range, kitchen table, painted wall, chest and red bed. A grass green with a bench and flowers sits between the houses; the foot lane branches to both entries and joins the old ferry spur without changing its paving. Both walk-through entrances and history plaques at (239, 33, 210) and (241, 33, 226) were tested. Backup 242 (pre-build 241). [Lane and shared green](images/buildings/far-bank-weavers-lane/2026-12-05-B026-lane.jpg) · [Window loom](images/buildings/far-bank-weavers-lane/2026-12-05-B026-loom-interior.jpg) · [Rise House hearth](images/buildings/far-bank-weavers-lane/2026-12-05-B026-rise-interior.jpg)
+
+**Design record:** Two ordinary homes with a shared grass green on the strip south of Far Bank Ferry Cottage. This is a residential lane, not another public workshop or cart road. The low house has one modest loom by its window; the second sits one block higher in a grass rise, with a different roofline and a well-used kitchen. A small public history sign can explain why a pair of houses grew along the ferryman’s old walking route. No new quest needed.
 
 **Surveyed in game, 14:50 Belgian-time planning run:** Plot A X239–250/Z207–217 (all 132 ground cells grass at Y31); Plot B X242–251/Z222–232 (all 110 grass). X239–251/Y32–43/Z207–232 is entirely air. The approach strip X236–238/Z200–228 is continuous grass at Y31 and clear at Y32–34. The ferry cottage ends around Z199; before replacing any turf at the tie-in, inspect the existing spur near the cottage's west shoulder. Leave the old path, plaque, both water edges and the opposite mill shore undisturbed. Keep eaves at X252 or west, and keep the green between the houses as open grass, not a row of props.
 
