@@ -80,6 +80,8 @@ The live map is 256 × 64 × 256. The original town coordinates did not move. On
 
 # People
 
+- **Rika, Bridgehead Lantern Inn host** (216, 32, 131): Stands beside the kitchen counter facing the guest aisle in a checked green apron with a little brass key. Click dialogue: “Welcome in. Put your boots by the bench and leave the lantern lit. Even now the ferryman checks it when he crosses after dark.” Stationary resident, not a numbered clue. [Portrait](images/npcs/rika/2026-12-05-N014-rika-lantern-inn.jpg).
+
 - **Ada, East Road postal clerk** (243, 32, 133): Stands behind the west counter, off the public and parcel approaches. Her hand-drawn brick-red uniform has a navy cap and envelope badge. Click dialogue: “Letters for the far bank go in the top row. We still keep the ferryman’s dry sack for rainy days.” No numbered clue. [Portrait](images/npcs/ada/2026-12-05-N013-ada-post-office.jpg).
 
 - **Otto, West Town nursery keeper** (59, 32, 134): Makes a slow four-waypoint loop on the east grass edge, with pauses at (59, 32, 134) and (59, 32, 138). His green shirt and straw hat are hand-drawn. Click dialogue: “I leave every second cell empty. The young hedges need air more than they need company.” No numbered clue. [Portrait](images/npcs/otto/2026-12-05-N012-otto-nursery.jpg).
