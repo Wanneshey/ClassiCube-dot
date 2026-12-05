@@ -11,7 +11,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-- **New numbered story trail.** Connect newer buildings through a coherent story, using a purpose-built stop only if needed. No site or run assigned.
+- **New numbered story trail.** Draft a self-contained story in a dedicated planning pass. Use existing places as supporting stops and design one or two new buildings where the plot calls for them. No site or run assigned.
 
 - **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. No site or run assigned.
 
