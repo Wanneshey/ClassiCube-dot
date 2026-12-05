@@ -13,7 +13,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 
-- **Another watermill-scale project** (accepted). Choose a distinct multi-plot project with the same attention to site, exterior and furnished interiors. Split it into complete, useful milestones if needed; finish all phases before marking done.
 
 
 
@@ -27,6 +26,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **A watermill-scale project · B#022–B#024.** West Rise Town Hall opened in three phases: the public hall, the council wing and belfry, then the square and archive garden. Both grounds were walked, the new plaque was click-tested, and the original credited hall plaque remains. [Project and photos](DOT-TOWN.md#west-rise-town-hall-and-square).
 
 - **Lower playground swing seats · R#020.** Both oak upper-slab seats are one block lower, with extended ropes and the existing credited plaque retained.
 
