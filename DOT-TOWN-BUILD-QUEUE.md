@@ -4,7 +4,7 @@
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
 
-**West Rise Town Hall and Square · Phase 1 open (B#022).** The furnished ground-floor public hall and road are live. Next: usable council chamber and civic belfry; then square and archive garden. [Staged brief](DOT-TOWN.md#west-rise-town-hall-and-square).
+**West Rise Town Hall and Square · Phase 1 open (B#022).** Ground-floor public hall and road are live. **Next:** surveyed raised north council wing and civic belfry, leaving the vaulted hall intact. Square and garden follow. [Phase 2 brief](DOT-TOWN.md#next-build-raised-north-council-chamber-and-civic-belfry).
 
 1. **East Sluice Wash Yard · Built.** The shelter, tubs, drying rail and plaque are live. Leave the towpath open; a second yard or washer NPC can wait.
 
