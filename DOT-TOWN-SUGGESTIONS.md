@@ -11,7 +11,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-- **Shielded Lenswood lamps.** At two or three useful turns, compare iron-bar posts and oak trapdoor casings with fixed lanterns. Keep the open meadow dark and the walking line clear.
 
 
 
@@ -24,6 +23,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **Shielded Lenswood lamps · R#012.** Two iron-and-oak lights mark the boardwalk approaches. The North Meadow stayed unlit.
 
 - **School playground · B#014.** Linked a separate play yard to the school, with a red slide, two rope swings, balance beam and seating. Preserved the hopscotch and caretaker route.
 
