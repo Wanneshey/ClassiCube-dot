@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 5 December 2026
 
+- **05:38 · N#009 · Refinement (NPC pass):** Added Hanne by the hitching rail at South Fields Common (125, 32, 186). Verified the hand-drawn olive raincoat and blue scarf and configured market-route dialogue. The path and other residents were unchanged. Backup 190. [Portrait](images/npcs/hanne/2026-12-05-N009-hanne-stock-pond.jpg).
+
 - **05:18 · Refinement · R#015:** Added an oak hitching rail on mossy cobble footings at (125, 32, 187), a supported sitting lantern and a stone bench with a spruce back facing the pond. A short gravel pull-off reaches the bench without narrowing the gate or shelter route. Verified from the shoreline. Backup 188. Took 2m 12s (05:16:26–05:18:38 CET). [Hitching rail and bench](images/buildings/south-fields-stock-pond/2026-12-05-R015-rail-and-seat.jpg)
 
 - **05:07 · Build · B#016:** Opened the South Fields Stock Pond and Common at (123, 31, 193). A two-wide dirt track from Orchard Rise leads through paired oak gateposts to a shallow still-water pond, irregular sand and gravel shelves, reeds and a low grassy rise. A spruce livestock shelter on mossy cobble footings has a stepped deepslate roof, a stone feeding ledge, hay and a hanging lantern. The gate at (117, 32, 184) was walked and the drovers’ plaque at (116, 33, 183) was click-tested. Most of the pasture remains open. Backup 187 (pre-build 185). Took 9m 37s (04:58:04–05:07:41 CET). [Overview](images/buildings/south-fields-stock-pond/2026-12-05-B016-overview.jpg) · [Gate and plaque](images/buildings/south-fields-stock-pond/2026-12-05-B016-gateway.jpg) · [Shoreline](images/buildings/south-fields-stock-pond/2026-12-05-B016-bank.jpg)
