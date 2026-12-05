@@ -22,6 +22,8 @@ Use vanilla wood going forward; the existing dyed planks are preserved for old b
 
 The live map is 256 × 64 × 256. The original town coordinates did not move. On **main**, left-click the white tile between the wooden posts at spawn to visit Dot Town.
 
+- **Bridgehead Lantern Inn** (211, 32, 129): Off the cobbled road on the west bridgehead. A hitch rail and hay mark the separate cart pull-in. The supper bench, lit range and two guest rooms are open; click the eye-height ferry history plaque (212, 33, 128). [Road and cart apron](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-exterior.jpg) · [Lit range](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-kitchen.jpg) · [Guest room](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-guest-room.jpg)
+
 - **South Street Lanterns** (191–215, 35, 118): Four fixed lamps mark the approach to the road bridge; the cart lane stays open. Click the credited oak sign by the first lamp at (190, 33, 117). [Photo](images/buildings/south-street-lanterns).
 - **South Street Cartwright Yard** (196, 32, 140): Follow the cobbles into the apron just west of the road bridge; the separate east footpath passes the lantern-topped history sign (203, 33, 129). The covered bay has a copper-hubbed wheel, trestle, axle rack and tool bench. [Photos](images/buildings/south-street-cartwright-yard).
 - **South Street Cobbler** (102, 32, 127): A spruce-floored brick repair shop just east of the schoolroom. The window shows leather on a sill shelf, with a claim ticket on the drop-off counter and a stone-and-iron press, stool, leather and hanging lantern at the workbench. Thread and a tool sit on the shelf above the chest. A short dirt spur meets the cobbled street. Click the [eye-height oak plaque](images/buildings/south-street-cobbler/2026-12-05-R022-eye-height-plaque.jpg) at (104, 33, 124) for the story of the schoolchildren’s boots after a flood. [Photos](images/buildings/south-street-cobbler). The [covered oak drop-off bench](images/buildings/south-street-cobbler/2026-12-04-R007-boot-dropoff.jpg) at (104, 32, 124) has a [pair of Leather Boots](images/buildings/south-street-cobbler/2026-12-04-leather-boots.jpg) on the crate beside it at (105, 33, 124).
@@ -305,9 +307,15 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
+_No unbuilt brief selected yet._
+
+## Completed build plan: Bridgehead Lantern Inn
+
 ### Bridgehead Lantern Inn
 
-**Surveyed, not built.** A compact wayside inn immediately west of South Street Road Bridge. Guests can come off the road for a hot meal and a bed; a separate pull-in keeps carts and luggage out of the doorway. It will add a lived-in evening stop, rather than a second workshop, freight station or civic hall.
+**Built (B#025):** Opened Bridgehead Lantern Inn (211, 32, 129), a brick wayside inn just west of South Street Road Bridge. A three-wide approach leaves the existing road and dirt path intact and opens into a separate cart turnout with hay and a supported hitch rail. The common room has a window-side supper bench, stocked counter and range with its fire visible from the aisle. Two private guest rooms have glazed transoms, red beds, chests and window lamps. Walked through all three doors and clicked the ferry-history plaque (212, 33, 128). Backup 233 (pre-build 231). [Road and cart apron](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-exterior.jpg) · [Lit range](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-kitchen.jpg) · [Guest room](images/buildings/bridgehead-lantern-inn/2026-12-05-B025-guest-room.jpg)
+
+**Design record:** A compact wayside inn immediately west of South Street Road Bridge. Guests can come off the road for a hot meal and a bed; a separate pull-in keeps carts and luggage out of the doorway. It will add a lived-in evening stop, rather than a second workshop, freight station or civic hall.
 
 **Alternatives considered:** The east-bank strip adjoining the road is too narrow without disturbing the river or another building; the proposed lot south of the post office contains the roof and walls of an existing house. An oar shed duplicates Willow Landing, and the river-end district still needs a copy-tested map expansion before a new road. A substantial inn and shared courtyard fit the surveyed west bridgehead. The accepted house-door conversions remain a separate refinement; neither pending plugin idea is needed here.
 
