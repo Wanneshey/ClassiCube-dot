@@ -13,7 +13,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 - **New numbered story trail.** Draft a self-contained story in a dedicated planning pass. Use existing places as supporting stops and design one or two new buildings where the plot calls for them. No site or run assigned.
 
-- **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. No site or run assigned.
+- **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. First stretch completed on Far Bank Weaver’s Lane (R#024); survey other public paths before closing.
 
 
 
