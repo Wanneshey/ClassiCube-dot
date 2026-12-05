@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 5 December 2026
 
+- **04:22 · Refinement · R#014:** Added a matching sitting lantern on a mossy stone-brick plinth at the west bench (102, 32, 86), extended the flush stone footing toward the poppies, and planted three ferns along the bed edge. The basin, plaques and main paths were unchanged. Backup 184. Took 4m 15s (04:18:18–04:22:34 CET). [West bench](images/buildings/fountain-garden/2026-12-05-R014-west-bench.jpg)
+
 - **03:36 · N#008 · Refinement (NPC pass):** Added Daan beside the East Bank Fire Watch bucket rack at (247, 32, 105). Verified the original brass-and-russet workwear and configured dialogue. Existing doors, cart and other residents were not changed. Backup 183. [Portrait](images/npcs/daan/2026-12-05-N008-daan-fire-watch.jpg).
 
 - **03:25 · Refinement · R#013:** Added three ordinary decorative empty supply crates beside the winch, off the carrying lane at (159, 25, 248). The backed oak tag (159, 26, 247) was click-tested; it describes how the crew used the crates for chalk and axle pins. The center lane was walked and the winch and other props were left alone. Backup 181. Took 0m 51s (03:24:55–03:25:47 CET). [Winch supply shelf](images/buildings/south-bank-coal-mine/2026-12-05-R013-crates.jpg)
