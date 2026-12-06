@@ -18,7 +18,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-- **North Reach Wood.** Accepted the winding woodland walk, gentle grassy rises, varied tree groups and a grassy clearing on the surveyed northeast site. Link it to East Bank Road and leave the shore, roads and neighboring buildings in place. The southwest plot remains undisturbed. A ranger cottage is optional later and is not included in the accepted first walk. [Build brief](DOT-TOWN.md#north-reach-wood--next-build).
 
 
 
@@ -41,6 +40,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **North Reach Wood · B#041.** The accepted northeast woodland loop is open and connected to East Bank Road, with gentle grassy rises, irregular mixed groves and a grassy clearing with a fallen spruce, mossy rocks and ferns. Walked the entire route without flight and verified the backed trailhead plaque. The shore, roads, southwest plot and neighboring buildings remain in place. The optional ranger cottage remains a separate future idea and was not part of this acceptance. [Build brief and result](DOT-TOWN.md#north-reach-wood--open-b041).
 
 - **Lantern of the Crossings · Built (B#039).** The four-rib monument, open copper crown and public square are live off South Street. The credited plaque and walk-up approach were verified.
 
