@@ -209,13 +209,13 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Fountain Garden Christmas tree · Ready
+## Fountain Garden Christmas tree · Built
 
 The next build is a temporary spruce behind the fountain, centered at (108, 32, 79). The lawn and overhead space were confirmed clear on 6 December. Keep the fountain, stone cat and its plaque, flowerbeds, fences, gate, paths, and benches in place.
 
 Use upright Spruce Log (691) and four stepped skirts of Spruce Leaves (131) within X103–113, Z74–84 and Y37–49. Add six red and white wool ornaments (21 and 36), two standing branch lanterns and one top lantern (609). Leave the walking space below the boughs and the view from the south gate clear. Add a readable, removable plaque on the trunk without changing the existing garden signs.
 
-Before placing anything, recheck clearance and save a named backup. Record every new cell for seasonal removal. Afterward, check the approach from the south gate and north road and verify the plaque. The tree is planned, not built.
+Before placing anything, recheck clearance and save a named backup. Record every new cell for seasonal removal. Afterward, check the approach from the south gate and north road and verify the plaque. Completed in B#033 on 6 December. Verified the full canopy, six ornaments, three lanterns, plaque, and views from both approaches. The garden’s original fixtures and paths stay in place. [Finished views](https://discord.com/channels/1153246914788200460/1578366043691163720/1578924582469902389).
 
 ## Lenswood Park replacement · Active, 4 December
 
