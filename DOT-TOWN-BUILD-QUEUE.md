@@ -1,5 +1,7 @@
 # Build queue
 
+**West Rise Playhouse · Ranked first, conditional (6 December, 16:00 CET).** A roofed public hall with a central aisle, raised stage and playbill. The west grass footprint is surveyed; confirm a step-free public link before placing anything, and preserve the natural rise. [Build brief](DOT-TOWN.md#west-rise-playhouse--next-build-candidate-6-december-1600-cet).
+
 **Lantern of the Crossings · Open (B#039).** The South Street monument, open four-rib silhouette, copper lantern crown and walk-through square are complete.
 
 **East Bank Glazier’s Yard · Open (B#038).** A roofed window-fitting shop, covered pane rack, lit kiln and separate foot/cart approaches are live beside East Bank Road. The bathhouse remains on hold; footpath bends and house-door swaps stay in refinement.
