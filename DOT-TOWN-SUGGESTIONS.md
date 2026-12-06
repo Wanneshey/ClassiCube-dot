@@ -7,16 +7,15 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 
-- **Shape the East River bed.** Consider shallower margins and a deeper channel in selected spots, pending a survey of water behavior and clearances from crossings and waterworks.
 
 - **Vary East River bed and bank materials.** Consider scattered sand and gravel patches, not a continuous border. Test alongside the depth proposal in an unobstructed reach.
 
-- **Visitor crouching.** Potentially useful for visitors; leave pending until there is an approved test and a way to verify visitor controls and Dot Town-only scope.
 
-- **Hold-blocks plugin.** Leave pending until the intended visitor or build use and acceptable scope are clear.
 
 
 ## Will do
+
+- **East River depth trial.** Survey a single unobstructed reach first. If water behavior and clearances are verified, try a shallow margin and deeper middle there only. Leave bridges, landing piles, waterworks and the rest of the river untouched; no river work is verified yet.
 
 
 
@@ -89,6 +88,9 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 - **Street lanterns · R#002.** Four fixed lantern posts, spaced eight blocks apart, now lead toward South Street Road Bridge. Click the credited explainer at (190, 33, 117).
 
 ## Rejected
+
+- **Visitor crouching.** Skip a live server plugin for now. Revisit only if visitor controls can be tested on a copy and the change can be confined to Dot Town.
+- **Hold-blocks plugin.** Skip for now: showing held blocks is cosmetic and does not justify another server plugin for the current visitor or build needs.
 
 - **Day–night plugin, for now.** Prefer local path lighting to changing light across the whole town. No plugin test or installation planned.
 
