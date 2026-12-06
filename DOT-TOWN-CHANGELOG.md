@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 6 December 2026
 
+- **13:40 CET · Refinement · Village Print Room roof.** Replaced the exposed full-block edges with matching cobbled deepslate stair courses on both slopes from eaves to ridge, and along both lower returns. The low eave trim, solid ridge and hip corners stayed in place. The press room ceiling remained intact; verified outside and in, then saved as `print-room-roof-refined`.
+
 - **13:26 CET · Refinement · Far Bank Dyehouse cart spur (R#034).** A flush three-wide cobble spur joins South Street to a widened turning apron and stone unloading edge beside the dyehouse. The separate dirt footpath, original plaque and entrance remain; the new backed delivery sign worked in game. Both route and doorway were checked at player height. Saved `dyehouse-cart-spur-r034`; 1m 56s (13:25:01–13:26:57 CET). [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579111910010396793).
 
 - **13:01 CET · Build · East Bank Cathedral bell tower (B#037).** Opened the northeast belfry (X284–290/Z176–180), with a flush stone spur, lantern-lit keeper’s room and decorative bell. The live roof tool placed the two dark-oak slopes; the original forecourt and credited plaque stayed in place. **Elapsed:** 3m 01s (12:58:04–13:01:05 CET). [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579105398206636135).
