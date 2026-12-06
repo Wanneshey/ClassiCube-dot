@@ -9,14 +9,14 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 - **Vary East River bed and bank materials.** Consider scattered sand and gravel patches, not a continuous border. Test alongside the depth proposal in an unobstructed reach.
 
-- **Far-bank road to the dyehouse.** Consider map expansion and a cart road to the dyehouse in place of its current approach path. Pending a survey for a route that protects the riverbank, bridge and existing buildings.
-
 - **Visitor crouching.** Potentially useful for visitors; leave pending until there is an approved test and a way to verify visitor controls and Dot Town-only scope.
 
 - **Hold-blocks plugin.** Leave pending until the intended visitor or build use and acceptable scope are clear.
 
 
 ## Will do
+
+- **Far-bank road to the dyehouse.** Accepted in part: the east expansion, extended South Street crossing and short East Bank Road are open. Keep the riverside footpath separate; verify the final dyehouse frontage connection.
 
 
 
@@ -37,6 +37,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **Dry-bank material trial · R#028.** Two small surface patches are live below the boatworks landing. The water depth, reeds, dock and footpath were left unchanged. The riverbed trial is separate and still pending.
 
 - **East Bank Cathedral completed.** The nave, choir and northeast bell tower are live and connected to the forecourt (B#035–B#037).
 - **Seasonal spruce at Fountain Garden · Built (B#033).** The removable tree, red and white ornaments and lanterns are live behind the preserved fountain. The existing benches and paths remain open.
