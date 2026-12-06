@@ -211,7 +211,11 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Next build plan: Nursery Lane Seed Exchange
+## Nursery Lane Seed Exchange · Open (B#043)
+
+Opened the Nursery Lane Seed Exchange at (54,32,169), with a grade-level branch from the old lane, timber porch, sample beds, packet shelves, sorting table and window drying trays. Walked the approach, doorway and garden path without flight, and clicked the backed sign at (54,33,166). The finished pitched roof uses matching dark-oak stairs. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579197944459039013).
+
+**Original brief**
 
 Nursery Lane Seed Exchange — build brief
 
