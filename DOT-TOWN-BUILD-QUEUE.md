@@ -4,7 +4,7 @@
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
 
-- **East Bank Cathedral · Nave open (B#035).** The first usable phase is live. Next eligible planned phase: survey a south choir/apse and restrained square tower; preserve the open nave and forecourt. [Build notes](DOT-TOWN.md#east-bank-cathedral--nave-open).
+- **East Bank Cathedral · Nave and choir open (B#035–B#036).** The nave and choir are open and connected. Next phase: survey a restrained square north tower without narrowing the public entrance or forecourt. [Build notes](DOT-TOWN.md#east-bank-cathedral--choir-open).
 
 **Potters’ Lane Cottages · Built (B#034).** Two small shore-side homes with a measured footpath from South Street Pottery’s apron, an easy raised doorstep, distinct furnished rooms and open shore verges. [Build brief](DOT-TOWN.md#potters-lane-cottages--built).
 
