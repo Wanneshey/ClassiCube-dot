@@ -4,6 +4,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Dot Town Notebook](DOT-TOWN.md)
 
+# 7 December 2026
+
+- **00:03:36–00:10:50 CET (7m 14s) · Build · Bell Meadow Cottages (B#048).** Opened separate brick- and deepslate-roofed homes behind East Bank Cathedral, with furnace and window bench in the north home, mending table in the south home, and a shared bench green. Walked both level entries both ways, confirmed the joined lane and click-tested its backed sign. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579273944433950730).
+
 # 6 December 2026
 
 - **23:43:21–23:44:33 CET (1m 12s) · Refinement · East River Watermill roof (R#054).** Refitted five exposed cobbled-deepslate courses on each pitch at (211,33,207). Preserved the terraces, broad eaves, slab ridge, wheel and mill interior. Verified both pitches and the ceiling from inside. [Finished views](https://discord.com/channels/1153246914788200460/1578366043691163720/1579267330758807686).
