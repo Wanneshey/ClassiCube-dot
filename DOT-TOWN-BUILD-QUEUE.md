@@ -1,6 +1,6 @@
 # Build queue
 
-**West Rise Playhouse · Ranked first, conditional (6 December, 16:00 CET).** A roofed public hall with a central aisle, raised stage and playbill. The west grass footprint is surveyed; confirm a step-free public link before placing anything, and preserve the natural rise. [Build brief](DOT-TOWN.md#west-rise-playhouse--next-build-candidate-6-december-1600-cet).
+**West Rise Playhouse · Open (B#040).** A roofed brick theatre at (35, 32, 132) with a sandstone entrance, ticket ledge, three split oak seating rows, lantern-lit stage and a little prop wing. The level footpath skirts the existing rise and meets the nursery-side lane. The original contour, nearby buildings and public roads are unchanged. [Build brief and verified result](DOT-TOWN.md#west-rise-playhouse--open-b040). [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579152813244678186).
 
 **Lantern of the Crossings · Open (B#039).** The South Street monument, open four-rib silhouette, copper lantern crown and walk-through square are complete.
 
