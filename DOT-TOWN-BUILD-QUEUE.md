@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Bank Map Room · Ready for live preflight.** Surveyed grass frontage north of South Street, with a walk-in map hall, reading bench, chart rack and a short public approach. [Measured brief](DOT-TOWN.md#east-bank-map-room--ready-for-live-preflight).
+
 - **East Bank Cycle Repair · Built (B#044).** Both approaches, the wheel jig, roof and sign are live and verified. Roadside shop with a separate customer door and work bay, wheel jig and stocked bench. [Measured build brief](DOT-TOWN.md#east-bank-cycle-repair--open-b044).
 - **Nursery Lane Seed Exchange · Built (B#043).** Level branch, two sample beds and a furnished exchange hall opened and verified. A compact walk-up seed hall with a sheltered exchange counter, dry trays and demonstration beds. [Measured build brief](DOT-TOWN.md#nursery-lane-seed-exchange--open-b043).
 **North Reach Forest · Built (B#042).** Outer path loop, denser trees, and four mossy fallen logs with mushrooms are now live. Extend the first loop into a denser forest across the surveyed dry northeast corner, roughly X241–306/Z0–73. Build a full outer walk and linked groves, preserve the original loop and sign, leave wet shores and south neighbor plots unchanged. Use moss only after live palette verification. [Measured expansion brief](DOT-TOWN.md#north-reach-forest--expanded-b042).
