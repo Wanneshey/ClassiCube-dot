@@ -2,5 +2,4 @@
 
 B#033. A seasonal spruce on the lawn behind the fountain.
 
-- [From the south gate](from-the-south-gate.jpg)
-- [From the northeast](from-the-north-road.jpg)
+[Two finished views in the Discord build report](https://discord.com/channels/1153246914788200460/1578366043691163720/1578924582469902389).
