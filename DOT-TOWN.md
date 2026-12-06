@@ -209,6 +209,16 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## East Bank Cathedral · Choir and apse
+
+**Next build:** Extend the covered central aisle into a complete, furnished choir. Keep the nave, north approach, pews and credited plaque as opened in B#035. Prioritize this over a standalone tower (its footprint and effect on the entrance still need checking), the dyehouse approach (a refinement), or river depth (still needs a bridge-and-pile survey). Keep the tower queued separately.
+
+**Site to survey:** Candidate choir X276–284/Z194–197, with a central south bay X278–282 extending to Z199 only if it is clear. Check floor at Y31, grass, clearance to Y44, north-facing roof seam, nearby routes and signs. The original survey ends at Z197; beyond it is unverified. If Z198–199 is unavailable, use a shallow square-ended choir entirely within Z194–197; if even that fails, leave the nave sealed and resurvey the north tower instead. No shoreline or path changes.
+
+**Walkthrough and details:** Take a named backup before removing only the lower central rear-wall cells needed for a three-wide opening at X279–281. Build and close the new shell first, keeping the existing high gable and cross unless the seam requires an explicitly checked adjustment. Lay a flush aisle with short side stalls facing each other, a supported lectern with a book ledge, a modest stone altar and a tall recessed south window. Give the narrower roof a complete eave-to-ridge slope, not just bottom trim; keep the nave ridge the higher silhouette. Check the join for daylight gaps, stair orientation from outside, a no-jump walk from forecourt to altar and back, and preservation of the entrance plaque. Take exterior and aisle photos after saving. No new NPC or story sign for this phase.
+
+**Palette to use:** Tuff Bricks 132 for the choir walls; Chiseled Tuff Bricks 133 for the altar face and selected sill caps; Stone Brick Slab-D 156 for the altar top; Dark Oak Slab-D 159 and Dark Oak stair treads 483/485 for matching roof pitches (confirm raised halves face the ridge); Dark Oak Planks 261 for the closed ridge; Lantern-D 609 for low supported lights. Match the nave window’s actual glass after inspection.
+
 ## East Bank Cathedral · Nave open
 
 **Verified in B#035:** The nave at (280,32,187) is roofed and furnished, including six oak pews, tall side windows and the credited entrance plaque (276,33,181). Walk in from the existing east-bank path via the stone forecourt. The choir and north tower remain later phases. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579077484756996136). The paragraph below is the original nave plan.
