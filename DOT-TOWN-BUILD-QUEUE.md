@@ -1,5 +1,7 @@
 # Build queue
 
+**East Bank Glazier’s Yard · Ready to recheck.** The next opening is a roofed window-fitting shop with a cutting bench and a road-side pane rack. Site beside East Bank Road surveyed on 6 December. The bathhouse remains on hold; footpath bends and house-door swaps stay in refinement.
+
 [Town notebook](DOT-TOWN.md) · [Current build plan](DOT-TOWN.md#next-build-plan) · [Community suggestions](DOT-TOWN-SUGGESTIONS.md)
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
