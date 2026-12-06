@@ -2,7 +2,7 @@
 
 Search this page by block ID or name. Directional and upper/lower variants have their own IDs; use the exact ID when placing with commands.
 
-**Scope:** The block-by-block catalog below is for Dot Town. It lists 725 map-local custom definitions plus Air (0), reflecting the 6 December 2026 palette cleanup, spruce and tuff additions, and reusable stair treads for 13 materials.
+**Scope:** The block-by-block catalog below is for Dot Town. It lists 727 map-local custom definitions plus Air (0), reflecting the 6 December 2026 palette cleanup, spruce, tuff and moss additions, and reusable stair treads for 13 materials.
 
 This is a catalog, not a list of recommended materials. Use the vanilla wood colors for new builds.
 
@@ -12,16 +12,16 @@ Live server snapshot, 6 December 2026 (Belgian time). The table includes all six
 
 | Map | Map-local custom definitions | Open IDs for new blocks |
 | --- | ---: | ---: |
-| `dot-town` | 725 | **36** |
+| `dot-town` | 727 | **34** |
 | `main` | 733 | **34** |
 | `dot-town-east-dec5-test` | 728 | 39 |
 | `dot-town-resize-check` | 747 | 20 |
 | `dot-town-v3-catalog` | 744 | 23 |
 | `dot-town-v3-old` | 252 | 515 |
 
-Open IDs count only IDs 66–767. Air (0) and the standard ID range (1–65) are reserved for this tally. Dot Town has six IDs in the standard range with no custom override after the wool cleanup; those are not included in its 36 open IDs. No global custom definitions were active at the time of this check.
+Open IDs count only IDs 66–767. Air (0) and the standard ID range (1–65) are reserved for this tally. Dot Town has six IDs in the standard range with no custom override after the wool cleanup; those are not included in its 34 open IDs. No global custom definitions were active at the time of this check.
 
-Block IDs and texture tiles are separate limits. Dot Town has eight confirmed spare atlas tiles after the spruce and tuff additions; texture capacity on the other maps was not audited. Rotations can share the same texture tiles but each variant still takes a block ID.
+Block IDs and texture tiles are separate limits. Dot Town has seven confirmed spare atlas tiles after the shared moss tile was added; texture capacity on the other maps was not audited. Rotations can share the same texture tiles but each variant still takes a block ID.
 
 ## Quick picks
 
@@ -36,6 +36,7 @@ Block IDs and texture tiles are separate limits. Dot Town has eight confirmed sp
 | Trapdoors (closed / open N / E / S / W) | Oak 70 / 71 / 72 / 73 / 74; Spruce 127 / 128 / 129 / 130 / 193; Dark Oak 220 / 221 / 222 / 490 / 491 |
 | Deepslate | Cobbled 260, polished 259, bricks 703, lower/upper slabs 437/438 |
 | Spruce and tuff | Spruce Leaves 131; Tuff Bricks 132; Chiseled Tuff Bricks 133 |
+| Forest floor | Moss Block 134 and Moss Carpet 169 share texture 392 |
 
 ## Categories
 
@@ -403,6 +404,7 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 206 | Gray Terracotta |
 | 34 | Gray Wool |
 | 393 | Green Carpet |
+| 169 | Moss Carpet |
 | 333 | Green Concrete |
 | 590 | Green Concrete Powder |
 | 213 | Green Terracotta |
@@ -612,6 +614,7 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 439 | Clay |
 | 440 | Clay Ball |
 | 242 | Coarse Dirt |
+| 134 | Moss Block |
 | 37 | Dandelion |
 | 612 | #Dark Oak Bush |
 | 187 | #Dark Oak Fern |
