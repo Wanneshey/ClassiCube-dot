@@ -211,6 +211,18 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## Next build plan: Nursery Lane Seed Exchange
+
+Nursery Lane Seed Exchange — build brief
+
+Selected for the next eligible :00 build. Planning surveyed only; no blocks changed.
+
+Candidates: Seed Exchange extends the nursery's visitor role without planting another nursery; rail-side cycle repair needs clearer frontage (first site shares path/building cells); river-depth survey is refinement only, outside this scope. The path-bend suggestion belongs to a separately verified refinement; share the existing trail but do not claim new completion. The forest and Christmas tree are finished.
+
+Live survey: X46–61/Z162–176 is all 240 GrassBlock at Y31; all 3,120 cells Y32–44 are Air. Existing Dirt Path X58–59/Y31/Z140–141, then grass at Z142, clear Y32–34 through Z144; 3-wide X57–59/Z145–161 all grass with three blocks of headroom. Remeasure X58–59/Z143–144 and the short final turn. Use a two-wide Dirt Path through the verified corridor, eased inside the spare column at its bottom. Extend no cart road through the nursery. Keep the existing turn, residents, sign and terrace walls/headroom clear.
+
+Walls X49–59/Z165–173; cap X48–60/Z164–174. North open public frontage with recessed counter, broad sheltered entry centered at X56–57 (two-wide over slabs or grade), existing grass elsewhere. Use a low stone-brick base, oak posts, pale birch trim and a shallow matching spruce roof with genuine stair courses, one tucked lantern per occupied room. Leave the entrance visually open, like a small public shop, not a closed house. Exchange hall: two-wide clear aisle, supported shelves for returning and taking packets, shallow rim around bins, no dyes/planks not in vanilla. Drying alcove at rear: slatted raised trays, labeled drawers, work table facing a high window for light; separate end nook/porch with two compact demonstration beds or pots, no real water or overlapping roots. Shelves remain props, not a functional inventory or trading system. One backed lore sign inside approach: “Nursery Lane Seed Exchange. Leave a packet if you have one. Take what you can grow. If it does well, bring a few seeds back.” Use a verified reachable orientation and click test; no NPC/clue system needed. Walk from existing lane without flight, check both routes and aisle and outdoor bed edge; photograph approach and interior; save named before/after. If connection blocked, move within measured parcel only if a verified alternate approach exists or defer; never shift a neighboring build.
+
 ## North Reach Forest · Expanded (B#042)
 
 The outer loop now joins both sides of the original walk. Fifty-seven new spruce and oak trees fill out the dry northeast corner. Four fallen spruce logs carry small patches of moss carpet, with red and brown mushrooms beside them, off the trail. Both joins and the northern stretch were tested on foot. [Build report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579184080703201423).
