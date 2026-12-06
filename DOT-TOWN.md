@@ -211,7 +211,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Next build plan: Bell Meadow Cottages
+## Bell Meadow Cottages · Open (B#048)
+
+**Verified result.** Two furnished homes open at (278,32,205) and (279,32,217) behind East Bank Cathedral. The two-wide Dirt Path continues from the existing spur; both level branches and both legacy doors were walked in and out without flight. The north cottage has a birch-lined room beneath the brick roof, an oak window bench and an unlit stove facing the aisle. The south cottage has a stone roof, a lantern-lit mending table and an alcove by the flower garden. The shared oak bench and its backed sign (272,33,209) were inspected and click-tested. Cathedral, old road and river untouched. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579273944433950730).
 
 **Choice.** Build a quiet residential court south-west of East Bank Cathedral, rather than a fourth consecutive workshop. The rail signal cabin can wait for an identified junction need; the bathhouse still risks duplicating the Wash Yard. Checked the staged suggestion inbox and the separate tracker: doors and sharper footpath bends in existing streets remain refinement work, the river trial is still gated on a disposable copy, and no part of this design directly borrows a submitted proposal. The Christmas tree and Apple Press are already finished.
 
