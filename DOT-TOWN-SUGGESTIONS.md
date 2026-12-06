@@ -4,7 +4,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-- **Large forest with varied terrain.** Survey two open tracts on opposite sides of town for a woodland with gentle rises, winding footpaths, varied tree groups and room for a possible ranger cottage. No site or build has been approved yet.
 
 
 
@@ -18,6 +17,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Will do
+
+- **North Reach Wood.** Accepted the winding woodland walk, gentle grassy rises, varied tree groups and a grassy clearing on the surveyed northeast site. Link it to East Bank Road and leave the shore, roads and neighboring buildings in place. The southwest plot remains undisturbed. A ranger cottage is optional later and is not included in the accepted first walk. [Build brief](DOT-TOWN.md#north-reach-wood--next-build).
 
 
 
