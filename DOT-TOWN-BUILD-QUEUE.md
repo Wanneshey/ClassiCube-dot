@@ -1,5 +1,7 @@
 # Build queue
 
+- **Lower Mill Ropewalk · Ready for live preflight.** A surveyed long craft shed on dry meadow, with end rigs, a separate visitor aisle and a measured footpath from existing cobbles. [Measured brief](DOT-TOWN.md#lower-mill-ropewalk--ready-for-live-preflight).
+
 - **East Bank Map Room · Built (B#045).** Street approach, public survey table, chart rack, brick stair roof and both clickable signs are live. The flush South Street entrance was walked both ways; green moss, blue wool and sandstone mark the woods, river and roads. [Build brief and result](DOT-TOWN.md#east-bank-map-room--open-b045).
 
 - **East Bank Cycle Repair · Built (B#044).** Both approaches, the wheel jig, roof and sign are live and verified. Roadside shop with a separate customer door and work bay, wheel jig and stocked bench. [Measured build brief](DOT-TOWN.md#east-bank-cycle-repair--open-b044).
