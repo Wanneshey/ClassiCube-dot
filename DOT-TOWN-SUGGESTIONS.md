@@ -18,7 +18,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-- **Cathedral.** A verified east-bank site has been selected for a usable nave first, with a possible south choir and low square tower in later phases.
 
 
 - **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. First stretch completed on Far Bank Weaver’s Lane (R#024); survey other public paths before closing.
@@ -39,6 +38,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Done
 
+- **East Bank Cathedral completed.** The nave, choir and northeast bell tower are live and connected to the forecourt (B#035–B#037).
 - **Seasonal spruce at Fountain Garden · Built (B#033).** The removable tree, red and white ornaments and lanterns are live behind the preserved fountain. The existing benches and paths remain open.
 
 - **New numbered story trail (R#026).** The Blanket with No Name is complete: Far Bank Dyehouse, East Road Post Office, Weaver’s Cottage and River-End Warming Room. All four numbered plaques are live and their visitor triggers verified.
