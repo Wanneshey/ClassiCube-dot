@@ -211,6 +211,19 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## South Fields Apple Press · Ready for live preflight
+
+**Choice.** A compact working press house on the Mill Lane edge gives orchard fruit a destination without planting another orchard or taking up the pasture. A signal cabin can wait until there is a specific rail need; the bathhouse still overlaps the Wash Yard. Footpath bends and house doors belong in their own refinements; the East River trial needs a disposable copy. No borrowed idea or story clue is claimed.
+
+**Measured site.** X154–164/Z168–178 at Y31 was 121/121 grass; eave envelope X153–165/Z167–179/Y32–42 was 1,859/1,859 Air. Road starts at X168 along both arrivals. Reserve X165–167/Z173–175 for a three-wide cart apron and X165–167/Z169–170 for a separate two-wide walk; both strips were grass, the clearance above them was 63/63 Air, and the road edge was seven cobble cells. Keep two rows of grass between arrivals where practical. Recheck before edits, stay within the plot and arrivals, and do not touch the orchard, common, millworker cottage or road. If occupied, abandon this alignment and survey another connected plot; do not extend pavement across the pasture.
+
+**Layout.** An 11×11 timber building on a tuff plinth with a warm brick stair roof and two east-facing entries. Put the window sorting bench along the north wall, with a backed wall plaque at reading height and apples on clearly supported trays. In the center-west bay, set a pale stone drip bed beneath a dark timber press frame. Two uprights and a crossbeam frame a visibly joined central screw (try an iron-bar post), a plate on the press load, and a shallow catch tray or oak collecting tub beside the bed. The [Weald & Downland Living Museum apple presses](https://www.wealddown.co.uk/discover/collections/rural-trades-crafts/) are a reference for the timber frame and screw; keep the in-game version a static exhibit. Put the cart intake and empty crate shelf at the south side. Keep the public walk and turnaround beside the press two blocks wide and away from the loading aisle.
+
+**Palette to use.** Tuff Bricks 132 at the plinth; spruce uprights 691 and beams 693/692 as required for their axis; Cut Sandstone 507 for the press bed; Iron Bars Post 566 for the static screw, if visually attached; Apple 119 on the sorting bench if grounded; Brick Slab-D 417 plus matching 633/635 treads for an east–west ridge; oak wall sign 727 with north backing; hanging Lantern-U 610 under a real beam. Recheck orientation and unobstructed roof anchors.
+
+**Walkthrough and save.** Name the pre-save. Walk in from the cobbles through the public entry, stop at the work bench and inspect the press without crossing the cart bay, then test the cart entry separately. Inspect both slopes and indoor ceiling, and verify props sit on their support. Suggested backed plaque: “South Fields Apple Press. Sort the fruit on the window bench. The screw presses the crushed apples over the stone tray; leave empty baskets by the cart door.” Click-test, save, and capture the frontage, press and working aisle. No NPC or working machinery promised.
+
+
 ## Lower Mill Ropewalk · Open (B#046)
 
 **Verified result:** Open at (196,32,239), with its west door at X188 on the two-wide footpath from mill road cobbles. The glazed brick-roofed hall has a fiber bench, two supported laying guides, a finishing bench and a separate south-side visitor aisle lit by three hanging lanterns. Walked from cobbles through the west door to the east opening without flight and click-tested the public oak plaque at (191,33,239). Mine, mill, river and adjacent terrain untouched. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579241893823389696).
