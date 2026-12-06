@@ -209,7 +209,11 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## East Bank Glazier’s Yard · Ready to recheck
+## East Bank Glazier’s Yard · Open (B#038)
+
+From East Bank Road take the stone footway to the customer door or the separate cobbled apron to the two-wide service opening. Clear panes stand upright under the lit rack canopy. The east window lights the cutting bench and its blue sample; the order counter and rear brick kiln are inside. Click the oak plaque at (261, 33, 140). Both approaches, the kiln face, roof and named save were checked.
+
+**Original brief:**
 
 Choose a yard that repairs and fits windows, not a glass factory: show the journey from upright delivery rack to the window-lit cutting bench and out to the order counter. A bathhouse still risks repeating the Wash Yard, and a second market would repeat Bridge Market Hall. The existing footpath-bend and house-door suggestions are refinement work, the dyehouse approach is already done, and a riverbed cut still needs a separate survey. No suggestion credit is required for this original plan.
 
