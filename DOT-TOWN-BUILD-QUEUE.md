@@ -4,6 +4,8 @@
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
 
+- **Next build: East Bank Cathedral · Stage 1 ready.** Open a roofed masonry nave and connected forecourt on the verified grass south of the existing east-bank path. Choir and tower follow only after the first phase is live. [Build brief](DOT-TOWN.md#east-bank-cathedral--stage-1-ready).
+
 **Potters’ Lane Cottages · Built (B#034).** Two small shore-side homes with a measured footpath from South Street Pottery’s apron, an easy raised doorstep, distinct furnished rooms and open shore verges. [Build brief](DOT-TOWN.md#potters-lane-cottages--built).
 
 **Fountain Garden Christmas tree · Built (B#033).** Seasonal spruce, red and white ornaments, lanterns and a removable plaque are live behind the intact fountain. [Build brief and photos](DOT-TOWN.md#fountain-garden-christmas-tree--built).
@@ -55,7 +57,7 @@ Start with a few sketches, then rank them by what the town needs, how much there
 
 **Upcoming ideas, ranked** (sites tentative):
 
-- **Lower East River Boatworks · Next, surveyed.** A dry-bank workshop, repair cradle and visitor approach south of the watermill. No river or map expansion work in this phase. [Build brief](DOT-TOWN.md#lower-east-river-boatworks--dry-yard-phase).
+- **Lower East River Boatworks · Built.** A dry-bank workshop, repair cradle and visitor approach south of the watermill. No river or map expansion work in this phase. [Build brief](DOT-TOWN.md#lower-east-river-boatworks--dry-yard-phase).
 
 - **Far Bank Dyehouse · Open (B#027).** Working rooms, drying rack and Blanket 1/4 are live. The remaining three numbered stops are open (B#028 and R#026). [Story plan and photos](DOT-TOWN.md#far-bank-dyehouse--the-blanket-with-no-name-stage-1).
 - **River-End Warming Room · Open (B#028).** Public hearth, seats, porch and Blanket 4/4 are live. All four accessible story stops are now open (R#026). [Room and clue plan](DOT-TOWN.md#river-end-warming-room--the-blanket-with-no-name-stage-2).
