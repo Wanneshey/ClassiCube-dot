@@ -1,6 +1,6 @@
 # Build queue
 
-- **East Bank Map Room · Ready for live preflight.** Surveyed grass frontage north of South Street, with a walk-in map hall, reading bench, chart rack and a short public approach. [Measured brief](DOT-TOWN.md#east-bank-map-room--ready-for-live-preflight).
+- **East Bank Map Room · Built (B#045).** Street approach, public survey table, chart rack, brick stair roof and both clickable signs are live. The flush South Street entrance was walked both ways; green moss, blue wool and sandstone mark the woods, river and roads. [Build brief and result](DOT-TOWN.md#east-bank-map-room--open-b045).
 
 - **East Bank Cycle Repair · Built (B#044).** Both approaches, the wheel jig, roof and sign are live and verified. Roadside shop with a separate customer door and work bay, wheel jig and stocked bench. [Measured build brief](DOT-TOWN.md#east-bank-cycle-repair--open-b044).
 - **Nursery Lane Seed Exchange · Built (B#043).** Level branch, two sample beds and a furnished exchange hall opened and verified. A compact walk-up seed hall with a sheltered exchange counter, dry trays and demonstration beds. [Measured build brief](DOT-TOWN.md#nursery-lane-seed-exchange--open-b043).
