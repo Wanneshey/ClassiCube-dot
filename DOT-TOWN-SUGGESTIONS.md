@@ -4,6 +4,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
+- **Cathedral.** Consider a standalone stone landmark after checking a site, skyline impact, and whether it can be built in useful stages.
+
 - **Shape the East River bed.** Consider shallower margins and a deeper channel in selected spots, pending a survey of water behavior and clearances from crossings and waterworks.
 
 - **Vary East River bed and bank materials.** Consider scattered sand and gravel patches, not a continuous border. Test alongside the depth proposal in an unobstructed reach.
