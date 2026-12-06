@@ -209,7 +209,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## East Bank Cathedral · Choir and apse
+## East Bank Cathedral · Choir open
+
+**Verified in B#036:** The nine-wide south choir (X276–284/Z194–199) is roofed and furnished. The three-wide stone arch joins the nave on the same level; the south window, oak stalls, small lectern and lantern-lit altar are in use. The foreground roof has a complete stepped slope and lower ridge. The north tower remains a future phase. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579091600318013491). The brief below is the original choir plan.
 
 **Next build:** Extend the covered central aisle into a complete, furnished choir. Keep the nave, north approach, pews and credited plaque as opened in B#035. Prioritize this over a standalone tower (its footprint and effect on the entrance still need checking), the dyehouse approach (a refinement), or river depth (still needs a bridge-and-pile survey). Keep the tower queued separately.
 
