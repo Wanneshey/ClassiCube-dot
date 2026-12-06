@@ -209,7 +209,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Potters’ Lane Cottages · Ready
+## Potters’ Lane Cottages · Built
+
+**Verified live in B#034.** Brick cottage (303,33,156) and lime cottage (311,32,157) both finished, with offset stair-tread roofs, two walk-through doors, furnished rooms and planted rear gardens. The lane joins the east pottery apron at (311,31,126); a flush stone landing lets visitors ascend the brick stoop without jumping. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1578940145925619792). The brief below is the original plan.
 
 Two small homes on the clear plot south of the pottery (X299–315/Z151–168). A two-wide path ties the doors back to the existing South Street Pottery apron via its east side. Preserve the pottery yard, infirmary garden and clear shoreline verge.
 
