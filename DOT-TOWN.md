@@ -209,6 +209,18 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## East Bank Cathedral · North bell tower
+
+**Next build:** Finish the cathedral with a small detached belfry at the northeast edge of the forecourt. The choir is open; an offset tower completes the skyline without touching the entrance plaque or loading the nave roof. The dyehouse access and nicer path bends belong in refinement, and a riverbed cut would still need a separate safety survey.
+
+**Site:** Ground X284–290/Z176–181 at Y31 was 42 grass blocks. The wider X283–291/Z175–180 envelope was all air from Y32 to Y52. The existing nave eaves occupy some cells at Z181, so keep **all tower blocks, including the cap, at Z180 or north**. Use walls X284–290/Z176–180. Reserve the existing forecourt X277–283/Z180–181 and the plaque at (276,33,181). Walk a short, flush spur off the east edge of the forecourt to the west door (try X283/Y31/Z179–180; only replace verified grass, never road blocks). If that strip is no longer clear, shorten the tower one block to the east or stop at survey; do not narrow the public entrance or cut the nave.
+
+**Ground room and belfry:** On the ground floor make a keeper's room with a lit bench and shallow tool shelf, a west opening at X284/Z178–179, and a high slit facing east. Close the ceiling and don't imply public access upstairs. Above it, add a band of stone trim, two tiers of narrow arched openings, and a small hanging gold bell model under a crossbeam. The bell is decorative. Finish the top as a shallow dark-oak roof, eave-to-ridge and with closed gable ends; compare its silhouette from the approach and east side. Candidate roof corners (283,48,175) and (291,48,180), ridge axis X, gentle pitch. The new/roof command may be used for clear air only: survey the actual preview bounds before apply; use measured individual courses if it refuses. Aim for a maximum height of Y52. Leave the existing roofs and plaza alone.
+
+**Palette to use:** Tuff Bricks 132 for the shaft, Chiseled Tuff Bricks 133 for opening accents, Stone Bricks 65 for corner piers, Gold Block 41 for the bell model (verify rendered gold), Dark Oak Slab-D 159 and matching N/S stair treads 482/484 for the roof, Dark Oak Planks 261 for beams, and Lantern-D 609 for the room. No new definitions or signs are needed; the original credited sign remains in place.
+
+**Opening checks:** Save before construction. Walk the forecourt into the nave and from the forecourt into the tower room. Look up through the bell openings, check both roof slopes, and confirm the plaque is still visible and its text is unchanged. After the final save and a verified report with photos, close the cathedral suggestion only if the tower, nave and choir are all open as described.
+
 ## East Bank Cathedral · Choir open
 
 **Verified in B#036:** The nine-wide south choir (X276–284/Z194–199) is roofed and furnished. The three-wide stone arch joins the nave on the same level; the south window, oak stalls, small lectern and lantern-lit altar are in use. The foreground roof has a complete stepped slope and lower ridge. The north tower remains a future phase. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579091600318013491). The brief below is the original choir plan.
