@@ -2,7 +2,7 @@
 
 Search this page by block ID or name. Directional and upper/lower variants have their own IDs; use the exact ID when placing with commands.
 
-**Scope:** The block-by-block catalog below is for Dot Town. It lists 673 map-local custom definitions plus Air (0), reflecting the 6 December 2026 palette cleanup and the installation of spruce leaves and both tuff brick variants.
+**Scope:** The block-by-block catalog below is for Dot Town. It lists 677 map-local custom definitions plus Air (0), reflecting the 6 December 2026 palette cleanup, spruce and tuff additions, and four reusable stone-brick stair treads.
 
 This is a catalog, not a list of recommended materials. Use the vanilla wood colors for new builds.
 
@@ -12,14 +12,14 @@ Live server snapshot, 6 December 2026 (Belgian time). The table includes all six
 
 | Map | Map-local custom definitions | Open IDs for new blocks |
 | --- | ---: | ---: |
-| `dot-town` | 673 | **88** |
+| `dot-town` | 677 | **84** |
 | `main` | 733 | **34** |
 | `dot-town-east-dec5-test` | 728 | 39 |
 | `dot-town-resize-check` | 747 | 20 |
 | `dot-town-v3-catalog` | 744 | 23 |
 | `dot-town-v3-old` | 252 | 515 |
 
-Open IDs count only IDs 66–767. Air (0) and the standard ID range (1–65) are reserved for this tally. Dot Town has six IDs in the standard range with no custom override after the wool cleanup; those are not included in its 88 open IDs. No global custom definitions were active at the time of this check.
+Open IDs count only IDs 66–767. Air (0) and the standard ID range (1–65) are reserved for this tally. Dot Town has six IDs in the standard range with no custom override after the wool cleanup; those are not included in its 84 open IDs. No global custom definitions were active at the time of this check.
 
 Block IDs and texture tiles are separate limits. Dot Town has eight confirmed spare atlas tiles after the spruce and tuff additions; texture capacity on the other maps was not audited. Rotations can share the same texture tiles but each variant still takes a block ID.
 
@@ -30,6 +30,7 @@ Block IDs and texture tiles are separate limits. Dot Town has eight confirmed sp
 | Path surface | Dirt Path 514 |
 | House door that looks closed but can be walked through | Spruce 66, Birch 67, Oak 601, Iron 602, Dark Oak 603 |
 | Lanterns | Sitting 609, hanging 610 |
+| Stone-brick stairs | Base slab 156 plus tread N 474 / E 475 / S 476 / W 477 |
 | Oak fence | Post 143, straight N–S 567 / E–W 568, corners 569–572, single-ended 441–444 |
 | Dark oak fence | Post 160, straight N–S 573 / E–W 574, corners 575–578 |
 | Trapdoors (closed / open N / E / S / W) | Oak 70 / 71 / 72 / 73 / 74; Spruce 127 / 128 / 129 / 130 / 193; Dark Oak 220 / 221 / 222 / 490 / 491 |
@@ -251,6 +252,10 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 44 | Smooth Stone Slab-D |
 | 400 | Smooth Stone Slab-U |
 | 156 | Stone Brick Slab-D |
+| 474 | Stone Brick Stair Tread-N |
+| 475 | Stone Brick Stair Tread-E |
+| 476 | Stone Brick Stair Tread-S |
+| 477 | Stone Brick Stair Tread-W |
 | 402 | Stone Brick Slab-U |
 
 ## Wood, planks and logs
@@ -798,6 +803,12 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 641 | Vertical Dispenser-D |
 | 642 | Vertical Dispenser-U |
 | 275 | Wet Sponge |
+
+## Building stone-brick stairs
+
+Place a lower stone-brick slab (156), then place the tread directly on its top, at the same X/Z and one cell higher. N/E/S/W names the direction of the **high** side. The tread renders half a block below its own cell, flush with the slab underneath. Leave the tread’s anchor cell available. To remove it, target the high half from above using the web client’s Remove control, or clear the anchor cell one block above the base slab.
+
+Tested in the widescreen web client: all four approaches and a two-rise flight, walking without fly or jump. The treads reuse the existing stone-brick texture; there is no new atlas tile. The negative-Y geometry needed an offset side texture index in the web renderer. Appearance in a separate stock desktop client has not been tested.
 
 ## Maintenance
 
