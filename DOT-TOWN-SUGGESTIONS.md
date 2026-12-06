@@ -4,6 +4,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
+- **Large forest with varied terrain.** Survey two open tracts on opposite sides of town for a woodland with gentle rises, winding footpaths, varied tree groups and room for a possible ranger cottage. No site or build has been approved yet.
+
 
 
 - **Shape the East River bed.** Consider shallower margins and a deeper channel in selected spots, pending a survey of water behavior and clearances from crossings and waterworks.
