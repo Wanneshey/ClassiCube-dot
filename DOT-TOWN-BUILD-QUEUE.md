@@ -4,7 +4,7 @@
 
 Start with a few sketches, then rank them by what the town needs, how much there is to discover on foot, whether a good site is open, and whether the palette can do the small details. Work up the winner room by room. Leave the other ideas in the queue until there’s a good reason to build them.
 
-**Next build: Potters’ Lane Cottages · Ready.** Two small shore-side homes with a measured footpath from South Street Pottery’s apron, an easy raised doorstep, distinct furnished rooms and open shore verges. [Build brief](DOT-TOWN.md#potters-lane-cottages--ready).
+**Potters’ Lane Cottages · Built (B#034).** Two small shore-side homes with a measured footpath from South Street Pottery’s apron, an easy raised doorstep, distinct furnished rooms and open shore verges. [Build brief](DOT-TOWN.md#potters-lane-cottages--built).
 
 **Fountain Garden Christmas tree · Built (B#033).** Seasonal spruce, red and white ornaments, lanterns and a removable plaque are live behind the intact fountain. [Build brief and photos](DOT-TOWN.md#fountain-garden-christmas-tree--built).
 
