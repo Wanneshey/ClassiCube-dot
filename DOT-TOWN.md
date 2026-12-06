@@ -211,6 +211,18 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## Next build plan: East Bank Cycle Repair
+
+Selected for next eligible :00 build. Planning rechecked the live plot without edits.
+
+Choice: A proper staffed-looking repair shop complements the old Platform Cycle Shelter (which parks bikes and has a public pump) and gives East Bank Road a street-facing service. A woodland caretaker's hut can wait without crowding the new woods. The East River depth proposal needs a disposable copy test before any trial, and the public-bend proposal remains separate refinement work. The Seed Exchange is finished.
+
+Site: X255–267/Z123–134 is 156 GrassBlock at Y31 and 2,028 Air at Y32–44. North existing cobbles X259–260/Z121; clear grass and headroom X259–260/Z122–124 for visitor approach. East existing road at X268/Z127–130; nine grass X265–267/Z128–130 and clear Y32–34 through X268. Keep both streets, neighboring buildings and their routes unchanged. Walls X257–264/Z125–133; eaves X256–265/Z124–134; floor at grade. Recheck full envelope, two-block neighbor gap and both connections before a named backup and edits. If occupied, hold and survey another road-served east-bank lot; no clearing an established build.
+
+Build: Stone-brick plinth with pale buff or birch infill, vertical dark oak or oak framing, north window and recessed visitor door X259–260, and a distinct east wheeling bay at Z128–130. Use a matched brick stair roof and a contrasting ridge within bounds, with the overhang sheltering the drip edge rather than blocking the apron. No active water or moving contraption. Put a worn rectangular unloading surface on the east turnout, never the existing road. Set a small street-facing sample/shop plaque and a lantern behind the doorway. Inside, keep a continuous two-block public aisle. Give the bay a supported wheel truing jig with a visible rim, hub and grounded foot or bench; the rear bench gets drawers and hanging spare parts, the north counter a small order pad or laid-out tools. Avoid an impossible giant wheel if sightlines are tight; a compact rim in a rack with a separate visible hub reads better. Never oversell it as a working trade or repair mechanic.
+
+Suggested backed sign: “East Bank Cycle Repair. Wheel through the wide door. Leave loose spokes on the bench, not in the road.” Click-test the live text. Walk both thresholds and check the whole aisle, visible tool supports and roof seams. Save final and photograph street, service bay, and workbench. No new NPC or story clue required.
+
 ## Nursery Lane Seed Exchange · Open (B#043)
 
 Opened the Nursery Lane Seed Exchange at (54,32,169), with a grade-level branch from the old lane, timber porch, sample beds, packet shelves, sorting table and window drying trays. Walked the approach, doorway and garden path without flight, and clicked the backed sign at (54,33,166). The finished pitched roof uses matching dark-oak stairs. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579197944459039013).
