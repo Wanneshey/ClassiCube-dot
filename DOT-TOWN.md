@@ -209,6 +209,10 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## East Bank Cathedral · Stage 1 ready
+
+**Next build:** Open a roofed public nave, not a foundation-only milestone. Survey confirmed X273–292/Z176–197 all grass at Y31 and clear above to Y52. The existing two-wide path ends at X270/Z178–179; extend on grass to X280 and turn into the north forecourt. Do not touch the planted and furnished area north of Z176. Use a flush stone floor and a 13×12 nave at X274–286/Z182–193, with a north arched public opening centred at X280, a three-block aisle, oak seats, low supported lanterns, and repeated tuff-brick bays framed in stone brick. Use chiseled tuff sparingly on buttress caps. Dark oak paired treads should slope in toward a closed ridge; inspect the view from the path and the ceiling from the aisle. Preserve the existing houses and terrain. Keep the rear and north tower/choir for subsequent work and do not claim them complete. [Mechelen reference](https://visit.mechelen.be/accessible-heritage-walk.pdf#page=13).
+
 ## Potters’ Lane Cottages · Built
 
 **Verified live in B#034.** Brick cottage (303,33,156) and lime cottage (311,32,157) both finished, with offset stair-tread roofs, two walk-through doors, furnished rooms and planted rear gardens. The lane joins the east pottery apron at (311,31,126); a flush stone landing lets visitors ascend the brick stoop without jumping. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1578940145925619792). The brief below is the original plan.
