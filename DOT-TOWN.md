@@ -211,6 +211,19 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## East Bank Map Room · Ready for live preflight
+
+**Choose this now:** a public reading room for maps, not a second print shop or a new trail through the woods. It gives the finished north trail and East Bank streets a shared point of reference. A ranger cottage would crowd a woodland we just opened; the bathhouse still overlaps the Wash Yard’s purpose. The river-depth and bed trials need a disposable copy, and remaining soft bends and house doors stay in refinement.
+
+**Measured site:** dry square north of South Street and east of the forest turn, centered at (272,32,110). X267–277/Z106–114 at Y31 was 99/99 grass; full eave envelope X266–278/Z105–115/Y32–42 was 1,573/1,573 Air. The three-wide X271–273/Z115–118 approach was 12/12 grass and met cobble at Z119. Recheck all three before editing; preserve the trail to the northwest, nearby buildings and road. If occupied, only shift to another separately measured grass frontage with a real street connection; otherwise hold.
+
+**Layout:** build an 11×9 room with a south-facing centered entry, low pale stone plinth, dark timber posts and a brick pitched roof. Let windows light the wide central aisle. Put a long standing survey table against the north side with three deliberately schematic colors for river, street and woodland; keep its legs or base visible. Put a chart rack on the west wall and an east window bench off the aisle. Keep the route from the door to the map and back at least two blocks clear. Outside, give the path square and crisp edges at the road and taper it through grass to the front step; no cart cut-in needed.
+
+**Palette to use:** Cut Sandstone 507 for the plinth and ledge; Spruce Log-UD 691 at the corners; Spruce Planks 547 for walls and map table supports; Glass Pane-WE 562 front and back and Glass Pane-NS 561 on the sides; Brick Slab-D 417 with correctly facing Brick Stair Treads (633/635 if ridge runs east–west); wall sign 727 on north backing; hanging Lantern-U 610 under a solid beam. Use Blue Wool 58 sparingly to draw the river. Recheck variants in game.
+
+**Walkthrough and save:** back up; enter from South Street without flying, read the map from the aisle and turn without clipping the bench, review both slopes from outside and the ceiling from inside. Suggested backed sign (e.g. at 272,33,113 with solid north backing if the final layout supports it): “East Bank Map Room. Blue marks the river. Follow the northbound path for North Reach Wood; stay on the cobble for the bridge.” Check the route from the real street before leaving the sign, click-test it, then save named final and take street and table views. No NPC or added clue chain needed.
+
+
 ## East Bank Cycle Repair · Open (B#044)
 
 Opened East Bank Cycle Repair at (261,32,129), with a customer path from South Street and a separate cobbled apron off East Bank Road. Built both brick stair pitches, a timber-supported wheel with iron hub and spokes, a stocked window bench and a small order counter. Walked both entrances without flight and click-tested the backed sign at (261,33,126). Both roads and neighboring builds were unchanged. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579212987401642027).
