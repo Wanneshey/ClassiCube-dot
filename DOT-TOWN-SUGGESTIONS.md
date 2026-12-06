@@ -16,7 +16,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-- **Far-bank road to the dyehouse.** Accepted in part: the east expansion, extended South Street crossing and short East Bank Road are open. Keep the riverside footpath separate; verify the final dyehouse frontage connection.
 
 
 
@@ -37,6 +36,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **Far Bank Dyehouse road connection · R#034.** The accepted east expansion, South Street crossing and East Bank Road are open. A separate cobble cart spur now leads from South Street to the dyehouse turning apron, with the old footpath and original entrance left intact.
 
 - **Dry-bank material trial · R#028.** Two small surface patches are live below the boatworks landing. The water depth, reeds, dock and footpath were left unchanged. The riverbed trial is separate and still pending.
 
