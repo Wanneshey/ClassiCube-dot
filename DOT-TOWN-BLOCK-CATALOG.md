@@ -2,7 +2,7 @@
 
 Search this page by block ID or name. Directional and upper/lower variants have their own IDs; use the exact ID when placing with commands.
 
-**Scope:** The block-by-block catalog below is for Dot Town. It lists 677 map-local custom definitions plus Air (0), reflecting the 6 December 2026 palette cleanup, spruce and tuff additions, and four reusable stone-brick stair treads.
+**Scope:** The block-by-block catalog below is for Dot Town. It lists 725 map-local custom definitions plus Air (0), reflecting the 6 December 2026 palette cleanup, spruce and tuff additions, and reusable stair treads for 13 materials.
 
 This is a catalog, not a list of recommended materials. Use the vanilla wood colors for new builds.
 
@@ -12,14 +12,14 @@ Live server snapshot, 6 December 2026 (Belgian time). The table includes all six
 
 | Map | Map-local custom definitions | Open IDs for new blocks |
 | --- | ---: | ---: |
-| `dot-town` | 677 | **84** |
+| `dot-town` | 725 | **36** |
 | `main` | 733 | **34** |
 | `dot-town-east-dec5-test` | 728 | 39 |
 | `dot-town-resize-check` | 747 | 20 |
 | `dot-town-v3-catalog` | 744 | 23 |
 | `dot-town-v3-old` | 252 | 515 |
 
-Open IDs count only IDs 66–767. Air (0) and the standard ID range (1–65) are reserved for this tally. Dot Town has six IDs in the standard range with no custom override after the wool cleanup; those are not included in its 84 open IDs. No global custom definitions were active at the time of this check.
+Open IDs count only IDs 66–767. Air (0) and the standard ID range (1–65) are reserved for this tally. Dot Town has six IDs in the standard range with no custom override after the wool cleanup; those are not included in its 36 open IDs. No global custom definitions were active at the time of this check.
 
 Block IDs and texture tiles are separate limits. Dot Town has eight confirmed spare atlas tiles after the spruce and tuff additions; texture capacity on the other maps was not audited. Rotations can share the same texture tiles but each variant still takes a block ID.
 
@@ -256,6 +256,54 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 | 475 | Stone Brick Stair Tread-E |
 | 476 | Stone Brick Stair Tread-S |
 | 477 | Stone Brick Stair Tread-W |
+| 478 | Oak Stair Tread-N |
+| 479 | Oak Stair Tread-E |
+| 480 | Oak Stair Tread-S |
+| 481 | Oak Stair Tread-W |
+| 482 | Dark Oak Stair Tread-N |
+| 483 | Dark Oak Stair Tread-E |
+| 484 | Dark Oak Stair Tread-S |
+| 485 | Dark Oak Stair Tread-W |
+| 486 | Cobblestone Stair Tread-N |
+| 487 | Cobblestone Stair Tread-E |
+| 488 | Cobblestone Stair Tread-S |
+| 489 | Cobblestone Stair Tread-W |
+| 625 | Cobbled Deepslate Stair Tread-N |
+| 626 | Cobbled Deepslate Stair Tread-E |
+| 627 | Cobbled Deepslate Stair Tread-S |
+| 628 | Cobbled Deepslate Stair Tread-W |
+| 629 | Sandstone Stair Tread-N |
+| 630 | Sandstone Stair Tread-E |
+| 631 | Sandstone Stair Tread-S |
+| 632 | Sandstone Stair Tread-W |
+| 633 | Brick Stair Tread-N |
+| 634 | Brick Stair Tread-E |
+| 635 | Brick Stair Tread-S |
+| 636 | Brick Stair Tread-W |
+| 649 | Nether Brick Stair Tread-N |
+| 650 | Nether Brick Stair Tread-E |
+| 651 | Nether Brick Stair Tread-S |
+| 652 | Nether Brick Stair Tread-W |
+| 653 | Quartz Stair Tread-N |
+| 654 | Quartz Stair Tread-E |
+| 655 | Quartz Stair Tread-S |
+| 656 | Quartz Stair Tread-W |
+| 657 | Purpur Stair Tread-N |
+| 658 | Purpur Stair Tread-E |
+| 659 | Purpur Stair Tread-S |
+| 660 | Purpur Stair Tread-W |
+| 661 | Prismarine Stair Tread-N |
+| 662 | Prismarine Stair Tread-E |
+| 663 | Prismarine Stair Tread-S |
+| 664 | Prismarine Stair Tread-W |
+| 731 | Prismarine Brick Stair Tread-N |
+| 732 | Prismarine Brick Stair Tread-E |
+| 733 | Prismarine Brick Stair Tread-S |
+| 738 | Prismarine Brick Stair Tread-W |
+| 739 | Dark Prismarine Stair Tread-N |
+| 740 | Dark Prismarine Stair Tread-E |
+| 744 | Dark Prismarine Stair Tread-S |
+| 745 | Dark Prismarine Stair Tread-W |
 | 402 | Stone Brick Slab-U |
 
 ## Wood, planks and logs
@@ -809,6 +857,27 @@ Most orientation codes are literal: N/E/S/W are cardinal directions, NS and WE a
 Place a lower stone-brick slab (156), then place the tread directly on its top, at the same X/Z and one cell higher. N/E/S/W names the direction of the **high** side. The tread renders half a block below its own cell, flush with the slab underneath. Leave the tread’s anchor cell available. To remove it, target the high half from above using the web client’s Remove control, or clear the anchor cell one block above the base slab.
 
 Tested in the widescreen web client: all four approaches and a two-rise flight, walking without fly or jump. The treads reuse the existing stone-brick texture; there is no new atlas tile. The negative-Y geometry needed an offset side texture index in the web renderer. Appearance in a separate stock desktop client has not been tested.
+
+
+### Slab and tread IDs by material
+
+| Material | Lower slab | N | E | S | W |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Stone Brick | 156 | 474 | 475 | 476 | 477 |
+| Oak | 158 | 478 | 479 | 480 | 481 |
+| Dark Oak | 159 | 482 | 483 | 484 | 485 |
+| Cobblestone | 50 | 486 | 487 | 488 | 489 |
+| Cobbled Deepslate | 437 | 625 | 626 | 627 | 628 |
+| Sandstone | 415 | 629 | 630 | 631 | 632 |
+| Brick | 417 | 633 | 634 | 635 | 636 |
+| Nether Brick | 419 | 649 | 650 | 651 | 652 |
+| Quartz | 421 | 653 | 654 | 655 | 656 |
+| Purpur | 425 | 657 | 658 | 659 | 660 |
+| Prismarine | 429 | 661 | 662 | 663 | 664 |
+| Prismarine Brick | 431 | 731 | 732 | 733 | 738 |
+| Dark Prismarine | 433 | 739 | 740 | 744 | 745 |
+
+Each row has a matching existing lower slab and a stair counterpart in Java 26.3. All twelve new material pairs were visually checked in Dot Town’s web client; the four-direction walking and two-rise tests used the original stone-brick design. No texture tiles were added.
 
 ## Maintenance
 
