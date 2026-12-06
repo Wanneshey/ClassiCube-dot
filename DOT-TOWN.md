@@ -211,7 +211,11 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Next build plan: East Bank Cycle Repair
+## East Bank Cycle Repair · Open (B#044)
+
+Opened East Bank Cycle Repair at (261,32,129), with a customer path from South Street and a separate cobbled apron off East Bank Road. Built both brick stair pitches, a timber-supported wheel with iron hub and spokes, a stocked window bench and a small order counter. Walked both entrances without flight and click-tested the backed sign at (261,33,126). Both roads and neighboring builds were unchanged. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579212987401642027).
+
+**Original brief**
 
 Selected for next eligible :00 build. Planning rechecked the live plot without edits.
 
