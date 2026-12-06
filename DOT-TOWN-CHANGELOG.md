@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 6 December 2026
 
+- **14:20 CET · Refinement · Railway Lending Room roof (R#036).** Refit all six exposed cobbled-deepslate runs into matching stair courses from eaves to ridge, X60–70/Z97–106. The original slab trim, ridge, glazed gables and 42-block spruce ceiling stayed intact. The roof was checked from both sides and inside, then saved as `lending-roof-r036`. Took 47s (14:19:39–14:20:26 CET). [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579125368231694346).
+
 - **14:00 CET · Build · East Bank Glazier’s Yard (B#038).** Opened a window-fitting workshop beside East Bank Road (X252–260, Z140–150), with a separate stone footway and cobbled service apron. Inside are a window-lit cutting bench, blue glass sample, order counter and rear lit kiln. Outside, a lantern and deepslate canopy shelter the upright pane rack. Both entrances were walked, the new oak sign (261, 33, 140) click-tested, and the roof inspected from inside and out. Named save `east-bank-glazier-b038`. Took 3m 34s (13:56:54–14:00:28 CET). [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579120343434526750).
 
 - **13:40 CET · Refinement · Village Print Room roof (R#035).** Replaced the exposed full-block edges with matching cobbled deepslate stair courses on both slopes from eaves to ridge, and along both lower returns. The low eave trim, solid ridge and hip corners stayed in place. The press room ceiling remained intact; verified outside and in, then saved as `print-room-roof-refined`. [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579115337276723360).
