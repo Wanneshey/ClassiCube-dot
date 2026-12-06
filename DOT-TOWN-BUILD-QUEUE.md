@@ -1,6 +1,6 @@
 # Build queue
 
-**East Bank Glazier’s Yard · Ready to recheck.** The next opening is a roofed window-fitting shop with a cutting bench and a road-side pane rack. Site beside East Bank Road surveyed on 6 December. The bathhouse remains on hold; footpath bends and house-door swaps stay in refinement.
+**East Bank Glazier’s Yard · Open (B#038).** A roofed window-fitting shop, covered pane rack, lit kiln and separate foot/cart approaches are live beside East Bank Road. The bathhouse remains on hold; footpath bends and house-door swaps stay in refinement.
 
 [Town notebook](DOT-TOWN.md) · [Current build plan](DOT-TOWN.md#next-build-plan) · [Community suggestions](DOT-TOWN-SUGGESTIONS.md)
 
