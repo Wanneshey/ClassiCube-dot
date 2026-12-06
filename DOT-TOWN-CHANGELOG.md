@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 6 December 2026
 
+- **10:44 CET · Refinement · South Street Pottery eaves (R#031).** Replaced both outer dark-oak plank runs with matching inward-high stair courses (X302 and X313, Z127–137), keeping the spruce roof, glazing, interior ceiling and kiln approach. Checked both sides and the workshop ceiling. Backup `pottery-eaves-r031`. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579071022521524297).
+
 - **02:04 CET · Build · Potters’ Lane Cottages (B#034).** Joined the South Street Pottery apron to two finished waterfront homes with a Dirt Path lane. The brick cottage at (303,33,156) has a stone-brick stair stoop, dark-oak tread roof and chair beside a lantern-lit worktable. The lime cottage at (311,32,157) has an offset oak tread roof with a spruce ridge and its own workbench. A gravel passage links the planted rear gardens; both doors and the stoop were walked without jumping. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1578940145925619792).
 
 - **01:02 CET · Build · Fountain Garden Christmas tree (B#033).** Seasonal spruce, six wool ornaments, three lanterns and a verified plaque are live on the lawn behind the existing fountain. The fountain, stone cat, beds, fence and routes were preserved. Named backup: `fountain-christmas-tree-b033`. Duration: 4m 43s (00:57:52–01:02:35 CET, Discord Start to End). [Finished views](https://discord.com/channels/1153246914788200460/1578366043691163720/1578924582469902389).
