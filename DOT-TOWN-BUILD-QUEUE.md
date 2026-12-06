@@ -1,5 +1,7 @@
 # Build queue
 
+- **South Fields Apple Press · Ready for live preflight.** Surveyed Mill Lane frontage, with separate cart and foot approaches, a static timber screw press and a stocked sorting bench. [Measured brief](DOT-TOWN.md#south-fields-apple-press--ready-for-live-preflight).
+
 - **Lower Mill Ropewalk · Built (B#046).** The dry meadow hall is open, with fiber bench, twin laying guides, finishing station and a separate lantern-lit visitor aisle. The cobble-to-hall path and backed sign were verified. [Brief and result](DOT-TOWN.md#lower-mill-ropewalk--open-b046).
 
 - **East Bank Map Room · Built (B#045).** Street approach, public survey table, chart rack, brick stair roof and both clickable signs are live. The flush South Street entrance was walked both ways; green moss, blue wool and sandstone mark the woods, river and roads. [Build brief and result](DOT-TOWN.md#east-bank-map-room--open-b045).
