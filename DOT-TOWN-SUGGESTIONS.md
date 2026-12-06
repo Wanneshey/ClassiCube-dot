@@ -15,7 +15,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-- **East River depth trial.** Survey a single unobstructed reach first. If water behavior and clearances are verified, try a shallow margin and deeper middle there only. Leave bridges, landing piles, waterworks and the rest of the river untouched; no river work is verified yet.
+- **East River depth trial.** Survey a single unobstructed reach first. If water behavior and clearances are verified, try a shallow margin and deeper middle there only. Leave bridges, landing piles, waterworks and the rest of the river untouched. The measured reach is two blocks deep over dirt; no world edits. Test still-water behavior and rollback in a disposable copy before touching the live river.
 
 
 
