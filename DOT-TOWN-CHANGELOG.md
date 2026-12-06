@@ -4,6 +4,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Dot Town Notebook](DOT-TOWN.md)
 
+# 6 December 2026
+
+- **01:02 CET · Build · Fountain Garden Christmas tree (B#033).** Seasonal spruce, six wool ornaments, three lanterns and a verified plaque are live on the lawn behind the existing fountain. The fountain, stone cat, beds, fence and routes were preserved. Named backup: `fountain-christmas-tree-b033`. Duration: 4m 43s (00:57:52–01:02:35 CET, Discord Start to End). [Finished views](https://discord.com/channels/1153246914788200460/1578366043691163720/1578924582469902389).
+
 # 5 December 2026
 
 - **17:29 · Refinement · R#026:** Opened all four stops of The Blanket with No Name. Added flush east-backed Blanket 2/4 (622) by the post-office lobby window at (248, 33, 128), and Blanket 3/4 (623) beside Veerle’s loom at (247, 33, 209). Verified all four message triggers on foot, including the original suggestion credit on 1, and surveyed the existing connected path from the dyehouse to the warming room. No old plaques, NPCs, terrain or other buildings changed. Backup 261 (pre-edit 260). Took 3m 38s (17:25:38–17:29:16 CET). [Post office](images/buildings/east-road-post-office/2026-12-05-R026-post-office.jpg) · [Weaver’s loom](images/buildings/far-bank-weavers-lane/2026-12-05-R026-weavers-loom.jpg) · [Far-bank route](images/buildings/far-bank-footway/2026-12-05-R026-trail-path.jpg)
