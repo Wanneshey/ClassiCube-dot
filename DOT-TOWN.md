@@ -221,6 +221,8 @@ Keep the original B#041 loop and oak plaque as the entrance walk. The user's fol
 - **Palette to use.** Spruce upright 691, Spruce Leaves 131, Oak upright 17, Oak Leaves 18, Dirt Path 514, Fern 185, Mossy Cobblestone 48, and Grass Block 2. Add the actual Moss Block and Moss Carpet only after palette handoff confirms IDs and geometry in-game. Keep high canopy out of marked buildings and the lower layer off the road and routes.
 - **Verification.** Use a named pre-edit backup. Compare the final silhouette from the approach and river and inspect the wet margins from above. Test both loop junctions, the sunlit clearing and the long walk back. The previous plaque and credit remain in place. Save, capture a broad overview and a ground-level woodland view, and report only what is finished.
 
+**Moss handoff, verified in D#011.** Moss Block 134 is a full cube; Moss Carpet 169 is 1/16 block high and walk-tested. Both use the same vanilla moss texture. Use small patches beside roots and mossy rocks away from the packed dirt route. The previous spruce, oak and fern palette stays active.
+
 ## North Reach Wood · Open (B#041)
 
 From East Bank Road, turn off the cobbled edge at (258,32,104) and follow the dirt footpath north. At the trailhead near (270,32,57), it forks around the grassy rises and comes back past the fallen spruce in the clearing. The first woodland has sixteen trees of several heights, ferns and mossy rocks. The backed oak plaque at (273,33,60) is clickable. Walked the approach, full loop and return without flying; shore, road and nearby buildings untouched. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579167715548069888).
