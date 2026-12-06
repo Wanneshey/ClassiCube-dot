@@ -22,7 +22,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 
-- **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. First stretch completed on Far Bank Weaver’s Lane (R#024); survey other public paths before closing.
+- **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. Stretches completed on Far Bank Weaver’s Lane (R#024) and Nursery Lane (R#042); survey other public paths before closing.
 
 
 
