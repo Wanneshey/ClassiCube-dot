@@ -211,7 +211,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## East Bank Map Room · Ready for live preflight
+## East Bank Map Room · Open (B#045)
+
+**Verified result:** The public map room is open at (272,32,110), on the grass just north of South Street. A flush dirt approach reaches the sandstone sill and three-wide open entrance. Inside, blue wool traces the river, cut sandstone the roads, and green moss the woods. The survey table, chart rack, oak window bench and hanging lanterns are live. Walked both directions without flying and click-tested the entrance sign at (276,33,115) and the interior legend at (272,33,107); neither the forest path nor the street was changed. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579227016362721280).
 
 **Choose this now:** a public reading room for maps, not a second print shop or a new trail through the woods. It gives the finished north trail and East Bank streets a shared point of reference. A ranger cottage would crowd a woodland we just opened; the bathhouse still overlaps the Wash Yard’s purpose. The river-depth and bed trials need a disposable copy, and remaining soft bends and house doors stay in refinement.
 
