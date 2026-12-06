@@ -6,6 +6,7 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 7 December 2026
 
+- **00:43:58–00:45:03 CET (1m 05s) · Refinement · River Window House roof (R#056).** Refitted four cobbled-deepslate courses on each pitch, with the original wide eaves, slab ridge, and brick chimney preserved. Verified both exterior slopes and the timber-beamed ceiling. [Finished views](https://discord.com/channels/1153246914788200460/1578366043691163720/1579282557847994540).
 - **00:19:33–00:20:39 CET (1m 06s) · Refinement · Bell Meadow Cottages wayfinding (R#055).** Added a backed wayfinder at the cathedral fork and two low tuff-and-lantern markers outside the lane. Click-tested the sign, walked to both cottage branches, and verified the full two-wide path remained unchanged and clear. [Finished views](https://discord.com/channels/1153246914788200460/1578366043691163720/1579276414728011776).
 - **00:03:36–00:10:50 CET (7m 14s) · Build · Bell Meadow Cottages (B#048).** Opened separate brick- and deepslate-roofed homes behind East Bank Cathedral, with furnace and window bench in the north home, mending table in the south home, and a shared bench green. Walked both level entries both ways, confirmed the joined lane and click-tested its backed sign. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579273944433950730).
 
