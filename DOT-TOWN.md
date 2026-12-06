@@ -211,6 +211,19 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## Lower Mill Ropewalk · Ready for live preflight
+
+**Choice.** A long working shed for twisting line for the boatwrights, with a publicly walkable side aisle. It adds a different craft to the mill district. A second map room would repeat B#045; the bathhouse still needs a purpose distinct from the Wash Yard. Footpath bends and house doors remain refinements; the East River trial still needs a disposable copy. No borrowed idea or story clue is claimed.
+
+**Measured site.** Dry meadow south of the mill, X188–205/Z235–242 (inside the verified 160/160 grass rectangle X186–205 at Y31). Eave envelope X185–206/Z234–243/Y32–41 was 2,200/2,200 Air. Existing cobble at X185–186/Z200 joins a measured two-wide grass corridor X185–186/Z201–239 (78/78 grass, 156/156 Air above); final grass join X187/Z237–239 is three cells, with west entrance at X188. Recheck all before work, then replace only Y31 grass, never dig below the surface. Keep mine yard, pre-existing terrain humps and river/bank untouched. This is sized for hand barrows, not cart freight; no new cart cut-in. If blocked, look for another separately measured dry route and plot of comparable length; do not pave through a neighbor.
+
+**Layout.** An 18×8 long hall with the ridge along X, bright front windows, timber ties and a pitched brick stair roof. In the first four blocks, a supported fiber-stock bench and two compact tan bundles sit to the north. Between X192 and 201, use an east–west pair of low guide rails or a thin line in the middle, gathered into a fixed iron hook or oak axle at each end. Give supports visible legs at the ends; put a coiled brown display or folded line at the finishing end, with an open east viewing bay or exit if clearance is verified. Public aisle runs south of the rig and stays two blocks clear end to end. For the long laying floor and concentration of machinery at the ends, see the [Historic Dockyard Chatham ropery](https://thedockyard.co.uk/attractions/the-ropery/); use the principle at shed scale, not a literal replica.
+
+**Palette to use.** Spruce Log-UD 691 posts and Spruce Log-WE 693 ties; Cut Sandstone 507 plinth and work pad; Glass Pane-WE 562 along the long walls; Brick Slab-D 417 and north/south Brick Stair Treads 633/635; Oak Fence Rail EW 255 for the thin line if the ends visibly meet their supports; Brown Wool 57 as a small coil; hanging Lantern-U 610 under a real tie. Confirm orientation, clear upper roof anchors, and touch points on the rig before saving.
+
+**Walkthrough and save.** Named pre-save. Walk from the cobbles to the west entry and along the full visitor aisle without flying; check the rig at player height, the roof from both slopes and inside, and return without crossing the work lane. Suggested backed sign, if the final north backing fits: “Lower Mill Ropewalk. The short bundles go in at this end. Follow the aisle to see how three thin lines become one rope.” Click-test, save, and capture the street approach, long hall and working detail. No machinery animation or NPC promised.
+
+
 ## East Bank Map Room · Open (B#045)
 
 **Verified result:** The public map room is open at (272,32,110), on the grass just north of South Street. A flush dirt approach reaches the sandstone sill and three-wide open entrance. Inside, blue wool traces the river, cut sandstone the roads, and green moss the woods. The survey table, chart rack, oak window bench and hanging lanterns are live. Walked both directions without flying and click-tested the entrance sign at (276,33,115) and the interior legend at (272,33,107); neither the forest path nor the street was changed. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579227016362721280).
