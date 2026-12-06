@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 6 December 2026
 
+- **14:38 CET · Refinement · East River Overlook seat (R#037).** Fitted a two-place stone-brick stair seat facing the water on the existing overlook beside River Window House (X236/Z150–151). Kept the original stones, rail, reeds, and through footpath; walked its approach and the route behind it. Named save `east-overlook-seat-r037`. Took 44s (14:37:46–14:38:29 CET). [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579129911912829038).
+
 - **14:20 CET · Refinement · Railway Lending Room roof (R#036).** Refit all six exposed cobbled-deepslate runs into matching stair courses from eaves to ridge, X60–70/Z97–106. The original slab trim, ridge, glazed gables and 42-block spruce ceiling stayed intact. The roof was checked from both sides and inside, then saved as `lending-roof-r036`. Took 47s (14:19:39–14:20:26 CET). [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579125368231694346).
 
 - **14:00 CET · Build · East Bank Glazier’s Yard (B#038).** Opened a window-fitting workshop beside East Bank Road (X252–260, Z140–150), with a separate stone footway and cobbled service apron. Inside are a window-lit cutting bench, blue glass sample, order counter and rear lit kiln. Outside, a lantern and deepslate canopy shelter the upright pane rack. Both entrances were walked, the new oak sign (261, 33, 140) click-tested, and the roof inspected from inside and out. Named save `east-bank-glazier-b038`. Took 3m 34s (13:56:54–14:00:28 CET). [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579120343434526750).
