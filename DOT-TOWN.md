@@ -402,6 +402,16 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
+## West Rise Playhouse · Next build candidate (6 December, 16:00 CET)
+
+**Why here.** Give the civic quarter a public room for performances, distinct from the council chamber and the market. A riverside bathhouse remains on hold until it has a dry, distinct site; a siding signal cabin can wait while the existing freight loop is checked. The unresolved footpath bends and river depth belong to separate refinements/surveys, not this build.
+
+**Site and approach.** Candidate X16–28/Z101–117 west of the civic hall. A live scan through Y43 found only air and five raised grass cells; intact grass at Y31. Recheck the whole footprint to the roof, and fit or move the footprint a little west on verified grass rather than cut the existing rise. Face the public entrance east. X29–57/Z108–110 is clear of structures but crosses a raised grass contour; survey both sides of the rise before choosing a two-wide stepped spur to an existing public path. No long straight trench, no changes to the civic hall, archive garden, or existing roads. Check that the selected connection works at walking height before taking the site; if neither side works, park the proposal rather than opening an isolated hall.
+
+**Layout and materials.** Translate the [Ghent Minard’s street-level central entry and framed stage](https://www.minard.be/het-gebouw-trhc) into a centered three-wide east doorway with cut-sandstone pilasters around a modest brick front. Inside, a short foyer gets a ticket ledge, a backed notice and a lantern. Behind it put three rows of oak stair seats split by a two-block aisle, a low raised west stage under a dark-oak frame, one muted red curtain panel on either side, and a wing with a crate and prop shelf, clear of the stage steps. Use solid stone footings and a matching cobbled deepslate stair roof with a deliberate ridge. Do not promise a working show, NPC or balcony yet.
+
+**First milestone.** Open a complete roofed hall with a clear street entrance, both seating blocks, walk-up stage and stage-wing access. Add one backed oak playbill, optional lore about a local rehearsal, not a numbered clue. Walk the approach, center aisle and both stage steps; verify headroom, all ceiling seams, inward roof slopes and the playbill click. Take one front and one interior view. If the surveyed site or route is blocked, do not move another build or change natural ground to force it.
+
 ### Lower East River Boatworks · dry-yard phase
 
 **Selected for the next build.** A compact repair yard south of the watermill, with a timber boat on a low cradle, a covered tool and steam-bending bay, and space to work around both. Build an actual workshop and yard, not another small prop. The nearby oar shed stores equipment and the ferry cottage houses a ferryman; neither explains where the shallow-draft boats were made or mended. Keep this site practical and unnumbered. It is not another stop on the completed Blanket trail.
