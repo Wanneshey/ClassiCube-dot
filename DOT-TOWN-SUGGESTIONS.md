@@ -17,7 +17,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-- **Seasonal spruce at Fountain Garden.** Accepted in part: put a removable Christmas tree and ornaments behind the intact fountain, using the existing benches and preserving the garden and its paths. Verified spruce is in the palette; build is queued.
 
 - **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. First stretch completed on Far Bank Weaver’s Lane (R#024); survey other public paths before closing.
 
@@ -36,6 +35,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **Seasonal spruce at Fountain Garden · Built (B#033).** The removable tree, red and white ornaments and lanterns are live behind the preserved fountain. The existing benches and paths remain open.
 
 - **New numbered story trail (R#026).** The Blanket with No Name is complete: Far Bank Dyehouse, East Road Post Office, Weaver’s Cottage and River-End Warming Room. All four numbered plaques are live and their visitor triggers verified.
 
