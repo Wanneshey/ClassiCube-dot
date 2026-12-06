@@ -1,6 +1,6 @@
 # Build queue
 
-- **South Fields Apple Press · Ready for live preflight.** Surveyed Mill Lane frontage, with separate cart and foot approaches, a static timber screw press and a stocked sorting bench. [Measured brief](DOT-TOWN.md#south-fields-apple-press--ready-for-live-preflight).
+- **South Fields Apple Press · Built (B#047).** The press house is open, with two road approaches, a timber-framed screw and stone tray, a stocked apple bench and a clickable explainer. Both entries were walked without flight; orchard and common unchanged. [Brief and result](DOT-TOWN.md#south-fields-apple-press--open-b047).
 
 - **Lower Mill Ropewalk · Built (B#046).** The dry meadow hall is open, with fiber bench, twin laying guides, finishing station and a separate lantern-lit visitor aisle. The cobble-to-hall path and backed sign were verified. [Brief and result](DOT-TOWN.md#lower-mill-ropewalk--open-b046).
 
