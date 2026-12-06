@@ -209,6 +209,16 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## Potters’ Lane Cottages · Ready
+
+Two small homes on the clear plot south of the pottery (X299–315/Z151–168). A two-wide path ties the doors back to the existing South Street Pottery apron via its east side. Preserve the pottery yard, infirmary garden and clear shoreline verge.
+
+- **Brick cottage:** raised floor, front sash, reading chair, bed nook and compact garden. Use a south-high stone-brick tread (476) above lower slab (156) to reach the raised entrance without jumping.
+- **Lime cottage:** light walls and a slightly offset spruce roof; a window shelf, worktable and rear planted strip. Keep the two roofs and walking routes distinct.
+- **Palette:** Brick 45 and White Terracotta 204 for walls; Dark Oak Planks 261 and Spruce Planks 547 for roof character; Stone Brick Slab-D 156 and south tread 476 at the west doorstep; Lantern-D 609 at an occupied work surface.
+
+Recheck the path join at the pottery apron, then save before work. Walk both doorways and the path at ground height; leave a continuous verge at the water. A complete first cottage and connected lane are the minimum opening phase if the second cottage needs a separate pass. No world edits yet.
+
 ## Fountain Garden Christmas tree · Built
 
 The next build is a temporary spruce behind the fountain, centered at (108, 32, 79). The lawn and overhead space were confirmed clear on 6 December. Keep the fountain, stone cat and its plaque, flowerbeds, fences, gate, paths, and benches in place.
