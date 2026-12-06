@@ -6,6 +6,7 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 6 December 2026
 
+- **12:19 CET · Refinement · Full Cinder Lane stone cottage roof (R#033).** Continued the R#032 eaves at the first brick cottage onto both full Cobbled Deepslate stair slopes (X123–131/Z126–132). Preserved the ridge cap, brick chimney and timber ceiling. **Elapsed:** 1m 21s (12:18:24–12:19:45 CET). [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579094997247197237).
 - **12:06 CET · Build · East Bank Cathedral choir (B#036).** Opened a roofed choir south of the nave (X276–284/Z194–199), with a walk-through stone arch, paired oak stalls, stone altar, lanterns and a gabled south window. Both stepped roof slopes extend from eaves to ridge. **Elapsed:** 3m 53s (12:02:22–12:06:15 CET). [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579091600318013491).
 - **11:43 CET · Refinement · Cinder Lane cottage eaves (R#032).** Added matching inward-high deepslate stair treads to both eaves of the first cottage (X123–131, Z124 and Z134). Left the lower slabs, rest of the roof, chimney, neighbouring cottage and pathways unchanged. Inspected both sides and the interior ceiling. Backup `cinder-eaves-r032`. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579085870458478612).
 
