@@ -209,7 +209,11 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Lantern of the Crossings · Ready to recheck
+## Lantern of the Crossings · Open (B#039)
+
+From South Street between Amber Glasshouse and the brick-roofed yard, take the three-wide stair up to the open stone square at (183,33,110). Four stepped tuff ribs close around an inset light with an open copper lantern above. Read the oak plaque at (179,33,116), and look up from the dark inlaid crossing. Both directions were walked; the crown is decorative and not climbable as a public route.
+
+**Original brief:**
 
 Choose a civic sculpture over another tower. Four narrow stone ribs lean into a copper lantern, with sky visible between them and a walkable square underneath. It marks the streets that join the town across the river without asking visitors to climb. The town hall already has a belfry; a lookout tower would repeat it, and a park sculpture at the meadow loop could crowd existing paths. For the visual idea only, see the [Atomium as a skyline landmark](https://atomium.be/atomium_symbol_of_Brussels_and_Belgium): separated supports and a recognisable shape, not a replica. This develops the accepted skyline monument suggestion; keep the contributor credit on the in-game explainer, not in GitHub or routine Discord reports.
 
