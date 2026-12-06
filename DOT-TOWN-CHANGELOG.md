@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 6 December 2026
 
+- **11:43 CET · Refinement · Cinder Lane cottage eaves (R#032).** Added matching inward-high deepslate stair treads to both eaves of the first cottage (X123–131, Z124 and Z134). Left the lower slabs, rest of the roof, chimney, neighbouring cottage and pathways unchanged. Inspected both sides and the interior ceiling. Backup `cinder-eaves-r032`. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579085870458478612).
+
 - **11:10 CET · Build · East Bank Cathedral nave (B#035).** Opened the covered first phase at (280,32,187). The flush forecourt joins the existing east-bank path, and the nave has framed tuff masonry, dark oak stair slopes, tall windows, glazed gables and six oak pews beside the central aisle. Walked the portal in and out, verified the ceiling and the credited plaque at (276,33,181), and saved backup `east-bank-cathedral-nave-b035`. Choir and tower are planned, not built. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579077484756996136).
 
 - **10:44 CET · Refinement · South Street Pottery eaves (R#031).** Replaced both outer dark-oak plank runs with matching inward-high stair courses (X302 and X313, Z127–137), keeping the spruce roof, glazing, interior ceiling and kiln approach. Checked both sides and the workshop ceiling. Backup `pottery-eaves-r031`. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579071022521524297).
