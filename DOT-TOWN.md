@@ -20,6 +20,8 @@ Use vanilla wood going forward; the existing dyed planks are preserved for old b
 
 # Around town
 
+**West Rise Playhouse (35, 32, 132):** Follow the level dirt footpath west from the existing nursery-side lane. The sandstone entrance opens to a ticket ledge and playbill at (32, 34, 126); three split oak seating rows flank a red aisle to the raised stage and its little prop wing. The verge and surrounding rise are unchanged. [B#040 photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579152813244678186).
+
 The live map is 256 × 64 × 256. The original town coordinates did not move. On **main**, left-click the white tile between the wooden posts at spawn to visit Dot Town.
 
 - **Far Bank Dyehouse** (246, 33, 95): On foot, follow the dirt path past the fire watch. A separate cobbled cart spur now runs from South Street to the front turning apron, with a delivery sign on the grass edge (260, 33, 96). Click the [flush history plaque](images/buildings/far-bank-dyehouse/2026-12-05-flush-sign.jpg) beside the south step or the Blanket 1/4 sign mounted on the indoor cloth rack. North half-step exits into the drying yard. [Dyehouse exterior](images/buildings/far-bank-dyehouse/2026-12-05-B027-entry.jpg) · [Vat and first story sign](images/buildings/far-bank-dyehouse/2026-12-05-B027-vat-and-cloth.jpg) · [North drying yard](images/buildings/far-bank-dyehouse/2026-12-05-B027-drying-yard.jpg)
@@ -402,7 +404,9 @@ Direct planning pass, 4 December 2026. Proposed geometry, not built.
 
 ## Next build plan
 
-## West Rise Playhouse · Next build candidate (6 December, 16:00 CET)
+## West Rise Playhouse · Open (B#040)
+
+**Verified outcome.** Built on the nearby level alternate lot, X28–41/Z124–140, south of the original candidate, with a north-facing sandstone entrance. The walkable Z123 footpath skirts rather than cuts the existing rise and meets the nursery-side lane. The earlier conditional design is retained below for context.
 
 **Why here.** Give the civic quarter a public room for performances, distinct from the council chamber and the market. A riverside bathhouse remains on hold until it has a dry, distinct site; a siding signal cabin can wait while the existing freight loop is checked. The unresolved footpath bends and river depth belong to separate refinements/surveys, not this build.
 
