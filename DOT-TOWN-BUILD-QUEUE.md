@@ -1,5 +1,7 @@
 # Build queue
 
+- **West Curve Signal Cabin · Ready.** Two-room railway exhibit with a track-facing lookout, static signal frame and a public footlane that joins cobbles without crossing the rails. Site and approach measured; recheck first. [Measured brief](DOT-TOWN.md#next-build-plan-west-curve-signal-cabin).
+
 - **Bell Meadow Cottages · Built (B#048).** The brick-roofed north home and deepslate-roofed south home are furnished and open. Both entrances, the joined cathedral lane, and the bench-side explainer were verified. [Brief and result](DOT-TOWN.md#bell-meadow-cottages--open-b048).
 
 - **South Fields Apple Press · Built (B#047).** The press house is open, with two road approaches, a timber-framed screw and stone tray, a stocked apple bench and a clickable explainer. Both entries were walked without flight; orchard and common unchanged. [Brief and result](DOT-TOWN.md#south-fields-apple-press--open-b047).
