@@ -4,6 +4,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
+- **A skyline monument for Dot Town.** Review potential views and a public approach; distinguish it from the cathedral and town hall before choosing a location or scale.
+
 
 - **Shape the East River bed.** Consider shallower margins and a deeper channel in selected spots, pending a survey of water behavior and clearances from crossings and waterworks.
 
