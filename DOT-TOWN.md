@@ -211,7 +211,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## North Reach Forest · Full-corner expansion next
+## North Reach Forest · Expanded (B#042)
+
+The outer loop now joins both sides of the original walk. Fifty-seven new spruce and oak trees fill out the dry northeast corner. Four fallen spruce logs carry small patches of moss carpet, with red and brown mushrooms beside them, off the trail. Both joins and the northern stretch were tested on foot. [Build report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579184080703201423).
 
 Keep the original B#041 loop and oak plaque as the entrance walk. The user's follow-up is to make the entire dry northeast corner read as woodland, not enlarge the old green by a few trees. Keep the existing central clearing as a small pocket of light and feather the forest into the meadow toward town. No ranger cottage this pass.
 
