@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 6 December 2026
 
+- **15:03 CET · Build · Lantern of the Crossings (B#039).** Opened an inlaid, walk-through stone square north of South Street (183,33,110) with a three-wide stair, four supported tuff ribs and an open copper lantern crown to Y57. The north-high approach was walked both ways at player height, the backed contributor plaque (179,33,116) was click-tested, and the skyline and undercroft were photographed. Neighboring roofs, streets and ground were preserved. Named save `lantern-of-crossings-b039`. Took 5m 18s (14:58:09–15:03:26 CET). [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579136190874132673).
+
 - **14:38 CET · Refinement · East River Overlook seat (R#037).** Fitted a two-place stone-brick stair seat facing the water on the existing overlook beside River Window House (X236/Z150–151). Kept the original stones, rail, reeds, and through footpath; walked its approach and the route behind it. Named save `east-overlook-seat-r037`. Took 44s (14:37:46–14:38:29 CET). [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579129911912829038).
 
 - **14:20 CET · Refinement · Railway Lending Room roof (R#036).** Refit all six exposed cobbled-deepslate runs into matching stair courses from eaves to ridge, X60–70/Z97–106. The original slab trim, ridge, glazed gables and 42-block spruce ceiling stayed intact. The roof was checked from both sides and inside, then saved as `lending-roof-r036`. Took 47s (14:19:39–14:20:26 CET). [Photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579125368231694346).
