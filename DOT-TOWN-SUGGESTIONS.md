@@ -17,7 +17,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Will do
 
-- **A skyline monument for Dot Town.** Planned as the Lantern of the Crossings, with open stone ribs, a copper crown and a walkable square on a surveyed South Street plot.
 
 
 
@@ -39,6 +38,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **Lantern of the Crossings · Built (B#039).** The four-rib monument, open copper crown and public square are live off South Street. The credited plaque and walk-up approach were verified.
 
 - **Far Bank Dyehouse road connection · R#034.** The accepted east expansion, South Street crossing and East Bank Road are open. A separate cobble cart spur now leads from South Street to the dyehouse turning apron, with the old footpath and original entrance left intact.
 
