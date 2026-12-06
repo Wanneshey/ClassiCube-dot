@@ -211,7 +211,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## South Fields Apple Press · Ready for live preflight
+## South Fields Apple Press · Open (B#047)
+
+**Verified result:** Open at (159,32,173), with a separate two-wide dirt visitor spur and three-wide cobble loading apron from Mill Lane. Red apples sit on the window sorting bench; two timber uprights and a fixed iron screw meet the dark pressure board over the pale sandstone tray. Two lanterns light the floor and a shelf sits beside the cart bay. Walked both entrances without flight and clicked the backed oak explainer at (161,33,169). The common, orchard and road were untouched. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579257052159549524).
 
 **Choice.** A compact working press house on the Mill Lane edge gives orchard fruit a destination without planting another orchard or taking up the pasture. A signal cabin can wait until there is a specific rail need; the bathhouse still overlaps the Wash Yard. Footpath bends and house doors belong in their own refinements; the East River trial needs a disposable copy. No borrowed idea or story clue is claimed.
 
