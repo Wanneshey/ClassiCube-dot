@@ -211,7 +211,11 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## North Reach Wood · Next build
+## North Reach Wood · Open (B#041)
+
+From East Bank Road, turn off the cobbled edge at (258,32,104) and follow the dirt footpath north. At the trailhead near (270,32,57), it forks around the grassy rises and comes back past the fallen spruce in the clearing. The first woodland has sixteen trees of several heights, ferns and mossy rocks. The backed oak plaque at (273,33,60) is clickable. Walked the approach, full loop and return without flying; shore, road and nearby buildings untouched. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579167715548069888).
+
+**Original brief:**
 
 **Why here.** Give the northeast edge a proper place to walk, rather than another building. The southwest plot near (44,32,216) is open but would take foot traffic toward the existing rise and mine; leave it for a separately surveyed project. The bathhouse still needs a distinct dry site, and a siding cabin can wait while freight is being checked. Keep the existing path-bend and door suggestions in refinement; leave the riverbed alone.
 
