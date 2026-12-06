@@ -211,7 +211,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Lower Mill Ropewalk · Ready for live preflight
+## Lower Mill Ropewalk · Open (B#046)
+
+**Verified result:** Open at (196,32,239), with its west door at X188 on the two-wide footpath from mill road cobbles. The glazed brick-roofed hall has a fiber bench, two supported laying guides, a finishing bench and a separate south-side visitor aisle lit by three hanging lanterns. Walked from cobbles through the west door to the east opening without flight and click-tested the public oak plaque at (191,33,239). Mine, mill, river and adjacent terrain untouched. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579241893823389696).
 
 **Choice.** A long working shed for twisting line for the boatwrights, with a publicly walkable side aisle. It adds a different craft to the mill district. A second map room would repeat B#045; the bathhouse still needs a purpose distinct from the Wash Yard. Footpath bends and house doors remain refinements; the East River trial still needs a disposable copy. No borrowed idea or story clue is claimed.
 
