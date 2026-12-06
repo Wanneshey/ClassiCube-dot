@@ -4,7 +4,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-- **Cathedral.** Consider a standalone stone landmark after checking a site, skyline impact, and whether it can be built in useful stages.
 
 - **Shape the East River bed.** Consider shallower margins and a deeper channel in selected spots, pending a survey of water behavior and clearances from crossings and waterworks.
 
@@ -18,6 +17,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Will do
+
+- **Cathedral.** A verified east-bank site has been selected for a usable nave first, with a possible south choir and low square tower in later phases.
 
 
 - **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. First stretch completed on Far Bank Weaver’s Lane (R#024); survey other public paths before closing.
