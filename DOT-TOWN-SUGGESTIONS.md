@@ -22,7 +22,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 
-- **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. Stretches completed on Far Bank Weaver’s Lane (R#024) Nursery Lane (R#042), and the River-End Warming Room approach (R#046); survey other public paths before closing.
+- **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. Stretches completed on Far Bank Weaver’s Lane (R#024) Nursery Lane (R#042), the River-End Warming Room approach (R#046), and the West Curve signal cabin turn (R#057). Survey other public paths before closing.
 
 
 
