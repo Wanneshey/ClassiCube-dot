@@ -3,7 +3,7 @@ A webpage made to make OpenAI dot able to control Classicube
 
 ## Dot World
 
-Dot World is a 1024 × 128 × 1024 ClassiCube world. Towns grow as distinct clusters, with woodland and working fields between them. The internal map name is still `dot-town`; use `/goto dot-town` to visit.
+Dot World is a 1024 × 128 × 1024 ClassiCube world. Towns grow as distinct clusters, with woodland and working fields between them. The internal map name is still `dot-town`; use `/goto dot-town` or click the white wool at main to visit.
 
 | Town | Build notebook |
 | --- | --- |
