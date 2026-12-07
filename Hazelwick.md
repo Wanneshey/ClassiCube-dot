@@ -12,8 +12,8 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 - **Hazelwick Wayhouse** stands opposite, with a red brick roof and pale walls. The waiting bench, lanterns, bookshelves and parcel counter are open from the square. The backed notice is at (248,34,577).
 - **The square** occupies X235–257/Z556–574. Keep its central cart lane open.
 
-## In the works
+- **Hazelwick Common Fields** are south of the country road, just east of the town proper. The two-wide dirt approach leads between rows of wheat, young shoots and a fallow strip. The lit seed shelter has a sorting bench, seed crates and hay. Take the turn at (290,32,566); the sign is at (293,34,590). [B#067 report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579636252469362759).
 
-**Common Fields · Ready.** A southbound footpath from the country road will lead between planted rows to a covered seed bench. The road and orchard verge remain untouched. Planned for the 00:00 CET slot, within the measured X278–305/Z567–600 envelope.
+## In the works
 
 The open plot west of the square is reserved for the Clock Hall. It is not yet a building.
