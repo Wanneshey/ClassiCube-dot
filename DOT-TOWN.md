@@ -211,7 +211,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## East Bank Skittle Green · Ready
+## East Bank Skittle Green · Open (B#053)
+
+**Verified result.** The tuff-footed skittle pavilion is open at (303,32,98). The original South Street cobbles meet a two-wide dirt way and a flush stone sill. Inside, dark oak gutters frame the spruce throwing lane between the pale line and the three-pin deck. Oak stair benches face the lane from across the clear spectator aisle; spare pins and a score sheet sit on supported tables near the entrance. Three hanging lanterns light the full ceiling beneath both brick stair pitches. Walked the spur and aisle with flight off, clicked the backed plaque at (302,34,99), and verified the untouched hedge and road. [Report and four photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579348832532176952).
 
 **Choice.** Give the east end of South Street a public gathering place with a full-length timber skittle lane, a sheltered spectator aisle and a small scorekeeper's nook. The riverside bathhouse overlaps the wash yard; a woodland shelter would interrupt a successful loop; another cottage adds less variety after Bell Meadow. The private suggestion inbox and public-facing tracker summaries were compared against the queue: house doors and path bends remain refinement work, the river proposals need a disposable copy, and no community proposal is used here. If this site changes, keep the same brief for another measured, road-linked green; don't cut through the neighboring hedge or use the riverbank as a fallback.
 
