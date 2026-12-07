@@ -211,7 +211,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Next build plan: West Curve Signal Cabin
+## West Curve Signal Cabin · Open (B#049)
+
+**Verified result.** The cabin at (53,32,64) has a flush track-free approach from station street, a lamp-lit flag rack below, and a guarded, supported stone stair to the upper lookout. Three unpowered signal levers and a tabletop diagram sit beside the window facing the curve and the parked engine. Walked the path and both stair directions without flight, checked both roof slopes, and click-tested the backed south-facing sign (53,33,69). The track, train, signage at the road, and Freight V2 were not touched. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579289092636672111).
 
 **Choice.** Give the railway’s existing west hairpin a two-room public exhibit rather than adding another workshop or house. The station already has a dispatch shelf and the Goods Bay weighs cargo; the cabin is for looking down on the curve and learning how a signal frame was arranged, not another freight office. A bathhouse is still too close in purpose to the Wash Yard, and a ranger hut would interrupt North Reach Wood. Reviewed the separate suggestions tracker and staged inbox: footpath and domestic-door conversions remain refinements, the river trial is still gated, and this brief borrows no proposal. The parked wagon, Freight V2 and both rail approaches stay untouched.
 
