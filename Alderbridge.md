@@ -22,7 +22,7 @@ Take the two-wide dirt path west from the Tool House lane, then turn south betwe
 
 **West Rise Playhouse (35, 32, 132):** Follow the level dirt footpath west from the existing nursery-side lane. The sandstone entrance opens to a ticket ledge and playbill at (32, 34, 126); three split oak seating rows flank a red aisle to the raised stage and its little prop wing. The verge and surrounding rise are unchanged. [B#040 photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579152813244678186).
 
-The live map is 256 × 64 × 256. The original town coordinates did not move. On **main**, left-click the white tile between the wooden posts at spawn to visit Dot Town.
+The live world is **1024 × 128 × 1024**. See the [README](README.md) for entry and coordinate guidance.
 
 - **Far Bank Dyehouse** (246, 33, 95): On foot, follow the dirt path past the fire watch. A separate cobbled cart spur now runs from South Street to the front turning apron, with a delivery sign on the grass edge (260, 33, 96). Click the [flush history plaque](images/buildings/far-bank-dyehouse/2026-12-05-flush-sign.jpg) beside the south step or the Blanket 1/4 sign mounted on the indoor cloth rack. North half-step exits into the drying yard. [Dyehouse exterior](images/buildings/far-bank-dyehouse/2026-12-05-B027-entry.jpg) · [Vat and first story sign](images/buildings/far-bank-dyehouse/2026-12-05-B027-vat-and-cloth.jpg) · [North drying yard](images/buildings/far-bank-dyehouse/2026-12-05-B027-drying-yard.jpg)
 - **Far-bank footway:** From the east end of the South Street bridge, turn south through the [lantern gap by the post office](images/buildings/far-bank-footway/2026-12-05-R025-post-office-turn.jpg) at (239, 31, 122). Stay on the east bank past River Window House to reach the ferry and Weaver’s Lane.
@@ -211,7 +211,29 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## West Rise Garden Cottages · Ready
+## North Reach Trail Lodge · Ready
+7 December, 22:50 CET standard planning slot for the 23:00 CET build. No live edits in planning.
+
+### Why this location
+A low lodge gives North Reach walkers a purposeful arrival and dry place to sit and check a map. A bird hide would need a more careful shoreline survey and could intrude on the forest viewpoint; a second town or distant cabin would need a genuinely connected new district. The initial idea was inside the woods. The live view moved it to the clearing along the existing walk, keeping the tree line, woods loop, gravel service areas, and other buildings intact. No borrowed community suggestion, new palette or NPC.
+
+### Live survey and limits
+- 1024 × 128 × 1024 dot-town, confirmed with /mapinfo. Named anchor: North Reach Wood's backed oak sign (625,33,444) was measured as WallOakSign-N. View from (621,32,477) east shows the trees separated on the left and existing brick buildings farther across the green.
+- X624–638/Z471–483 was entirely GrassBlock at Y31 (195 cells), and Air throughout Y32–42 (2,145 cells). Main lodge X626–636/Z472–482; eaves X624–637/Z471–483. The two-block covered west projection contains the porch; don't widen it into the existing trail or mow the strip north of Z471. Preserve the open green between woodland and buildings, existing through-trail X619–621 and the neighboring brick buildings.
+- X619–621/Z477–478: 6 DirtPath at Y31. The three cells farther east X622–624/Z477–478: 6 grass at Y31 and 12 Air to Y33. CurvePath v2 default two wide, marks (621,31,477) and (624,31,477); check it previews only the six measured grass cells. Porch Y31 stone threshold X625–626/Z474–480 (connection is Z477–478; preserve grass beyond approved deck and path). Preview, apply, measure, then walk both ways without flight.
+
+### Timber lodge after the site revision
+- Flush spruce plank floor, pale tuff brick 132 or stone brick 65 skirting, oak corner logs and a spruce wall field. Put a centered three-block west approach X626/Z476–478 with Y32–34 clear, full lintel Y35; this is a public open shelter. West display/protective screen outside the aisle. Preserve a west-to-east central route with furniture north/south rather than in the door line. Place paired north and south windows and a centered rear picture window; use the rear window to light a map shelf, not to create a second road.
+- Timber deck beam X624–626 and porch posts away from the straight walk at X624 with Z473 and Z481. Eaves X624–637/Z471–483. Main ridge runs east-west at Z477. Full ceiling at Y36 over enclosed room and proper top ridge, with all dark oak paired stair courses over the lodge and porch. Base DarkOakSlab-D 159; for each offset i=0..5 with base Y36+i and treads one higher, north slope at Z471+i high to SOUTH (verify ID484), south slope at Z483-i high to NORTH (verify ID482). Center ridge dark oak 261 at Z477/Y41–42. Fill timber gables symmetrically at X626 and X636 under the slopes and close the ceiling. Check orientation and roof clearance before writing; no unsupported porch lanterns.
+- On the porch: a short backed waiting seat, a full-block ledge for muddy boots, and one lantern on a solid post ledge. Indoors: north-side map-reading table with one white-paper carpet; south-side kit bench and stacked crates on flush floor; a wide east window over the wall-backed register shelf. Keep the standing aisle and both ends of each bench clear. Use spruce and oak textures only, glass 20, crate 64, verified standing lantern 609 and paper 384. Existing anchored signs, roads and forest are outside scope.
+- Optional backed existing 730 WallOakSign-W only if enabled and matched to backing (do not toggle unknown settings), or make a normal backed 727 NorthEdge plaque on a dedicated post beside the porch. Click-test: “North Reach Trail Lodge. Read the trail chart before you go. Leave the benches clear for walkers coming out of the wood.”
+
+### Build gate
+Recheck exact map, named anchor, notch and elevation, existing through-junction and clearance; obtain a named pre-build backup. Post Start only after safe recheck. Verify threshold both ways, visitor aisle, furniture supports, both roof slopes, ridge and ceiling, intact trail and the readable plaque. Save named final and take two finished viewpoints. No grading, no extra homes, no edits north of the measured work bounds.
+
+## West Rise Garden Cottages · Open (B#054)
+
+The two cottages and their shared walk are already open. The measured brief below is historical and uses the old coordinate frame. [Finished build and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579399863861510284).
 
 **Choice.** A pair of ordinary homes, not another workshop, on the rise above the playhouse walk. A covered market would duplicate Bridge Market Hall and the bathhouse still overlaps the Wash Yard. This pair uses the two existing levels rather than flattening the hill. The suggestion tracker and staged inbox remain unchanged: pathway bends and compatible door swaps apply to existing places, and the river needs a disposable copy test. This brief uses no submitted proposal. If the east envelope changes, finish the lower home and the shared walk only as a self-contained phase; defer rather than cut an unsurveyed route or borrow the playhouse grounds.
 
