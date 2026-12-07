@@ -6,6 +6,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 7 December 2026
 
+- **23:26:05–23:32:29 CET (6m 25s) · Build · North Reach Trail Lodge (B#066).** The timber lodge is open at X626–636/Z472–482. Added a sheltered porch seat, boot ledge, indoor map table and trail-kit bench, and a flush two-wide CurvePath spur from the untouched through-trail. Walk-tested both directions, checked the backed porch plaque and roof, and saved `north-reach-lodge-final`. [Two photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579626685039517768).
+
+- **23:24:29–23:25:17 CET (48s) · Refinement · West Rise Tailor’s Room fitting seat (R#084).** Added a low dark oak backed seat (432,32–33,555), kept the original lantern table and clear fitting aisle, and saved `tailor-fitting-seat-final`. [Finished view](https://discord.com/channels/1153246914788200460/1578366043691163720/1579624870155915314).
+
 - **22:26:53–22:28:17 CET (1m 24s) · Refinement · West Rise Rehearsal Court (R#083).** Eased the old right-angle footpath with a two-wide CurvePath bend on level ground at X365–371/Z524–531. Walk-tested both directions, restored only the bypassed path to grass, preserved the gravel court, seats and through path, and saved `rehearsal-court-curve-final`. [Before and after](https://discord.com/channels/1153246914788200460/1578366043691163720/1579610529050267648).
 
 - **22:00:33–22:07:55 CET (7m 22s) · Build · West Rise Tailor’s Room (B#065).** Opened the brick shop and its flush two-wide CurvePath approach from the Exchange lane. The centered entrance, paired fabric windows, dark oak stair roof, rear cutting table and screened fitting nook are live. Walked the entry both ways, checked the fitting nook and the backed plaque at (429,34,564), and saved `west-rise-tailor-final`. [Report and two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579605402633642126).
