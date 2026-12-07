@@ -16,4 +16,8 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## In the works
 
-The open plot west of the square is reserved for the Clock Hall. It is not yet a building.
+### Hazelwick Clock Hall
+
+**Ready for the 8 December, 01:00 CET extended build.** The road from Alderbridge will meet a tuff-and-brick clock gate at the west side of Hazelwick’s square. A steep dark oak roof covers a public assembly hall behind it, with a speaker’s dais and benches facing it. The north wing is for town maps and the charter; the south wing is for records and petitions. The market and Wayhouse paths stay open, and the clock is decorative.
+
+The main build will establish the gate, full roof and usable assembly hall. A same-hour finishing pass, if needed, will fit out the two offices and complete the square-facing details. The plan was checked from the road and both shops at player height.
