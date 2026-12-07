@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 7 December 2026
 
+- **20:42:58–20:43:34 CET (36s) · Refinement · South Fields Waymarker (R#082).** Added a stone-footed oak post and supported lantern off the Tool House lane. The backed oak plaque at (471,33,587) points left toward the wheat beds. Read the sign, walked both ways around the bend and saved 'south-fields-waymarker-r082'. [Photo and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579584175210631169).
+
 - **20:01:50–20:05:31 CET (3m 41s) · Build · South Fields Market Garden (B#064).** Opened three working wheat beds (X454–471/Z598–616), including starter rows and fallow furrows, with a timber compost tray and a dark oak stair roof over the lantern-lit grading bench. A two-wide dirt lane from the Tool House keeps the original stone at the junction. Walked the paths and shed at ground level, clicked the backed plaque at (460,33,610), and saved `south-fields-market-garden-final`. [Report and two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579574600604590110).
 
 - **19:19:12–19:20:41 CET (1m 29s) · Refinement · Alderbridge Welcome Plaque (R#081).** Added a stone-footed, slab-capped oak post just off the main cobbles. The backed oak plaque at **(446, 33, 478)** uses current 1024-map coordinates and reads “Welcome to Alderbridge. Two banks, one town. Follow the cobbles to the river and take the bridge to the other side.” Click-tested in game, walked past and back without changing the route, and saved `alderbridge-welcome-r081`. [Photo and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579563315397533838).
