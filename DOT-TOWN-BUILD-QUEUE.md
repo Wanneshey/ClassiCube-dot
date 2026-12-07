@@ -1,5 +1,7 @@
 # Build queue
 
+- **Mill Lane Dairy · Ready.** A compact two-room dairy with a cool draining bench, display shelves and separate foot/cart entrances from Mill Lane. The revised plot avoids the wheat; recheck all clearances. [Measured brief](DOT-TOWN.md#next-build-plan-mill-lane-dairy).
+
 - **West Curve Signal Cabin · Built (B#049).** The rail lookout and signal exhibits are open. Walked the footpath from the existing cobbles, through the flag room, and up/down the guarded stair. Existing railway and train are untouched. [Brief and result](DOT-TOWN.md#west-curve-signal-cabin--open-b049).
 
 - **Bell Meadow Cottages · Built (B#048).** The brick-roofed north home and deepslate-roofed south home are furnished and open. Both entrances, the joined cathedral lane, and the bench-side explainer were verified. [Brief and result](DOT-TOWN.md#bell-meadow-cottages--open-b048).
