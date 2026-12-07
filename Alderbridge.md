@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## South Fields Market Garden
+
+Take the two-wide dirt path west from the Tool House lane, then turn south between three working wheat beds. A low dark oak roof shelters the grading bench, with a hanging lantern, bundled wheat and crates. There is a compost tray at the field edge. The farm occupies X454–471/Z598–616 in the expanded world; look for the supported sign at (460,33,610). [Build B#064 and two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579574600604590110).
+
 **West Rise Playhouse (35, 32, 132):** Follow the level dirt footpath west from the existing nursery-side lane. The sandstone entrance opens to a ticket ledge and playbill at (32, 34, 126); three split oak seating rows flank a red aisle to the raised stage and its little prop wing. The verge and surrounding rise are unchanged. [B#040 photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579152813244678186).
 
 The live map is 256 × 64 × 256. The original town coordinates did not move. On **main**, left-click the white tile between the wooden posts at spawn to visit Dot Town.
@@ -198,12 +202,6 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 - **Cinder Lane:** Keep the cottages on the street edge. Leave visible grass and yard space behind them rather than fitting a third building into the gap.
 
 # Next build plan
-
-## South Fields Market Garden · Ready
-
-**Current 1024 × 128 × 1024 map coordinates** (7 December, 19:50 CET). Keep the south edge agricultural rather than filling it with another row of buildings. From the existing Tool House approach at X484–485/Z586–587, turn west on X472–483/Z586–587, preserving the existing stone, then south on X472–473/Z588–607. Ground and overhead clearance verified. Outer garden X454–471/Z598–616: 342 grass blocks at Y31 and clear air through Y42. Leave the west and south countryside and nearby pond untouched.
-
-Three working plots at different stages border a clear cross aisle. A low oak shelter at X455–461/Z611–615 gets a stepped dark-oak roof, a grading bench, baskets and a supported lantern. Keep both east entrance lanes clear and use no active water. A backed sign explains how to leave the center path open. Recheck the Tool House plaque and both approaches before building, and walk the whole route before saving.
 
 ## West Rise Garden Cottages · Ready
 
