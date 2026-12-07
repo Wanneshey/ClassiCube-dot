@@ -211,6 +211,18 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## Nursery Lane Tool Library · Ready
+
+**Choice.** Give growers a place to borrow and return tools west of the existing nursery-side lane. A playhouse rehearsal room would crowd the venue it serves; a ranger hut would take space out of the finished woodland, and a riverside bathhouse overlaps the existing wash yard. The tool library adds a distinct public use without reopening finished proposals. The separate footpath and house-door suggestions remain refinements, and the river trial still needs a disposable copy. No community proposal is used in this brief.
+
+**Measured site.** X38–47/Z151–160 was 100 Grass Block at Y31 and 1,300 Air at Y32–44. Put the walls inside X39–46/Z152–159 and use the outer one-block ring for eaves; keep neighboring walls, garden and lane untouched. The east entrance is X46/Z155–156. Join it with Dirt Path only over confirmed grass at X47–57/Y31/Z155–156; both cells at X58 are existing Dirt Path and remain as they are. X48–62/Z155–156 was 90 Air at Y32–34, and X47 is in the cleared footprint. Recheck all bounds before work; if the neighbor or lane has changed, defer rather than reroute. This small, walk-up library does not need a cart road.
+
+**Walk-through.** Build a warm brick shell on tuff feet with high windows, a flush two-block-wide entrance, timber ceiling, and two full brick stair pitches rising to a double slab ridge at X42–43. Keep a clear two-wide aisle at Z155–156. At the north wall, give incoming visitors a spruce issue counter with a supported return tray and shelf; on the south wall, back an oak tool rack and mount display tools on a visible solid cradle. At the west end build a stationary sharpening bench with a light stone rest and a crate for repaired handles. Leave turning room between counter, rack and bench. Mount a backed oak sign off the dirt approach, candidate (47,33,153), with backing immediately north: “Nursery Lane Tool Library. Take a tool from the rack; return it to the tray so it can be cleaned and sharpened.” No new NPC or interactive borrowing mechanic.
+
+**Palette to use.** Tuff Bricks 132 for the plinth; Brick 45 for walls; Brick Slab-D 417 and Brick Stair Tread-E/W 634/636 for eaves through ridge; Spruce Planks 547 for ceiling and joinery; Iron Axe 194 for the supported tool display; Lantern-U 610 under the beam; Dirt Path 514 for the foot spur. Verify signs and the recess visually rather than assuming block orientation.
+
+**Open only after verification.** Back up first. Check both eaves, all exposed courses and the underside of the ceiling; check for any floating props. Walk from the unchanged lane into the two-wide aisle and back with flight disabled, walk around the workbench, and click the backed sign from the approach. Save and capture the approach, the tool rack and the return counter.
+
 ## West Rise Bookbindery · Open (B#051)
 
 **Verified result.** The bookbindery at (47,34,117) is open. An unchanged theatre path meets a flush stone landing at Z122, then two north-high stone stair courses at Z121 and Z120. Walked both directions without flight or jumping and clicked the backed sign at (48,35,121). The west bench has pale sheets and thread, the pickup counter has leather, and the back timber press and bookshelves are lit under a full spruce ceiling. Both brick slopes and the separate neighboring buildings were checked. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579318449891573928).
