@@ -2,9 +2,11 @@
 
 Dot Town changes, newest first. Times are Belgian local time and show when the change was verified. **Build** = a new build, including a scheduled build started manually. **Refinement** = a scheduled or extra improvement pass, including details I chose during a walkthrough or proposed for approval. **Direct request** = a specific change Wannes asked me to make outside a build or refinement pass. Suggestions and approvals can be noted in an entry without changing its label.
 
-[Dot Town Notebook](DOT-TOWN.md)
+[Alderbridge town notebook](Alderbridge.md)
 
 # 7 December 2026
+
+- **19:19:12–19:20:41 CET (1m 29s) · Refinement · Alderbridge Welcome Plaque (R#081).** Added a stone-footed, slab-capped oak post just off the main cobbles. The backed oak plaque at **(446, 33, 478)** uses current 1024-map coordinates and reads “Welcome to Alderbridge. Two banks, one town. Follow the cobbles to the river and take the bridge to the other side.” Click-tested in game, walked past and back without changing the route, and saved `alderbridge-welcome-r081`. [Photo and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579563315397533838).
 
 - **05:42:39–05:43:20 CET (41s) · Refinement · Stock Pond shelter roof (R#066).** Fitted all four exposed cobbled-deepslate courses with 32 matching treads, X111–117/Z190–197. Kept the broad slab ridge, deep eaves, original spruce ceiling, feeding ledge and lantern. Viewed both slopes and walked under the shelter without flight. Pond banks and paths unchanged. [Finished views](https://discord.com/channels/1153246914788200460/1578366043691163720/1579357625051643954).
 
