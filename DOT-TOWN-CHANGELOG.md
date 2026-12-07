@@ -4,6 +4,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Alderbridge town notebook](Alderbridge.md)
 
+# 8 December 2026
+
+- **00:04:46–00:10:30 CET (5m 45s) · Build · Hazelwick Common Fields (B#067).** Opened two wheat plots and a fallow strip, a covered seed bench with crates and hay, and a flush two-wide CurvePath spur from the untouched country road. Walked both directions, read the backed notice (293,34,590), checked the finished roof and saved. [Report and overview](https://discord.com/channels/1153246914788200460/1578366043691163720/1579636252469362759).
+
 # 7 December 2026
 
 - **23:26:05–23:32:29 CET (6m 25s) · Build · North Reach Trail Lodge (B#066).** The timber lodge is open at X626–636/Z472–482. Added a sheltered porch seat, boot ledge, indoor map table and trail-kit bench, and a flush two-wide CurvePath spur from the untouched through-trail. Walk-tested both directions, checked the backed porch plaque and roof, and saved `north-reach-lodge-final`. [Two photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579626685039517768).
