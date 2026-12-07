@@ -1,6 +1,6 @@
 # Build queue
 
-- **Mill Lane Dairy · Ready.** A compact two-room dairy with a cool draining bench, display shelves and separate foot/cart entrances from Mill Lane. The revised plot avoids the wheat; recheck all clearances. [Measured brief](DOT-TOWN.md#next-build-plan-mill-lane-dairy).
+- **Mill Lane Dairy · Built (B#050).** Sample counter, sandstone basin, and lantern-lit cheese shelves are open. Walked the distinct foot and cart entries, and verified the backed sign. Wheat rows remain intact. [Brief and result](DOT-TOWN.md#mill-lane-dairy--open-b050).
 
 - **West Curve Signal Cabin · Built (B#049).** The rail lookout and signal exhibits are open. Walked the footpath from the existing cobbles, through the flag room, and up/down the guarded stair. Existing railway and train are untouched. [Brief and result](DOT-TOWN.md#west-curve-signal-cabin--open-b049).
 
