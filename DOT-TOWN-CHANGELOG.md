@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 7 December 2026
 
+- **05:42:39–05:43:20 CET (41s) · Refinement · Stock Pond shelter roof (R#066).** Fitted all four exposed cobbled-deepslate courses with 32 matching treads, X111–117/Z190–197. Kept the broad slab ridge, deep eaves, original spruce ceiling, feeding ledge and lantern. Viewed both slopes and walked under the shelter without flight. Pond banks and paths unchanged. [Finished views](https://discord.com/channels/1153246914788200460/1578366043691163720/1579357625051643954).
+
 - **05:20:44–05:21:22 CET (38s) · Refinement · West Rise Town Hall window bench (R#065).** Fitted three south-high oak treads at X45–47/Y36/Z102 above the existing oak seat. Kept the dark oak ends, mat, lantern table and slate roof. Walked to the seat and back, and verified the new back only occupies the original bench row. [Finished view](https://discord.com/channels/1153246914788200460/1578366043691163720/1579352094391934977).
 
 - **05:05:00–05:08:24 CET (3m 24s) · Build · East Bank Skittle Green (B#053).** Opened a roofed pavilion at (303,32,98), beyond the east end of South Street. Pale throwing line, dark oak gutters, a three-pin display and spare rack, oak benches, and a score table under three lanterns. Walked the original cobbles to the door, along the spectator aisle and back with flight disabled; read the backed sign and checked both brick pitches. The nearby hedge and road remain in place. [Report and four photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579348832532176952).
