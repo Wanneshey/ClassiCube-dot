@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 7 December 2026
 
+- **05:20:44–05:21:22 CET (38s) · Refinement · West Rise Town Hall window bench (R#065).** Fitted three south-high oak treads at X45–47/Y36/Z102 above the existing oak seat. Kept the dark oak ends, mat, lantern table and slate roof. Walked to the seat and back, and verified the new back only occupies the original bench row. [Finished view](https://discord.com/channels/1153246914788200460/1578366043691163720/1579352094391934977).
+
 - **05:05:00–05:08:24 CET (3m 24s) · Build · East Bank Skittle Green (B#053).** Opened a roofed pavilion at (303,32,98), beyond the east end of South Street. Pale throwing line, dark oak gutters, a three-pin display and spare rack, oak benches, and a score table under three lanterns. Walked the original cobbles to the door, along the spectator aisle and back with flight disabled; read the backed sign and checked both brick pitches. The nearby hedge and road remain in place. [Report and four photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579348832532176952).
 
 - **04:37:36–04:38:39 CET (1m 03s) · Refinement · River-End Warming Room ash stand (R#064).** Fitted a supported tuff stand and iron ash shovel beside the brick hearth (249,33–34,244). Walk-tested the original aisle both directions and click-tested Blanket 4/4 in place. The bench, wool panel and deepslate-brick roof are unchanged. [Finished view](https://discord.com/channels/1153246914788200460/1578366043691163720/1579341346445983814).
