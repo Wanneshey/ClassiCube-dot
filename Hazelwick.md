@@ -14,4 +14,6 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## In the works
 
+**Common Fields · Ready.** A southbound footpath from the country road will lead between planted rows to a covered seed bench. The road and orchard verge remain untouched. Planned for the 00:00 CET slot, within the measured X278–305/Z567–600 envelope.
+
 The open plot west of the square is reserved for the Clock Hall. It is not yet a building.
