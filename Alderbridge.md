@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## North Reach Trail Lodge
+
+Take the short, level turn off the North Reach woods trail to the timber porch. There’s a backed seat and a lantern by the boot ledge. Indoors, the chart table, trail register and kit bench are open; the path into the woods stays separate. The lodge is X626–636/Z472–482 in current coordinates, with its backed notice at (624,34,482). [B#066 report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579626685039517768).
+
 ## West Rise Tailor’s Room
 
 From the Exchange’s gravel lane, take the short two-wide dirt path to the red-brick shop. Red cloth and folded white fabric fill the paired windows. A lantern sits at the counter, the long cutting table gets the north window light, and a birch screen shelters the little fitting bench. In the 1024 map, the shop is X422–434/Z553–563 and the clickable entrance plaque is at (429,34,564). [B#065 report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579605402633642126).
@@ -211,25 +215,7 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## North Reach Trail Lodge · Ready
-7 December, 22:50 CET standard planning slot for the 23:00 CET build. No live edits in planning.
-
-### Why this location
-A low lodge gives North Reach walkers a purposeful arrival and dry place to sit and check a map. A bird hide would need a more careful shoreline survey and could intrude on the forest viewpoint; a second town or distant cabin would need a genuinely connected new district. The initial idea was inside the woods. The live view moved it to the clearing along the existing walk, keeping the tree line, woods loop, gravel service areas, and other buildings intact. No borrowed community suggestion, new palette or NPC.
-
-### Live survey and limits
-- 1024 × 128 × 1024 dot-town, confirmed with /mapinfo. Named anchor: North Reach Wood's backed oak sign (625,33,444) was measured as WallOakSign-N. View from (621,32,477) east shows the trees separated on the left and existing brick buildings farther across the green.
-- X624–638/Z471–483 was entirely GrassBlock at Y31 (195 cells), and Air throughout Y32–42 (2,145 cells). Main lodge X626–636/Z472–482; eaves X624–637/Z471–483. The two-block covered west projection contains the porch; don't widen it into the existing trail or mow the strip north of Z471. Preserve the open green between woodland and buildings, existing through-trail X619–621 and the neighboring brick buildings.
-- X619–621/Z477–478: 6 DirtPath at Y31. The three cells farther east X622–624/Z477–478: 6 grass at Y31 and 12 Air to Y33. CurvePath v2 default two wide, marks (621,31,477) and (624,31,477); check it previews only the six measured grass cells. Porch Y31 stone threshold X625–626/Z474–480 (connection is Z477–478; preserve grass beyond approved deck and path). Preview, apply, measure, then walk both ways without flight.
-
-### Timber lodge after the site revision
-- Flush spruce plank floor, pale tuff brick 132 or stone brick 65 skirting, oak corner logs and a spruce wall field. Put a centered three-block west approach X626/Z476–478 with Y32–34 clear, full lintel Y35; this is a public open shelter. West display/protective screen outside the aisle. Preserve a west-to-east central route with furniture north/south rather than in the door line. Place paired north and south windows and a centered rear picture window; use the rear window to light a map shelf, not to create a second road.
-- Timber deck beam X624–626 and porch posts away from the straight walk at X624 with Z473 and Z481. Eaves X624–637/Z471–483. Main ridge runs east-west at Z477. Full ceiling at Y36 over enclosed room and proper top ridge, with all dark oak paired stair courses over the lodge and porch. Base DarkOakSlab-D 159; for each offset i=0..5 with base Y36+i and treads one higher, north slope at Z471+i high to SOUTH (verify ID484), south slope at Z483-i high to NORTH (verify ID482). Center ridge dark oak 261 at Z477/Y41–42. Fill timber gables symmetrically at X626 and X636 under the slopes and close the ceiling. Check orientation and roof clearance before writing; no unsupported porch lanterns.
-- On the porch: a short backed waiting seat, a full-block ledge for muddy boots, and one lantern on a solid post ledge. Indoors: north-side map-reading table with one white-paper carpet; south-side kit bench and stacked crates on flush floor; a wide east window over the wall-backed register shelf. Keep the standing aisle and both ends of each bench clear. Use spruce and oak textures only, glass 20, crate 64, verified standing lantern 609 and paper 384. Existing anchored signs, roads and forest are outside scope.
-- Optional backed existing 730 WallOakSign-W only if enabled and matched to backing (do not toggle unknown settings), or make a normal backed 727 NorthEdge plaque on a dedicated post beside the porch. Click-test: “North Reach Trail Lodge. Read the trail chart before you go. Leave the benches clear for walkers coming out of the wood.”
-
-### Build gate
-Recheck exact map, named anchor, notch and elevation, existing through-junction and clearance; obtain a named pre-build backup. Post Start only after safe recheck. Verify threshold both ways, visitor aisle, furniture supports, both roof slopes, ridge and ceiling, intact trail and the readable plaque. Save named final and take two finished viewpoints. No grading, no extra homes, no edits north of the measured work bounds.
+The North Reach Trail Lodge plan is now complete. See its finished entry above.
 
 ## West Rise Garden Cottages · Open (B#054)
 
