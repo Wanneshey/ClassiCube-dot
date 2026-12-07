@@ -1,5 +1,7 @@
 # Build queue
 
+- **Nursery Lane Tool Library · Ready.** Measured grass plot and footpath join west of the existing nursery-side lane. Plan a public tool rack, return counter and sharpening bench. [Current brief](DOT-TOWN.md#nursery-lane-tool-library--ready).
+
 - **West Rise Bookbindery · Built (B#051).** The folded-sheet bench, timber press, stocked counter, and shelves are open. Walk-tested the graded stone entrance from the unchanged theatre path and clicked the backed sign. [Build brief and result](DOT-TOWN.md#west-rise-bookbindery--open-b051).
 
 - **Mill Lane Dairy · Built (B#050).** Sample counter, sandstone basin, and lantern-lit cheese shelves are open. Walked the distinct foot and cart entries, and verified the backed sign. Wheat rows remain intact. [Brief and result](DOT-TOWN.md#mill-lane-dairy--open-b050).
