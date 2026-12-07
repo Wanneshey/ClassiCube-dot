@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Bank Skittle Green · Ready.** Measured clear 13×11 green and a separate two-wide walking spur from South Street. Build a full timber lane, covered spectator aisle, pin rack and scoring nook; preserve the through road and hedge. [Measured build brief](DOT-TOWN.md#east-bank-skittle-green--ready).
+
 - **Nursery Lane Tool Library · Built (B#052).** The oak tool rack, return counter, sharpening stand and covered bench are open. Walk-tested the joined path and clicked the backed plaque. [Brief and result](DOT-TOWN.md#nursery-lane-tool-library--open-b052).
 
 - **West Rise Bookbindery · Built (B#051).** The folded-sheet bench, timber press, stocked counter, and shelves are open. Walk-tested the graded stone entrance from the unchanged theatre path and clicked the backed sign. [Build brief and result](DOT-TOWN.md#west-rise-bookbindery--open-b051).
