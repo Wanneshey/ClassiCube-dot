@@ -203,6 +203,12 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## South Fields Granary and Threshing Yard · Extended plan, eP#002
+
+**For 21:00 CET, 7 December, on the 1024 × 128 × 1024 map.** The wheat beds and granary will stay separated by an open field. Pedestrians come from the Market Garden aisle at X463–464/Z615; the separate cart lead X472–474/Z608–641 joins the Tool House lane. The compound fits inside X439–480/Z636–670, measured as grass under open air.
+
+The main phase lays the two approaches, a 17×20 mirrored timber-and-brick granary with a lined dark oak roof, and a long open cart shed facing the threshing court. Keep the aligned north and south doors and a separate service entrance. At :30, use the same project to finish the sorting counter, storage bays, benches, lanterns and backed notice, check both roofs and rear elevations, and walk the two routes before calling it done. [Planning report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579586319976505425).
+
 ## West Rise Garden Cottages · Ready
 
 **Choice.** A pair of ordinary homes, not another workshop, on the rise above the playhouse walk. A covered market would duplicate Bridge Market Hall and the bathhouse still overlaps the Wash Yard. This pair uses the two existing levels rather than flattening the hill. The suggestion tracker and staged inbox remain unchanged: pathway bends and compatible door swaps apply to existing places, and the river needs a disposable copy test. This brief uses no submitted proposal. If the east envelope changes, finish the lower home and the shared walk only as a self-contained phase; defer rather than cut an unsurveyed route or borrow the playhouse grounds.
