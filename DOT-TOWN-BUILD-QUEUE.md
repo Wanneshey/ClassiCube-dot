@@ -1,5 +1,7 @@
 # Build queue
 
+- **West Rise Bookbindery · Ready.** Raised walk-in shop off the theatre footpath, with a folded-sheet bench, static book press and pickup counter. The measured plot uses the rise rather than flattening it. [Measured build brief](DOT-TOWN.md#next-build-plan-west-rise-bookbindery).
+
 - **Mill Lane Dairy · Built (B#050).** Sample counter, sandstone basin, and lantern-lit cheese shelves are open. Walked the distinct foot and cart entries, and verified the backed sign. Wheat rows remain intact. [Brief and result](DOT-TOWN.md#mill-lane-dairy--open-b050).
 
 - **West Curve Signal Cabin · Built (B#049).** The rail lookout and signal exhibits are open. Walked the footpath from the existing cobbles, through the flag room, and up/down the guarded stair. Existing railway and train are untouched. [Brief and result](DOT-TOWN.md#west-curve-signal-cabin--open-b049).
