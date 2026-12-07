@@ -211,7 +211,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Nursery Lane Tool Library · Ready
+## Nursery Lane Tool Library · Open (B#052)
+
+**Verified result.** The library is open at (45,32,155). A two-wide dirt spur meets the original lane at X58; walked through the flush stone entrance, down the aisle and back with flight disabled. The oak display rack carries an axe, hoe and shovel on solid supports. A pale return tray and cloth sit on the counter; the stone-topped sharpening stand is in the rear corner. Both brick stair pitches, the timber ceiling, and the dark oak waiting bench are complete. Clicked the backed oak plaque at (47,33,153): “Nursery Lane Tool Library. Return tools to the tray so they can be cleaned and sharpened.” Neighboring buildings and original lane are unchanged. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579332174551719966).
 
 **Choice.** Give growers a place to borrow and return tools west of the existing nursery-side lane. A playhouse rehearsal room would crowd the venue it serves; a ranger hut would take space out of the finished woodland, and a riverside bathhouse overlaps the existing wash yard. The tool library adds a distinct public use without reopening finished proposals. The separate footpath and house-door suggestions remain refinements, and the river trial still needs a disposable copy. No community proposal is used in this brief.
 
