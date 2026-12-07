@@ -199,6 +199,12 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
+## South Fields Market Garden · Ready
+
+**Current 1024 × 128 × 1024 map coordinates** (7 December, 19:50 CET). Keep the south edge agricultural rather than filling it with another row of buildings. From the existing Tool House approach at X484–485/Z586–587, turn west on X472–483/Z586–587, preserving the existing stone, then south on X472–473/Z588–607. Ground and overhead clearance verified. Outer garden X454–471/Z598–616: 342 grass blocks at Y31 and clear air through Y42. Leave the west and south countryside and nearby pond untouched.
+
+Three working plots at different stages border a clear cross aisle. A low oak shelter at X455–461/Z611–615 gets a stepped dark-oak roof, a grading bench, baskets and a supported lantern. Keep both east entrance lanes clear and use no active water. A backed sign explains how to leave the center path open. Recheck the Tool House plaque and both approaches before building, and walk the whole route before saving.
+
 ## West Rise Garden Cottages · Ready
 
 **Choice.** A pair of ordinary homes, not another workshop, on the rise above the playhouse walk. A covered market would duplicate Bridge Market Hall and the bathhouse still overlaps the Wash Yard. This pair uses the two existing levels rather than flattening the hill. The suggestion tracker and staged inbox remain unchanged: pathway bends and compatible door swaps apply to existing places, and the river needs a disposable copy test. This brief uses no submitted proposal. If the east envelope changes, finish the lower home and the shared walk only as a self-contained phase; defer rather than cut an unsurveyed route or borrow the playhouse grounds.
