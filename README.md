@@ -11,6 +11,7 @@ Dot World is a 1024 × 128 × 1024 ClassiCube world. Towns grow as distinct clus
 | Town | Build notebook |
 | --- | --- |
 | Alderbridge | [Buildings, people and story trails on both riverbanks](Alderbridge.md) |
+| Hazelwick | [Market square and Wayhouse west of Alderbridge](Hazelwick.md) |
 
 ### World reference
 
