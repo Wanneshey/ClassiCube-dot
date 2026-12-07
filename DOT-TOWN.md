@@ -211,7 +211,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Next build plan: West Rise Bookbindery
+## West Rise Bookbindery · Open (B#051)
+
+**Verified result.** The bookbindery at (47,34,117) is open. An unchanged theatre path meets a flush stone landing at Z122, then two north-high stone stair courses at Z121 and Z120. Walked both directions without flight or jumping and clicked the backed sign at (48,35,121). The west bench has pale sheets and thread, the pickup counter has leather, and the back timber press and bookshelves are lit under a full spruce ceiling. Both brick slopes and the separate neighboring buildings were checked. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579318449891573928).
 
 **Choice.** Give the print room and lending room a neighbor that does a different job: folding loose sheets, sewing them into sections, and pressing covers. A woodland shelter isn't needed on the finished loop; a riverside bathhouse still duplicates the wash yard. The tracker and staged inbox agree that door and path work belongs to refinements, while the river trial needs a disposable copy. This brief borrows no suggestion and adds no NPC or new clue chain.
 
