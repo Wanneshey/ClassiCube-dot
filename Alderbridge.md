@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## South Fields Granary and Threshing Yard
+
+Across the open seed field from the Market Garden, the oak-and-brick granary has big north and south doors, a lit central aisle, a sorting ledger and raised grain stores. The pedestrian tie is X463–464/Z615; the separate cart lead from the Tool House runs X472–474/Z608–641 to the cobbled court and two covered bays. The rear gravel apron has its own straw platform and empty-crate post. In this 1024 map, the main compound is X439–480/Z636–670; the working meadow remains open between it and the market garden. [Finished build eB#002](https://discord.com/channels/1153246914788200460/1578366043691163720/1579597063316840488) · [Apron and seed rows eR#002](https://discord.com/channels/1153246914788200460/1578366043691163720/1579597039010975947).
+
 ## South Fields Market Garden
 
 Take the two-wide dirt path west from the Tool House lane, then turn south between three working wheat beds. A low dark oak roof shelters the grading bench, with a hanging lantern, bundled wheat and crates. There is a compost tray at the field edge. The farm occupies X454–471/Z598–616 in the expanded world; look for the supported sign at (460,33,610). [Build B#064 and two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579574600604590110).
@@ -202,12 +206,6 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 - **Cinder Lane:** Keep the cottages on the street edge. Leave visible grass and yard space behind them rather than fitting a third building into the gap.
 
 # Next build plan
-
-## South Fields Granary and Threshing Yard · Extended plan, eP#002
-
-**For 21:00 CET, 7 December, on the 1024 × 128 × 1024 map.** The wheat beds and granary will stay separated by an open field. Pedestrians come from the Market Garden aisle at X463–464/Z615; the separate cart lead X472–474/Z608–641 joins the Tool House lane. The compound fits inside X439–480/Z636–670, measured as grass under open air.
-
-The main phase lays the two approaches, a 17×20 mirrored timber-and-brick granary with a lined dark oak roof, and a long open cart shed facing the threshing court. Keep the aligned north and south doors and a separate service entrance. At :30, use the same project to finish the sorting counter, storage bays, benches, lanterns and backed notice, check both roofs and rear elevations, and walk the two routes before calling it done. [Planning report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579586319976505425).
 
 ## West Rise Garden Cottages · Ready
 
