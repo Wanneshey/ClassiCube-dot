@@ -1,6 +1,8 @@
 # Build queue
 
-- **West Rise Garden Cottages · Ready.** Two furnished homes with distinct roofs and landings share a short walk above the playhouse. Both footprints and the graded connection to the original path are measured. [Measured build brief](DOT-TOWN.md#west-rise-garden-cottages--ready).
+- **North Reach Trail Lodge · Ready.** A compact timber lodge with dry porch seating, a map table, and a short accessible path from the existing woods trail. The woodland and through trail stay intact. [Surveyed build brief](Alderbridge.md#north-reach-trail-lodge--ready).
+
+- **West Rise Garden Cottages · Open (B#054).** Two furnished homes with distinct roofs and landings share a short walk above the playhouse. Both footprints and the graded connection to the original path are measured. [Historic brief](Alderbridge.md#west-rise-garden-cottages--open-b054) · [Finished build and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579399863861510284).
 
 - **East Bank Skittle Green · Built (B#053).** A roofed timber lane, pin rack, score table and spectator benches are open. Walk-tested the South Street spur and aisle and clicked the backed plaque. [Brief and result](DOT-TOWN.md#east-bank-skittle-green--open-b053).
 
