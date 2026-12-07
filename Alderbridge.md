@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## West Rise Tailor’s Room
+
+From the Exchange’s gravel lane, take the short two-wide dirt path to the red-brick shop. Red cloth and folded white fabric fill the paired windows. A lantern sits at the counter, the long cutting table gets the north window light, and a birch screen shelters the little fitting bench. In the 1024 map, the shop is X422–434/Z553–563 and the clickable entrance plaque is at (429,34,564). [B#065 report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579605402633642126).
+
 ## South Fields Granary and Threshing Yard
 
 Across the open seed field from the Market Garden, the oak-and-brick granary has big north and south doors, a lit central aisle, a sorting ledger and raised grain stores. The pedestrian tie is X463–464/Z615; the separate cart lead from the Tool House runs X472–474/Z608–641 to the cobbled court and two covered bays. The rear gravel apron has its own straw platform and empty-crate post. In this 1024 map, the main compound is X439–480/Z636–670; the working meadow remains open between it and the market garden. [Finished build eB#002](https://discord.com/channels/1153246914788200460/1578366043691163720/1579597063316840488) · [Apron and seed rows eR#002](https://discord.com/channels/1153246914788200460/1578366043691163720/1579597039010975947).
