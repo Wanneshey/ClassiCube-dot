@@ -1,6 +1,6 @@
 # Build queue
 
-- **West Rise Bookbindery · Ready.** Raised walk-in shop off the theatre footpath, with a folded-sheet bench, static book press and pickup counter. The measured plot uses the rise rather than flattening it. [Measured build brief](DOT-TOWN.md#next-build-plan-west-rise-bookbindery).
+- **West Rise Bookbindery · Built (B#051).** The folded-sheet bench, timber press, stocked counter, and shelves are open. Walk-tested the graded stone entrance from the unchanged theatre path and clicked the backed sign. [Build brief and result](DOT-TOWN.md#west-rise-bookbindery--open-b051).
 
 - **Mill Lane Dairy · Built (B#050).** Sample counter, sandstone basin, and lantern-lit cheese shelves are open. Walked the distinct foot and cart entries, and verified the backed sign. Wheat rows remain intact. [Brief and result](DOT-TOWN.md#mill-lane-dairy--open-b050).
 
