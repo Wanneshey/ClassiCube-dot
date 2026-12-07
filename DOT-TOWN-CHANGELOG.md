@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **00:20:09–00:21:34 CET (1m 25s) · Refinement · Hazelwick Square benches (R#085).** Added two inward-facing dark oak backed seats at X255–257/Z559 and Z571, and supported lantern posts just outside X258. Walked the unchanged cart entrance both directions and saved. [Finished view](https://discord.com/channels/1153246914788200460/1578366043691163720/1579639037759594710).
+
 - **00:04:46–00:10:30 CET (5m 45s) · Build · Hazelwick Common Fields (B#067).** Opened two wheat plots and a fallow strip, a covered seed bench with crates and hay, and a flush two-wide CurvePath spur from the untouched country road. Walked both directions, read the backed notice (293,34,590), checked the finished roof and saved. [Report and overview](https://discord.com/channels/1153246914788200460/1578366043691163720/1579636252469362759).
 
 # 7 December 2026
