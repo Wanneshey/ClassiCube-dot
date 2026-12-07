@@ -211,7 +211,9 @@ Keep some land open on purpose. The road grid should connect neighborhoods witho
 
 # Next build plan
 
-## Next build plan: Mill Lane Dairy
+## Mill Lane Dairy · Open (B#050)
+
+**Verified result.** The dairy at (161,32,158) has a pale front sample counter, a sandstone basin, and a lit two-tier cheese shelf behind the divider. The two-wide dirt approach and separate three-wide cobble apron both join the existing road. Walked both entries and the indoor aisle without flight and clicked the backed sign at (165,33,155). Both stone roof slopes and the continuous spruce ceiling were checked. The wheat, original road and pasture were not touched. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579302168102576159).
 
 **Choice.** Give the stock common a nearby place to turn milk into something ready for market. A cool dairy and its separate cart entry have a different purpose from the Apple Press and Watermill. A riverside bathhouse still duplicates the Wash Yard, and a forest hut can wait without disturbing the woodland. Reviewed the separate tracker and staged inbox: domestic doors and path bends are refinements, the river bed/depth trial still needs a disposable copy, and no suggestion is borrowed for this brief. Preserve open pasture, crops, the pond and the parked freight wagon.
 
