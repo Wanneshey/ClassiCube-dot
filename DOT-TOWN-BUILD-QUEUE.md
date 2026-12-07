@@ -1,5 +1,7 @@
 # Build queue
 
+- **West Rise Garden Cottages · Ready.** Two furnished homes with distinct roofs and landings share a short walk above the playhouse. Both footprints and the graded connection to the original path are measured. [Measured build brief](DOT-TOWN.md#west-rise-garden-cottages--ready).
+
 - **East Bank Skittle Green · Built (B#053).** A roofed timber lane, pin rack, score table and spectator benches are open. Walk-tested the South Street spur and aisle and clicked the backed plaque. [Brief and result](DOT-TOWN.md#east-bank-skittle-green--open-b053).
 
 - **Nursery Lane Tool Library · Built (B#052).** The oak tool rack, return counter, sharpening stand and covered bench are open. Walk-tested the joined path and clicked the backed plaque. [Brief and result](DOT-TOWN.md#nursery-lane-tool-library--open-b052).
