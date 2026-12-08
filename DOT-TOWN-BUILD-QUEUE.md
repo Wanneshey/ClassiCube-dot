@@ -1,5 +1,7 @@
 # Build queue
 
+- **North Reach Field Table · Ready for 10:00 CET, 8 December.** A walked spur to three specimen displays and a low seat, outside the lodge and woodland footprints. [Town notebook](Alderbridge.md#north-reach-field-table).
+
 - **South Fields Clothworks · Open (eB#005).** Both original approaches, the brick-roofed hall, covered drying gallery and four work bays are open. Finished in the main phase. [Town notebook](Alderbridge.md#south-fields-clothworks) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579773232511324200).
 
 - **South Fields Wool Shed · Open (B#073).** Sorting bench, dry bale racks and both thresholds are open. Walked the curved link to the original Market Garden path. [Town notebook](Alderbridge.md#south-fields-wool-shed) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579756794652139592).
