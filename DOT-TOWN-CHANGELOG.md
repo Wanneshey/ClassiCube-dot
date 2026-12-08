@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **11:44:02–11:44:38 CET · Refinement · Under the Sail Loft Eaves (R#097).** Fitted a four-block dark oak staging rack against the rear plinth at X657–660/Z600. The folded sail and bundle sit on full supports, and the Print Room bend and grass passage stayed clear on foot. Saved `sail-loft-laydown-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579810935667957821).
+
 - **11:23:43–11:24:35 CET · Refinement · The First Proof (R#096).** Added a supported stone ink tray on the west paper table and a backed, clickable Sail Loft notice at (663,33,613) beside the east drying shelf. Walked the unchanged center aisle and saved `east-bank-first-proof-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579805890184486984).
 
 - **11:04:30–11:12:56 CET (8m 26s) · Build · East Bank Print Room (B#075).** Opened a brick workshop beyond the Sail Loft, X654–664/Z610–621, with a timber press, a west paper table, an east drying shelf and lined dark-oak stair roof. Joined the 49-cell CurvePath to the old gravel, walked the flush doorway both ways and read the backed plaque. Saved `east-bank-print-room-final`. [Report and two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579802957506158672).
