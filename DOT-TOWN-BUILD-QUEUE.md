@@ -1,6 +1,6 @@
 # Build queue
 
-- **East Bank Print Room · Ready for 11:00 CET, 8 December.** The measured lane shifts clear of the Sail Loft wall before turning toward a compact print shop. [Town notebook](Alderbridge.md#east-bank-print-room).
+- **East Bank Print Room · Built in B#075.** Opened and saved; the curved lane, timber press and paper stations are in use. [Town notebook](Alderbridge.md#east-bank-print-room).
 
 - **North Reach Field Table · Open (B#074).** Follow the short side path to a stone landing with three woodland samples and a seat. Trees and the main walking route are unchanged. [Town notebook](Alderbridge.md#north-reach-field-table). [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579790859883388988).
 
