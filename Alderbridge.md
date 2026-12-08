@@ -10,7 +10,7 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 ## North Reach Riverwatch
 
-Planned for the 13:00 CET extended build, 8 December. A long public map hall, a low enclosed river window and an open lesson court fit between the river and North Reach Wood. The court will link the town gravel to the existing woodland trail without moving the bank or trees. Not yet built.
+The town gravel and the North Reach woodland trail meet outside a stone hall with riverbank samples, a floor guide and a low river room. A blue and white gauge tells the visitor how to read the river from its west window. The bank and trees are unchanged. Open and saved in eB#006. [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579834991938895882).
 
 ## East Bank Lamplighter’s Cottage
 
