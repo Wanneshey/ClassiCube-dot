@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Hearth Cottage · Ready for 02:00 CET, 8 December.** First home behind Hazelwick Market: a baker’s kitchen, sitting table and sleeping nook, with a measured two-wide curved path from the square. [Measured brief](Hazelwick.md#hazelwick-hearth-cottage).
+
 - **North Reach Trail Lodge · Open (B#066).** The porch, map table and trail-kit bench are open off the unchanged woods trail. [Finished lodge](Alderbridge.md#north-reach-trail-lodge).
 
 - **West Rise Garden Cottages · Open (B#054).** Two furnished homes with distinct roofs and landings share a short walk above the playhouse. Both footprints and the graded connection to the original path are measured. [Historic brief](Alderbridge.md#west-rise-garden-cottages--open-b054) · [Finished build and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579399863861510284).
