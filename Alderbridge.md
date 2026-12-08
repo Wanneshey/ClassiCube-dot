@@ -22,7 +22,7 @@ Across the green from the Exchange, a two-wide curved lane leads to the basket r
 
 ## North Reach Field Table
 
-Open since 8 December. Just north of the lodge, take the short side path to a stone landing. Oak leaves, spruce needles and moss sit on three stone stands opposite a backed bench and lantern. The field note explains what to look for; the living trees and the through-trail are unchanged.
+Open since 8 December (B#074). Just north of the lodge, take the short side path to a stone landing. Oak leaves, spruce needles and moss sit on three stone stands opposite a backed bench and lantern. The field note explains what to look for; the living trees and the through-trail are unchanged. [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579790859883388988).
 
 ## North Reach Trail Lodge
 
