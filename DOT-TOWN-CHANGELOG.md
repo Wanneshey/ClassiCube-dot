@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **16:23:29–16:24:36 CET · Refinement · Timber Under the Eaves (R#100).** Set a supported rack for spare axle blanks and a fittings crate under the wheelwright’s south eave, on a two-deep tuff apron. Walked the unchanged exterior clearance and saved `wheelwright-stock-rack-final`. [Notebook](Hazelwick.md#hazelwick-wheelwright) · [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579881391921823865).
+
 - **16:03:34–16:11:37 CET · Build · Hazelwick Wheelwright (B#078).** Built a complete timber workshop with paired windows, full brick stair roof and a truing stand opposite the axle bench. A previewed two-wide footpath links the existing gravel lane to the tuff threshold without taking field space. Walked the path and aisle, checked the backed sign, and saved `hazelwick-wheelwright-final`. [Notebook](Hazelwick.md#hazelwick-wheelwright) · [Two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579878124047569074).
 
 - **15:40:41–15:41:21 CET · Refinement · Under the Market Store Eaves (R#099).** Added a timber gutter beneath the east eave and an iron downpipe into a supported catchbox. Walked the unchanged outside clearance and saved `market-store-eaves-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579870508218847363).
