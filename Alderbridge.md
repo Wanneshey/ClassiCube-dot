@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## East Bank Print Room
+
+Planned for 11:00 CET, 8 December. A bend off the existing Sail Loft lane leads to a brick print shop, with a timber press, a lit worktable and drying shelves for ferry notices. The old gravel and meadow stay in place. Not yet built.
+
 ## South Fields Clothworks
 
 Open since 8 December (eB#005). From the Market Garden lane or the Wool Shed loading apron, follow the path to the lamp-lit stone court. Under the brick stair roof, visitors can see raw fleece at the inspection bench, a blue-and-white loom, and a folding table by the east door. The low drying gallery is reachable through that door and by an outside path from the loading apron. Both gabled ends, all three doors and the original paths were checked. [See the hall, loom and drying gallery](https://discord.com/channels/1153246914788200460/1578366043691163720/1579773232511324200).
