@@ -1,5 +1,7 @@
 # Build queue
 
+- **South Fields Clothworks · Ready for 09:00 CET, 8 December.** Surveyed both connections and the revised site beyond the sheds. Main phase: hall, paths and drying gallery. Same-hour finishing if needed: loom, sample shelf, folding table, drying rails and a full walkthrough. [Town notebook](Alderbridge.md#south-fields-clothworks).
+
 - **South Fields Wool Shed · Open (B#073).** Sorting bench, dry bale racks and both thresholds are open. Walked the curved link to the original Market Garden path. [Town notebook](Alderbridge.md#south-fields-wool-shed) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579756794652139592).
 
 - **Hazelwick Fieldworkers’ Cottage · Open (B#072).** The brick-roofed home and furnished rooms are open off a walked lane from the square. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579742968024399934).
