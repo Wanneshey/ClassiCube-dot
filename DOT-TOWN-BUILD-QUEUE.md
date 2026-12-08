@@ -1,6 +1,6 @@
 # Build queue
 
-- **North Reach Field Table · Open.** Follow the short side path to a stone landing with three woodland samples and a seat. Trees and the main walking route are unchanged. [Town notebook](Alderbridge.md#north-reach-field-table).
+- **North Reach Field Table · Open (B#074).** Follow the short side path to a stone landing with three woodland samples and a seat. Trees and the main walking route are unchanged. [Town notebook](Alderbridge.md#north-reach-field-table). [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579790859883388988).
 
 - **South Fields Clothworks · Open (eB#005).** Both original approaches, the brick-roofed hall, covered drying gallery and four work bays are open. Finished in the main phase. [Town notebook](Alderbridge.md#south-fields-clothworks) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579773232511324200).
 
