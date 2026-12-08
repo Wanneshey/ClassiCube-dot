@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## South Fields Wool Shed
+
+From the Market Garden junction, a curved lane leads to the broad wool shed door. The pale sorting bench sits under the north windows; tied bundles wait on the south rack and the dispatch shelf sits by the smaller east opening. Keep the stone aisle clear for the short walk through. Find the shed at X489–499/Z605–617. The old garden paths and beds are unchanged. [B#073 report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579756794652139592).
+
 ## West Rise Basketmakers
 
 Across the green from the Exchange, a two-wide curved lane leads to the basket repair shop. The north door opens to a clear stone aisle between the mending bench and reed bin on one side and the customer counter and pickup shelf on the other. The white gables and dark stair roof stand south of the Exchange without taking up the yard or its paving. The workshop is open at X419–429, Z608–618, with an explainer beside the door. [B#071 report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579726678966669345).
@@ -94,11 +98,6 @@ The live world is **1024 × 128 × 1024**. See the [README](README.md) for entry
 
 - **Mill Lane Cottages, first house** (159, 32, 189): Furnished brick millworker cottage west of the cart road. Enter via the short dirt path at Z188. [Photos](images/buildings/mill-lane-cottages).
 
-## In the works
-
-### South Fields Wool Shed
-
-A small wool sorting and dispatch shed east of the market garden. The garden path will branch toward a broad west door. A sorting bench and dry bale racks will face across the clear middle aisle, with a separate rear door for parcels. Planned walls X489–499/Z605–617, with a tuff footing, matched dark oak stair roof and a short CurvedPath spur that leaves the crops and old roads alone.
 
 # People
 
