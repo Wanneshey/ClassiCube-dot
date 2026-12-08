@@ -29,10 +29,8 @@ The cart road and neighboring Well Court are unchanged. Entrance on the north si
 
 **Under the Market Store Eaves (R#099).** A timber gutter and iron downpipe lead to a catchbox on a small stone pad at the back corner. The roof and the loading lane are unchanged. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579870508218847363).
 
-## Hazelwick Wheelwright (planned)
+## Hazelwick Wheelwright
 
-**16:00 CET, 8 December.** From the country road, a footpath between the oven and Common Fields leads to an east-facing workshop. A wheel on a truing stand, a fitting bench and a rack of timber axles will give the room a clear purpose.
+**Open in B#078.** Follow the two-wide footpath from the country road between Common Oven and the wheat. It turns into a tuff landing at the wide east doorway. The brick stair roof shelters a timber wheel on its truing stand, an axle rack and bench on the opposite wall, and a clear aisle between them.
 
-- **Site:** wall footprint X149–161/Z773–783 with brick stair roof X148–162/Z772–784. The full floor and roof clearance were measured. The workshop faces east so it does not crowd the oven’s yard or the crop rows. Keep three blocks clear at the loading door, centered on Z778.
-- **Approach:** start south of the existing gravel near (164,32,746). Follow the walked, measured grass corridor between the oven and fields, then turn into the short east landing. Preview the footpath before applying; leave old gravel and all crops untouched.
-- **Finish:** paired windows, supported lamps, full roof on both slopes with closed gables, stout storage racks and room to walk past the wheel. Verify the roof, wheel support and backed sign before saving. No NPC or palette work.
+Door center (161,32,778); backed sign (162,34,776). The field and existing gravel road remain unchanged. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579878124047569074).
