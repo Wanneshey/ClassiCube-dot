@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Fieldworkers’ Cottage · Ready for 07:00 CET, 8 December.** One furnished home behind Clock Hall with a measured two-wide curved lane from the square. [Town notebook](Hazelwick.md#hazelwick-fieldworkers-cottage).
+
 - **West Rise Basketmakers · Open (B#071).** The mending bench, reed bin and pickup shelf are ready off a walked curved lane from the Exchange. [Town notebook](Alderbridge.md#west-rise-basketmakers) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579726678966669345).
 
 - **Hazelwick Winter Garden · Open (eB#004).** Four growing beds, a covered seed veranda and both walked connections are open. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579713736602681488).
