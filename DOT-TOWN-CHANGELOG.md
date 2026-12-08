@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **17:21:42–17:22:49 CET · Refinement · Flowers by the Reading Bench (R#101).** Added two low, tuff-edged flower beds beside the outdoor bench, walked the unchanged court path and saved `reading-court-beds-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579896044202885261).
+
 - **17:00:34–17:15:43 CET · Extended Build · Hazelwick Charter School and Reading Court (eB#007).** Built a complete school and a shelter with dedicated classroom, reading room, and outdoor seating. Both previewed footpaths joined existing gravel to the tuff court. Walked both routes and the aisle, checked both roof slopes and notices, and saved `hazelwick-charter-school-final`. No continuation required. [Notebook](Hazelwick.md#hazelwick-charter-school-and-reading-court) · [Four photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579894257421127772).
 
 - **16:23:29–16:24:36 CET · Refinement · Timber Under the Eaves (R#100).** Set a supported rack for spare axle blanks and a fittings crate under the wheelwright’s south eave, on a two-deep tuff apron. Walked the unchanged exterior clearance and saved `wheelwright-stock-rack-final`. [Notebook](Hazelwick.md#hazelwick-wheelwright) · [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579881391921823865).
