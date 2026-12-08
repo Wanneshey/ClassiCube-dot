@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Wheelwright · Ready for 16:00 CET, 8 December.** Measured timber-workshop site, wheel stand and fitting bench, with a footpath between the oven and fields. [Brief](Hazelwick.md#hazelwick-wheelwright-planned).
+- **Hazelwick Wheelwright · Open (B#078).** Brick-roofed timber workshop, working aisle, truing stand and walked connection to the country road. [Town notebook](Hazelwick.md#hazelwick-wheelwright) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579878124047569074).
 
 - **Hazelwick Market Store · Open (B#077).** Dry racks, scale counter and the clear loading doorway have been walked and saved. [Town notebook](Hazelwick.md#hazelwick-market-store) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579865836322033686).
 
