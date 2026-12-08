@@ -1,6 +1,6 @@
 # Build queue
 
-- **South Fields Clothworks · Ready for 09:00 CET, 8 December.** Surveyed both connections and the revised site beyond the sheds. Main phase: hall, paths and drying gallery. Same-hour finishing if needed: loom, sample shelf, folding table, drying rails and a full walkthrough. [Town notebook](Alderbridge.md#south-fields-clothworks).
+- **South Fields Clothworks · Open (eB#005).** Both original approaches, the brick-roofed hall, covered drying gallery and four work bays are open. Finished in the main phase. [Town notebook](Alderbridge.md#south-fields-clothworks) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579773232511324200).
 
 - **South Fields Wool Shed · Open (B#073).** Sorting bench, dry bale racks and both thresholds are open. Walked the curved link to the original Market Garden path. [Town notebook](Alderbridge.md#south-fields-wool-shed) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579756794652139592).
 
