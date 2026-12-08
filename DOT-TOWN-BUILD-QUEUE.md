@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Market Store · Ready for 15:00 CET, 8 December.** Measured footprint near the square, sheltered loading threshold, dry storage shelves and a clear aisle. Preserve the road and wash shelter. [Brief](Hazelwick.md#hazelwick-market-store-planned).
+
 - **North Reach Riverwatch · Built in eB#006.** Both approaches, the hall, gauge room and outdoor court are saved and walked. No continuation. [Town notebook](Alderbridge.md#north-reach-riverwatch).
 
 - **East Bank Lamplighter’s Cottage · Built in B#076.** The lane, furnished home and low herb bed are open; the spruce door was walked both ways. [Town notebook](Alderbridge.md#east-bank-lamplighters-cottage).
