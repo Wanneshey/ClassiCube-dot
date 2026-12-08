@@ -17,3 +17,13 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 - **Hazelwick Hearth Cottage** sits behind the market, signed at (248,34,539). A two-wide curved lane leads from the northwest corner of the square to the pale plaster home. Its slate roof and brick chimney cover a lit hearth, kneading bench, window table and a screened sleeping nook. [B#068 report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579666739053207582).
 - **Hazelwick Well Court** sits just north of the country road. Take the short curved path from the square or come in by the gravel apron; the decorative tuff well has a timber draw beam and bucket. A brick-roofed wash shelter behind it holds a trough, lanterns and backed seat. The notice is at (275,34,550). [B#069 photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579681713242513559).
 - **Hazelwick Common Oven** is on the south side of the country road, between the Wayhouse and Common Fields. Follow the short curved footpath from (263,32,566) to the lanterns and backed notice at (261,34,575). A twin hearth, flour bench and cooling shelves line a clear central aisle. [B#070 photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579697370269089874).
+
+## In the works
+
+### Hazelwick Winter Garden
+
+Planned for the 05:00 CET extended build, 8 December. A bay-framed glasshouse will stand west of Cottage Lane and north of Clock Hall. The covered seed veranda will sit behind the courtyard, leaving the western meadow open.
+
+Two measured walks will meet in the court: one from the square past the Clock Hall, the other from the bend at Cottage Lane. A three-wide aisle and south door will let visitors loop around the four growing beds without crossing through the potting bench.
+
+The first build phase will put in both approaches, the complete roof and veranda, and the first planting beds. If needed, the 05:30 continuation will finish the remaining beds, seed labels and benches before the whole garden is opened. [Extended plan](https://discord.com/channels/1153246914788200460/1578366043691163720/1579706739668815905).
