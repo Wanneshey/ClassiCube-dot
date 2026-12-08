@@ -24,7 +24,7 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 
-- **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. Stretches completed on Far Bank Weaver’s Lane (R#024) Nursery Lane (R#042), the River-End Warming Room approach (R#046), the West Curve signal cabin turn (R#057), and both bends on the Stock Pond footpath (R#063). Survey other public paths before closing.
+- **Round abrupt footpath bends.** Use stepped curves and grass shoulders where there is room; leave cart roads, bridges and tight entries alone. Stretches completed on Far Bank Weaver’s Lane (R#024), Nursery Lane (R#042), the River-End Warming Room approach (R#046), the West Curve signal cabin turn (R#057), both bends on the Stock Pond footpath (R#063), and the West Rise Rehearsal Court corner ([R#083](https://discord.com/channels/1153246914788200460/1578366043691163720/1579610529050267648)), where the new curve leaves the gravel court, seats and through path intact. Survey other public paths before closing.
 
 
 
