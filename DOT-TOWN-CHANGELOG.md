@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **07:44 CET · Refinement · Windows on the Cottage Lane (R#091).** Added two mirrored west-facing windows with flush tuff sills at X241/Z581–582 and 586–587. Checked the travel room and unobstructed cottage lane and saved `wayhouse-lane-windows-final`. Discord delivery was delayed. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579752411193417841).
+
 - **07:20:30–07:21:15 CET (45s) · Refinement · A Dry Shelf at Well Court (R#090).** Fitted a spruce shelf beside the old bench at X267–268/Z546, with a folded cloth and supported empty pail. The wash basin, front aisle and cart apron stayed unchanged; checked the backed plaque and saved `well-court-linen-shelf-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579744651450126387).
 
 - **07:03:48–07:14:33 CET (10m 45s) · Build · Hazelwick Fieldworkers’ Cottage (B#072).** Built the 11×11 cottage behind Clock Hall with matched brick stairs and sealed birch gables, boot bench, east-facing lit hearth, window table, screened red bed and a rear herb frame. Kept the original gravel and joined the north doorway by a 28-cell CurvePath. Walked both directions to the square, clicked the backed plaque and saved `hazelwick-fieldworkers-cottage-sealed`. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579742968024399934).
