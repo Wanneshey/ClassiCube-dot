@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Hearth Cottage · Ready for 02:00 CET, 8 December.** First home behind Hazelwick Market: a baker’s kitchen, sitting table and sleeping nook, with a measured two-wide curved path from the square. [Measured brief](Hazelwick.md#hazelwick-hearth-cottage).
+- **Hazelwick Hearth Cottage · Open (B#068).** The baker’s kitchen, window table, screened sleeping nook and two-wide curved lane from the square are saved. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579666739053207582).
 
 - **North Reach Trail Lodge · Open (B#066).** The porch, map table and trail-kit bench are open off the unchanged woods trail. [Finished lodge](Alderbridge.md#north-reach-trail-lodge).
 
