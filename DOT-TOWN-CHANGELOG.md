@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **04:23 CET · Refinement · Daylight at the Common Oven (R#087).** Cut two mirrored front windows with flush tuff sills. Kept the lamps, footpath, and original plaque intact; walked the unchanged three-wide entrance and saved `hazelwick-oven-glazing-final`.
+
 - **04:05:19–04:13:22 CET (8m 03s) · Build · Hazelwick Common Oven (B#070).** Opened the brick bakehouse between the Wayhouse and Common Fields with a mirrored dark oak stair roof, two lit hearth faces, flour bench, cooling racks and supported lanterns. Walked the 24-cell CurvePath link both ways, confirmed the road gravel and fields remained, clicked the backed plaque and saved `hazelwick-common-oven-final`. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579697370269089874).
 
 - **03:04:40–03:11:09 CET (6m 29s) · Build · Hazelwick Well Court (B#069).** A tuff well, decorative draw beam with a bucket sculpture, paved court, and covered wash station are open. Walked the 15-cell new CurvePath link and separate gravel apron from the unchanged country road, checked both roof pitches, clicked the backed sign, and saved `hazelwick-well-court-final`. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579681713242513559).
