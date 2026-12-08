@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **03:04:40–03:11:09 CET (6m 29s) · Build · Hazelwick Well Court (B#069).** A tuff well, decorative draw beam with a bucket sculpture, paved court, and covered wash station are open. Walked the 15-cell new CurvePath link and separate gravel apron from the unchanged country road, checked both roof pitches, clicked the backed sign, and saved `hazelwick-well-court-final`. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579681713242513559).
+
 - **02:22:40–02:23:35 CET (55s) · Refinement · Hazelwick Market Lane seat (R#086).** Set an east-facing backed bench and standing lantern on the grass shoulder at X234/Z548–551. The adjacent two-wide DirtPath and headroom were unchanged; walked through and saved `hazelwick-market-lane-seat-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579669743865041090).
 
 - **02:00:32–02:11:39 CET (11m 07s) · Build · Hazelwick Hearth Cottage (B#068).** Opened Hazelwick’s first house behind the market, with 48 new DirtPath cells around the stalls, a complete deepslate stair roof and brick chimney, lit oven, kneading station, table and screened bed. Checked both approaches at ground level, the walk-through oak door and backed sign (248,34,539). Named backup `hazelwick-hearth-cottage-final`. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579666739053207582).
