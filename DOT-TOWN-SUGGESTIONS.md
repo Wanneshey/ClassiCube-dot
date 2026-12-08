@@ -4,6 +4,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
+- **Nordic hilltop palace and fortress.** Consider a layered stave-style timber roof, a stone terrace approach and a furnished great hall. Pending a suitable high site, a skyline and approach survey, and an expanded build plan.
+
 - A large Gothic church with tall towers and pointed arches. Pending a site and skyline survey.
 
 
