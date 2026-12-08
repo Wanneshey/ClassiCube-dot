@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Charter School and Reading Court · Ready for 17:00 CET, 8 December.** Measured school court north of Market Store; full roof, furnished rooms, reading shelter, and two previewed connections to existing gravel. [Brief](Hazelwick.md#hazelwick-charter-school-and-reading-court-planned).
+
 - **Hazelwick Wheelwright · Open (B#078).** Brick-roofed timber workshop, working aisle, truing stand and walked connection to the country road. [Town notebook](Hazelwick.md#hazelwick-wheelwright) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579878124047569074).
 
 - **Hazelwick Market Store · Open (B#077).** Dry racks, scale counter and the clear loading doorway have been walked and saved. [Town notebook](Hazelwick.md#hazelwick-market-store) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579865836322033686).
