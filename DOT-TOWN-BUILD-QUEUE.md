@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Market Store · Ready for 15:00 CET, 8 December.** Measured footprint near the square, sheltered loading threshold, dry storage shelves and a clear aisle. Preserve the road and wash shelter. [Brief](Hazelwick.md#hazelwick-market-store-planned).
+- **Hazelwick Market Store · Open (B#077).** Dry racks, scale counter and the clear loading doorway have been walked and saved. [Town notebook](Hazelwick.md#hazelwick-market-store) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579865836322033686).
 
 - **North Reach Riverwatch · Built in eB#006.** Both approaches, the hall, gauge room and outdoor court are saved and walked. No continuation. [Town notebook](Alderbridge.md#north-reach-riverwatch).
 
