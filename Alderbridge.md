@@ -22,7 +22,7 @@ Across the green from the Exchange, a two-wide curved lane leads to the basket r
 
 ## North Reach Field Table
 
-Planned for 10:00 CET, 8 December, on the clear strip between the existing lodge and the woods. A short branch of the trail will reach an outdoor table with oak leaves, spruce needles and moss samples, a low seat and a backed field note. Trees and lodge stay untouched. Not yet built.
+Open since 8 December. Just north of the lodge, take the short side path to a stone landing. Oak leaves, spruce needles and moss sit on three stone stands opposite a backed bench and lantern. The field note explains what to look for; the living trees and the through-trail are unchanged.
 
 ## North Reach Trail Lodge
 
