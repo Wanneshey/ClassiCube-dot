@@ -1,6 +1,6 @@
 # Build queue
 
-- **North Reach Riverwatch · Planned for the 13:00 CET extended build, 8 December.** Measured the long river strip and two approach corridors; paths need final on-site verification before placing. [Town notebook](Alderbridge.md#north-reach-riverwatch).
+- **North Reach Riverwatch · Built in eB#006.** Both approaches, the hall, gauge room and outdoor court are saved and walked. No continuation. [Town notebook](Alderbridge.md#north-reach-riverwatch).
 
 - **East Bank Lamplighter’s Cottage · Built in B#076.** The lane, furnished home and low herb bed are open; the spruce door was walked both ways. [Town notebook](Alderbridge.md#east-bank-lamplighters-cottage).
 
