@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **08:58:59–09:14:49 CET (15m 50s) · Extended Build · South Fields Clothworks (eB#005).** Opened the timber hall and low drying gallery with a lined brick stair roof and two walk-tested CurvePath approaches from the Market Garden and Wool Shed, plus a direct outside gallery link. Finished the fleece bench, sample shelf, blue-and-white loom, folding table and covered rails. Verified both gables and signs, the clear through-aisle and east work door, and saved `south-fields-clothworks-final`. No continuation needed. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579773232511324200).
+
 - **08:42:11–08:43:14 CET · Refinement · A Seat for the Sorters (R#093).** Fitted a supported dark oak bench under the Wool Shed’s back eave at X500/Z614–615. Walked through the unchanged rear doorway and saved `wool-shed-sorters-bench-finished`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579765285378854932).
 
 - **08:20:34–08:21:02 CET (28s) · Refinement · Under the Wool Shed’s Eave (R#092).** Added a two-block spruce staging pallet beneath the rear eave with a supported wool bale and lantern, X500/Z608–609. Kept the entire stone apron and center rear door clear, walked the threshold and saved `wool-shed-dispatch-pallet-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579759916015681626).
