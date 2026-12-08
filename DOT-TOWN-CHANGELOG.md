@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **16:03:34–16:11:37 CET · Build · Hazelwick Wheelwright (B#078).** Built a complete timber workshop with paired windows, full brick stair roof and a truing stand opposite the axle bench. A previewed two-wide footpath links the existing gravel lane to the tuff threshold without taking field space. Walked the path and aisle, checked the backed sign, and saved `hazelwick-wheelwright-final`. [Notebook](Hazelwick.md#hazelwick-wheelwright) · [Two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579878124047569074).
+
 - **15:40:41–15:41:21 CET · Refinement · Under the Market Store Eaves (R#099).** Added a timber gutter beneath the east eave and an iron downpipe into a supported catchbox. Walked the unchanged outside clearance and saved `market-store-eaves-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579870508218847363).
 
 - **15:15:22–15:22:47 CET · Build · Hazelwick Market Store (B#077).** Opened at X168–180/Z731–741 with a three-wide loading door, raised dry stock racks, a scale counter and a dark-oak stair roof on both slopes. Walked the unchanged gravel approach and store aisle both ways, checked the backed plaque and saved `hazelwick-market-store-final`. [Notebook](Hazelwick.md#hazelwick-market-store) · [Three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579865836322033686).
