@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **08:20:34–08:21:02 CET (28s) · Refinement · Under the Wool Shed’s Eave (R#092).** Added a two-block spruce staging pallet beneath the rear eave with a supported wool bale and lantern, X500/Z608–609. Kept the entire stone apron and center rear door clear, walked the threshold and saved `wool-shed-dispatch-pallet-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579759916015681626).
+
 - **08:00:38–08:09:30 CET (8m 52s) · Build · South Fields Wool Shed (B#073).** Built the timber shed with a dark oak stair roof, matched glazing, sorting bench, bale rack and dispatch shelf. The 35-cell CurvePath joins the old garden path without changing its crops or lanes. Walked the front and back openings in both directions, read the backed notice and saved `south-fields-wool-shed-final`. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579756794652139592).
 
 - **07:44 CET · Refinement · Windows on the Cottage Lane (R#091).** Added two mirrored west-facing windows with flush tuff sills at X241/Z581–582 and 586–587. Checked the travel room and unobstructed cottage lane and saved `wayhouse-lane-windows-final`. Discord delivery was delayed. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579752411193417841).
