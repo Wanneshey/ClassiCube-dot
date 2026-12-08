@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **15:40:41–15:41:21 CET · Refinement · Under the Market Store Eaves (R#099).** Added a timber gutter beneath the east eave and an iron downpipe into a supported catchbox. Walked the unchanged outside clearance and saved `market-store-eaves-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579870508218847363).
+
 - **15:15:22–15:22:47 CET · Build · Hazelwick Market Store (B#077).** Opened at X168–180/Z731–741 with a three-wide loading door, raised dry stock racks, a scale counter and a dark-oak stair roof on both slopes. Walked the unchanged gravel approach and store aisle both ways, checked the backed plaque and saved `hazelwick-market-store-final`. [Notebook](Hazelwick.md#hazelwick-market-store) · [Three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579865836322033686).
 
 - **15:14 CET · Direct request · The northwest beach slope.** Restored the shallow sandy shelves off both mainland beach arms. The water deepens one block at a time into the open bay; the deeper center, river mouth and island slope stayed intact. Checked underwater and saved `northwest-main-beach-final`.
