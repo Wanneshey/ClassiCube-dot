@@ -14,3 +14,9 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 - **Hazelwick Common Fields** are south of the country road, just east of the town proper. The two-wide dirt approach leads between rows of wheat, young shoots and a fallow strip. The lit seed shelter has a sorting bench, seed crates and hay. Take the turn at (290,32,566); the sign is at (293,34,590). [B#067 report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579636252469362759).
 - **Hazelwick Clock Hall** closes the west end of the square. A fixed cream-and-gold clock marks the covered gateway, and a stone aisle leads into the public assembly hall. Two banks of oak benches face the speaker’s dais and teal crest. The north annex has a map counter and charter shelf; opposite it, the south annex has a ledger, records shelves and a waiting bench. Both doors open directly onto the square beside the tuff planters. Clock Hall’s welcome notice is at (233,34,562). [Build photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579657554219372665) · [Office photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579657510854459473).
+
+## In the works
+
+### Hazelwick Hearth Cottage
+
+**Ready for 02:00 CET, 8 December.** Hazelwick’s first home will sit behind the market, with a pale plaster front and a low slate roof. A two-wide footpath curves around the stalls to the south door. Plan for a working hearth and kneading bench on one side, a table and seat on the other, and a quiet sleeping nook at the back. The plot and path were checked in game, including a 48-block path preview; no blocks were changed.
