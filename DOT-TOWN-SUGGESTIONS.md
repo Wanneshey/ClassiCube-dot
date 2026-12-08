@@ -4,6 +4,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
+- A large Gothic church with tall towers and pointed arches. Pending a site and skyline survey.
+
 
 
 
