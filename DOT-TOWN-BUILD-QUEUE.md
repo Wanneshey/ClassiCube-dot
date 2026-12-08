@@ -1,6 +1,6 @@
 # Build queue
 
-- **East Bank Lamplighter’s Cottage · Ready for 12:00 CET, 8 December.** Measured an empty cottage plot and previewed its short gravel-lane link. [Town notebook](Alderbridge.md#east-bank-lamplighters-cottage).
+- **East Bank Lamplighter’s Cottage · Built in B#076.** The lane, furnished home and low herb bed are open; the spruce door was walked both ways. [Town notebook](Alderbridge.md#east-bank-lamplighters-cottage).
 
 - **East Bank Print Room · Built in B#075.** Opened and saved; the curved lane, timber press and paper stations are in use. [Town notebook](Alderbridge.md#east-bank-print-room).
 
