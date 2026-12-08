@@ -94,6 +94,12 @@ The live world is **1024 × 128 × 1024**. See the [README](README.md) for entry
 
 - **Mill Lane Cottages, first house** (159, 32, 189): Furnished brick millworker cottage west of the cart road. Enter via the short dirt path at Z188. [Photos](images/buildings/mill-lane-cottages).
 
+## In the works
+
+### South Fields Wool Shed
+
+A small wool sorting and dispatch shed east of the market garden. The garden path will branch toward a broad west door. A sorting bench and dry bale racks will face across the clear middle aisle, with a separate rear door for parcels. Planned walls X489–499/Z605–617, with a tuff footing, matched dark oak stair roof and a short CurvedPath spur that leaves the crops and old roads alone.
+
 # People
 
 - **Veerle, far-bank weaver** (247, 32, 211): Stands beside the loom inside the spruce house on Weaver’s Lane, in an original indigo blouse and leather apron with a tucked shuttle. Click dialogue: “The river gives us fog, but the loom window gives me another hour of light. That is usually enough to finish a sleeve.” Stationary resident, not a numbered clue. [Portrait](images/npcs/veerle/2026-12-05-N015-veerle-at-the-loom.jpg).
