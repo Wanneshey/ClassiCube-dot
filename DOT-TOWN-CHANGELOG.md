@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **06:20:41–06:21:40 CET (59s) · Refinement · Under the Basketmakers’ Eaves (R#088).** Lined both eaves with nine dark-oak blocks apiece and fitted paired braces beside the existing lanterns. Kept the work bays, roof silhouette and stone aisle unchanged; walked the aisle, clicked the old plaque, and saved `basketmakers-eaves-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579729657480347739).
+
 - **06:00:32–06:09:50 CET (9m 18s) · Build · West Rise Basketmakers (B#071).** Opened the whitewashed repair shop opposite the Exchange, with mirrored windows, dark oak stair pitches, a mending bench, reed bin and pickup shelf. Applied a two-wide CurvePath over 28 grass cells and walked both directions through the three-wide entry to the Exchange without disturbing its paving or benches. Clicked the plaque and saved `alderbridge-basketmakers-final`. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579726678966669345).
 
 - **05:00:42–05:18:24 CET (17m 42s) · Extended Build · Hazelwick Winter Garden (eB#004).** Built the 21-block square glasshouse with five timber ribs, four planted beds and two doors, a seed veranda with a work bench and trough, and the planted court. The two CurvePath spurs add 70 path blocks while keeping the square, Clock Hall and Cottage Lane intact. Walked both routes and both doors at ground level, clicked both notices, and saved `hazelwick-winter-garden-final`. Finished in the main phase; no continuation. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579713736602681488).
