@@ -26,3 +26,5 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 **Open in B#077.** From the country road, step between the ground lanterns into a wide loading doorway. Dry racks put the crates and chests up off the floor, with a scale counter near the entrance and a clear aisle to the rear window. The timber frame and dark-oak stair roof shelter the full room.
 
 The cart road and neighboring Well Court are unchanged. Entrance on the north side of the road near (174,32,742); the backed sign is at (176,34,742). [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579865836322033686).
+
+**Under the Market Store Eaves (R#099).** A timber gutter and iron downpipe lead to a catchbox on a small stone pad at the back corner. The roof and the loading lane are unchanged. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579870508218847363).
