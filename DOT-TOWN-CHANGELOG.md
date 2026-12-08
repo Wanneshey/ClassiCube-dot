@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **12:20:42–12:21:13 CET · Refinement · A Seat After the Round (R#098).** Added a supported three-block dark oak bench beneath the south window of the Lamplighter’s Cottage (X677–679/Z579). Walked past it and out through the unchanged spruce door. Saved `lamplighter-entry-seat-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579820141774905364).
+
 - **12:02:10–12:09:32 CET (7m 22s) · Build · East Bank Lamplighter’s Cottage (B#076).** Opened a spruce and tuff cottage at X675–685/Z572–580 with matched glazing, lined brick stair roof, lamp table and chair, sleeping nook, storage and a small herb bed. Walked both directions through the spruce door and verified the backed plaque and the 19-cell CurvePath link to original gravel. Saved `east-bank-lamplighter-final`. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579817203014836364).
 
 - **11:44:02–11:44:38 CET · Refinement · Under the Sail Loft Eaves (R#097).** Fitted a four-block dark oak staging rack against the rear plinth at X657–660/Z600. The folded sail and bundle sit on full supports, and the Print Room bend and grass passage stayed clear on foot. Saved `sail-loft-laydown-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579810935667957821).
