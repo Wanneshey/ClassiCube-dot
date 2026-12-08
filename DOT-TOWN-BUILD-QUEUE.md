@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Common Oven · Open (B#070).** Shared brick hearth, work benches and a walked path from the country road. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579697370269089874).
+
 - **Hazelwick Well Court · Open (B#069).** Decorative well, wash shelter and two walked approaches are saved. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579681713242513559).
 
 - **Hazelwick Hearth Cottage · Open (B#068).** The baker’s kitchen, window table, screened sleeping nook and two-wide curved lane from the square are saved. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579666739053207582).
