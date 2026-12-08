@@ -36,3 +36,10 @@ The cart road and neighboring Well Court are unchanged. Entrance on the north si
 Door center (161,32,778); backed sign (162,34,776). The field and existing gravel road remain unchanged. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579878124047569074).
 
 **Timber Under the Eaves (R#100).** A low rack along the south wall keeps spare axle wood off the grass, with a stone apron and a fittings crate. The walkway and loading doorway remain clear. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579881391921823865).
+
+## Hazelwick Charter School and Reading Court (planned)
+
+**Expanded slot: 17:00 CET, 8 December.** A tuff court north of Market Store will link Hazelwick’s market road to the country road. The school faces the court, with a bright writing room on the west, a lending and reading room on the east, and a shaded outdoor bench.
+
+- **Site:** building X164–188/Z691–705, south-facing entry at X175–177. Low shelter on the southwest court, small open-air reading table on the east. Both gravel roads and the open land beyond them stay intact.
+- **Main phase:** connect both existing roads, close the full brick roof, and fit both rooms and the reading shelter. **Continuation if needed:** finish the shelf banks and cupboards, outdoor benches, supported lights and notices; rewalk both approaches before calling it open.
