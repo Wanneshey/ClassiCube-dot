@@ -34,3 +34,5 @@ The cart road and neighboring Well Court are unchanged. Entrance on the north si
 **Open in B#078.** Follow the two-wide footpath from the country road between Common Oven and the wheat. It turns into a tuff landing at the wide east doorway. The brick stair roof shelters a timber wheel on its truing stand, an axle rack and bench on the opposite wall, and a clear aisle between them.
 
 Door center (161,32,778); backed sign (162,34,776). The field and existing gravel road remain unchanged. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579878124047569074).
+
+**Timber Under the Eaves (R#100).** A low rack along the south wall keeps spare axle wood off the grass, with a stone apron and a fittings crate. The walkway and loading doorway remain clear. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579881391921823865).
