@@ -6,6 +6,16 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **15:15:22–15:22:47 CET · Build · Hazelwick Market Store (B#077).** Opened at X168–180/Z731–741 with a three-wide loading door, raised dry stock racks, a scale counter and a dark-oak stair roof on both slopes. Walked the unchanged gravel approach and store aisle both ways, checked the backed plaque and saved `hazelwick-market-store-final`. [Notebook](Hazelwick.md#hazelwick-market-store) · [Three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579865836322033686).
+
+- **15:14 CET · Direct request · The northwest beach slope.** Restored the shallow sandy shelves off both mainland beach arms. The water deepens one block at a time into the open bay; the deeper center, river mouth and island slope stayed intact. Checked underwater and saved `northwest-main-beach-final`.
+
+- **14:36 CET · Direct request · Sandy northwest bay and island.** The bay has a sandy floor and a deeper open center, with submerged sand shelves rising to the offshore island. Both shores and the branch mouth remain in place. Saved `northwest-dune-wide-final`.
+
+- **14:20 CET · Direct request · Northwest coastal branch.** Opened the river into a northwestern bay, leaving a continuous beach except at the mouth, with an offshore island and room for a possible future harbor. Joined the original river inland without a restart.
+
+- **13:58 CET · Direct request · Southern river fork.** The southwest branch splits around a dry island and returns to a single channel, joining the original river and opening to the west edge. Verified both ends of the island, the dry meadow and the existing Hazelwick road junction.
+
 - **8 December · Direct request · Hazelwick moved southwest.** Moved the market town and Common Fields to a new square at (134,32,745), 420 walking blocks from the unchanged Alderbridge gravel junction. Verified all twelve moved plaques in-game, walked the Fields approach and junction, and checked the cleared former square and preserved Riverwatch. No river changes. [Current town directions](Hazelwick.md#getting-there).
 
 - **13:07:42–13:20:13 CET · Extended Build · North Reach Riverwatch (eB#006).** Opened the stone map hall, lower gauge room and outdoor lesson court, with both paths walk-tested from town gravel and North Reach’s original trail. Read both backed signs and saved `north-reach-riverwatch-window-final` after lowering the west viewing window. The river and woodland stayed intact. No continuation. [Four photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579834991938895882).
