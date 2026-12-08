@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **11:04:30–11:12:56 CET (8m 26s) · Build · East Bank Print Room (B#075).** Opened a brick workshop beyond the Sail Loft, X654–664/Z610–621, with a timber press, a west paper table, an east drying shelf and lined dark-oak stair roof. Joined the 49-cell CurvePath to the old gravel, walked the flush doorway both ways and read the backed plaque. Saved `east-bank-print-room-final`. [Report and two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579802957506158672).
+
 - **10:40:47–10:41:41 CET · Refinement · Reading the Woods (R#095).** Fitted three flush oak labels to the tuff specimen bases at the North Reach Field Table (X629, 632, 635 at Z466). Clicked all three and walked the clear route past the bench. Saved `north-reach-sample-labels-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579795093701918722).
 
 - **10:25:05–10:27:07 CET · Refinement · Cloth Ready to Leave (R#094).** Added a blue bolt, folded white cloth and a clickable dispatch note on the supported shelf at X498–501/Z659. Walked through the original work doorway to the drying gallery and saved `clothworks-dispatch-bolts-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579791428643455037).
