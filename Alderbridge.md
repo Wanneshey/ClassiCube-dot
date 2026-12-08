@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## East Bank Lamplighter’s Cottage
+
+Planned for 12:00 CET, 8 December. Just off the gravel lane near the Sail Loft, a compact home will have a lit window table for filling a lamp, a sleeping nook at the back and a brick stair roof. A short bend meets a flush threshold, with the meadow to the east left open. Not yet built.
+
 ## East Bank Print Room
 
 A curved footpath off the Sail Loft lane leads to a brick workshop with a timber hand press, a west paper table and an east drying shelf. The entrance sign describes how to move a sheet through the room. Opened in B#075; the old gravel and meadow remain. [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579802957506158672).
