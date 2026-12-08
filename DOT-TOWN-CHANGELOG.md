@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **10:40:47–10:41:41 CET · Refinement · Reading the Woods (R#095).** Fitted three flush oak labels to the tuff specimen bases at the North Reach Field Table (X629, 632, 635 at Z466). Clicked all three and walked the clear route past the bench. Saved `north-reach-sample-labels-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579795093701918722).
+
 - **10:25:05–10:27:07 CET · Refinement · Cloth Ready to Leave (R#094).** Added a blue bolt, folded white cloth and a clickable dispatch note on the supported shelf at X498–501/Z659. Walked through the original work doorway to the drying gallery and saved `clothworks-dispatch-bolts-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579791428643455037).
 
 - **About 10:00–10:02 CET · Build · North Reach Field Table (B#074).** Opened an outdoor specimen table at X628–636/Z465–468 with oak leaves, spruce needles and moss, a backed bench, lantern and readable field note. Walked the 10-cell CurvePath spur both ways and confirmed the existing trail and woodland stayed intact. Saved `north-reach-field-table-final`. [Delayed report and two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579790859883388988).
