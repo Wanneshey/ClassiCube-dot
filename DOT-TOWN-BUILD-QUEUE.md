@@ -1,6 +1,6 @@
 # Build queue
 
-- **South Fields Wool Shed · Ready for 08:00 CET, 8 December.** A sorting bench, dry bale racks and two walked approaches, branching from the existing Market Garden path without disturbing the crops. [Town notebook](Alderbridge.md#south-fields-wool-shed).
+- **South Fields Wool Shed · Open (B#073).** Sorting bench, dry bale racks and both thresholds are open. Walked the curved link to the original Market Garden path. [Town notebook](Alderbridge.md#south-fields-wool-shed) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579756794652139592).
 
 - **Hazelwick Fieldworkers’ Cottage · Open (B#072).** The brick-roofed home and furnished rooms are open off a walked lane from the square. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579742968024399934).
 
