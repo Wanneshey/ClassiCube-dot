@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## South Fields Clothworks
+
+Planned for the 09:00 CET extended build, 8 December. Two footpaths lead from the Market Garden lane and the Wool Shed’s loading apron to a shared forecourt. The main gabled hall holds fleece inspection, a sample shelf, loom and folding table; a low gallery beside it keeps fresh cloth under cover. The neighboring sheds and open meadow stay as they are. Not yet built.
+
 ## South Fields Wool Shed
 
 From the Market Garden junction, a curved lane leads to the broad wool shed door. The pale sorting bench sits under the north windows; tied bundles wait on the south rack and the dispatch shelf sits by the smaller east opening. Keep the stone aisle clear for the short walk through. Find the shed at X489–499/Z605–617. The old garden paths and beds are unchanged. [B#073 report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579756794652139592).
