@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## West Rise Basketmakers
+
+Across the green from the Exchange, a two-wide curved lane leads to the basket repair shop. The north door opens to a clear stone aisle between the mending bench and reed bin on one side and the customer counter and pickup shelf on the other. The white gables and dark stair roof stand south of the Exchange without taking up the yard or its paving. The workshop is open at X419–429, Z608–618, with an explainer beside the door. [B#071 report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579726678966669345).
+
 ## North Reach Trail Lodge
 
 Take the short, level turn off the North Reach woods trail to the timber porch. There’s a backed seat and a lantern by the boot ledge. Indoors, the chart table, trail register and kit bench are open; the path into the woods stays separate. The lodge is X626–636/Z472–482 in current coordinates, with its backed notice at (624,34,482). [B#066 report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579626685039517768).
