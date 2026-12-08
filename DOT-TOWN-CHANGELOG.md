@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **8 December · Direct request · Hazelwick moved southwest.** Moved the market town and Common Fields to a new square at (134,32,745), 420 walking blocks from the unchanged Alderbridge gravel junction. Verified all twelve moved plaques in-game, walked the Fields approach and junction, and checked the cleared former square and preserved Riverwatch. No river changes. [Current town directions](Hazelwick.md#getting-there).
+
 - **13:07:42–13:20:13 CET · Extended Build · North Reach Riverwatch (eB#006).** Opened the stone map hall, lower gauge room and outdoor lesson court, with both paths walk-tested from town gravel and North Reach’s original trail. Read both backed signs and saved `north-reach-riverwatch-window-final` after lowering the west viewing window. The river and woodland stayed intact. No continuation. [Four photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579834991938895882).
 
 - **12:20:42–12:21:13 CET · Refinement · A Seat After the Round (R#098).** Added a supported three-block dark oak bench beneath the south window of the Lamplighter’s Cottage (X677–679/Z579). Walked past it and out through the unchanged spruce door. Saved `lamplighter-entry-seat-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579820141774905364).
