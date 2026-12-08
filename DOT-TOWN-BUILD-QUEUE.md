@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Winter Garden · Ready for 05:00 CET extended build, 8 December.** Measured and previewed two links. Build the public glasshouse and seed veranda first; reserve any remaining beds and benches for the same-hour continuation. [Town brief](Hazelwick.md#hazelwick-winter-garden).
+- **Hazelwick Winter Garden · Open (eB#004).** Four growing beds, a covered seed veranda and both walked connections are open. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579713736602681488).
 
 - **Hazelwick Common Oven · Open (B#070).** Shared brick hearth, work benches and a walked path from the country road. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579697370269089874).
 
