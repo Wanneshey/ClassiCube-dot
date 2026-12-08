@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **05:00:42–05:18:24 CET (17m 42s) · Extended Build · Hazelwick Winter Garden (eB#004).** Built the 21-block square glasshouse with five timber ribs, four planted beds and two doors, a seed veranda with a work bench and trough, and the planted court. The two CurvePath spurs add 70 path blocks while keeping the square, Clock Hall and Cottage Lane intact. Walked both routes and both doors at ground level, clicked both notices, and saved `hazelwick-winter-garden-final`. Finished in the main phase; no continuation. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579713736602681488).
+
 - **04:23 CET · Refinement · Daylight at the Common Oven (R#087).** Cut two mirrored front windows with flush tuff sills. Kept the lamps, footpath, and original plaque intact; walked the unchanged three-wide entrance and saved `hazelwick-oven-glazing-final`. [Finished view](https://discord.com/channels/1153246914788200460/1578366043691163720/1579706433145012224).
 
 - **04:05:19–04:13:22 CET (8m 03s) · Build · Hazelwick Common Oven (B#070).** Opened the brick bakehouse between the Wayhouse and Common Fields with a mirrored dark oak stair roof, two lit hearth faces, flour bench, cooling racks and supported lanterns. Walked the 24-cell CurvePath link both ways, confirmed the road gravel and fields remained, clicked the backed plaque and saved `hazelwick-common-oven-final`. [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579697370269089874).
