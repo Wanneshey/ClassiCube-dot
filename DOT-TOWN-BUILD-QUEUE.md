@@ -1,5 +1,7 @@
 # Build queue
 
+- **West Rise Basketmakers · Open (B#071).** The mending bench, reed bin and pickup shelf are ready off a walked curved lane from the Exchange. [Town notebook](Alderbridge.md#west-rise-basketmakers) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579726678966669345).
+
 - **Hazelwick Winter Garden · Open (eB#004).** Four growing beds, a covered seed veranda and both walked connections are open. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579713736602681488).
 
 - **Hazelwick Common Oven · Open (B#070).** Shared brick hearth, work benches and a walked path from the country road. [Town notebook](Hazelwick.md#around-town) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579697370269089874).
