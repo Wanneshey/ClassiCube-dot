@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 8 December 2026
 
+- **01:04:27–01:35:09 CET (30m 42s elapsed, with pause) · Extended Build · Hazelwick Clock Hall (eB#003).** Built the brick-and-tuff clock gate, complete dark oak stair roof, three-wide stone aisle, and assembly hall with paired benches, lit rafters and a speaker’s dais. The **01:30:10–01:34:59 CET** finishing pass (4m 49s, **eR#003**) fitted the charter and records offices, joined both thresholds to the square, and added the planters and hall crest. Walked both office doors and the main route from the road, read the backed notices, inspected the roof and saved `hazelwick-clock-hall-final`. [Hazelwick notebook](Hazelwick.md) · [Build photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579657554219372665) · [Office photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579657510854459473).
+
 - **00:20:09–00:21:34 CET (1m 25s) · Refinement · Hazelwick Square benches (R#085).** Added two inward-facing dark oak backed seats at X255–257/Z559 and Z571, and supported lantern posts just outside X258. Walked the unchanged cart entrance both directions and saved. [Finished view](https://discord.com/channels/1153246914788200460/1578366043691163720/1579639037759594710).
 
 - **00:04:46–00:10:30 CET (5m 45s) · Build · Hazelwick Common Fields (B#067).** Opened two wheat plots and a fallow strip, a covered seed bench with crates and hay, and a flush two-wide CurvePath spur from the untouched country road. Walked both directions, read the backed notice (293,34,590), checked the finished roof and saved. [Report and overview](https://discord.com/channels/1153246914788200460/1578366043691163720/1579636252469362759).
