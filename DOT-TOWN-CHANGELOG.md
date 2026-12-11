@@ -4,6 +4,14 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Alderbridge town notebook](Alderbridge.md)
 
+# 11 December 2026
+
+- **Hazelwick:** Opened the Tile Kiln, added the kiln plaque, and eased the North Gate Church bend.
+- **South Road:** Opened the Map Room and Threshing Barn; added the map legend, eased the turn outside, and mounted the barn plaque.
+- **East Reach:** Built the Open-Air Theatre and the Costume Workshop, connected their walks, and added workshop wayfinding.
+- **Hazelwick:** Opened the Bell Hanger’s Workshop and mounted its sign. Finished the Guild Common’s brick-roofed classroom, slate sample gallery, garden bench and two connected footways.
+- **South Road:** Opened the Weighing Shelter and added its notice. Planted the paired Cold-Frame Beds and added the label. Opened the Southeast Survey Court opposite the Map Room.
+
 # 8 December 2026
 
 - **17:21:42–17:22:49 CET · Refinement · Flowers by the Reading Bench (R#101).** Added two low, tuff-edged flower beds beside the outdoor bench, walked the unchanged court path and saved `reading-court-beds-final`. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579896044202885261).
