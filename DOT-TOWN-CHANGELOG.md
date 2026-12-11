@@ -6,6 +6,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 11 December 2026
 
+- **20:22 CET · Direct request · Hazelwick Seed Garden wheat.** Replaced the nine harvested-wheat textures with the planted crop used in the neighboring field. No other blocks changed.
+- **20:03 CET · Build · Hazelwick Seed Garden (B#133).** Built three raised beds, a low tuff wall, and a covered sorting bench off the existing cart lane. Walked both ways and saved. Discord Start to End: 26s (20:06:59–20:07:24 CET). [Original build report](https://discord.com/channels/1153246914788200460/1578366043691163720/1581024623464554597).
+- **19:44 CET · Refinement · A Chair at the Surveyor’s Bench (R#159).** Fitted a backed dark oak chair at the repair bench without narrowing the aisle. Discord Start to End: 26s (19:47:42–19:48:08 CET). [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581019772768882770).
+
 - **19:01 CET · Build · South Road Surveyor’s Workshop (B#132).** A timber workshop west of Survey Court opens onto the existing cobbles. It has a repair bench, reference books and material samples. Walked the entrance and saved the map. Discord Start to End: 26s (19:06:57–19:07:23 CET). [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581009516802351297).
 - **18:02 CET · Build · Hazelwick School Street (B#131).** Widened the lane from Market Store to the Reading Court to three cobbled blocks throughout. Walked both directions; garden paths and junctions are unchanged. Discord Start to End: 26s (18:09:51–18:10:17 CET). [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1580995148605685910).
 
