@@ -44,3 +44,9 @@ Door center (161,32,778); backed sign (162,34,776). The field and existing grave
 Door center (176,32,705). School notice (170,34,706), Reading Court notice (173,34,714). The two original gravel roads and neighboring buildings remain unchanged. [Report and four photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579894257421127772).
 
 **Flowers by the Reading Bench (R#101).** Two low stone-edged beds hold poppies and dandelions beside the outdoor bench, clear of the main walk. [Photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1579896044202885261).
+
+## Roofers’ Guild working quarter
+
+- **Tile Kiln.** Tile racks and a marked approach lead from the guild yard. [Build report](https://discord.com/channels/1153246914788200460/1578366043691163720/1580813619304603658).
+- **Bell Hanger’s Workshop.** A fitting frame, window bench and small test piece sit just off the lane. The doorway plaque explains its connection to the church.
+- **Guild Common and Open Classroom.** A brick-roofed classroom and a separate slate-roofed sample gallery face a small common, with footways to the guild apron and the cobble road. Inside are a timber joint, a teaching table and tile samples.
