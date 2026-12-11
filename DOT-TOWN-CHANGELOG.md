@@ -6,6 +6,9 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 11 December 2026
 
+- **19:01 CET · Build · South Road Surveyor’s Workshop (B#132).** A timber workshop west of Survey Court opens onto the existing cobbles. It has a repair bench, reference books and material samples. Walked the entrance and saved the map. Discord Start to End: 26s (19:06:57–19:07:23 CET). [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581009516802351297).
+- **18:02 CET · Build · Hazelwick School Street (B#131).** Widened the lane from Market Store to the Reading Court to three cobbled blocks throughout. Walked both directions; garden paths and junctions are unchanged. Discord Start to End: 26s (18:09:51–18:10:17 CET). [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1580995148605685910).
+
 - **Hazelwick:** Opened the Tile Kiln, added the kiln plaque, and eased the North Gate Church bend.
 - **South Road:** Opened the Map Room and Threshing Barn; added the map legend, eased the turn outside, and mounted the barn plaque.
 - **East Reach:** Built the Open-Air Theatre and the Costume Workshop, connected their walks, and added workshop wayfinding.
