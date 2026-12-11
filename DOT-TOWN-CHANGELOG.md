@@ -6,6 +6,7 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 11 December 2026
 
+- **22:09 CET · Build · Hazelwick Roofers’ Dispatch Porch (B#134).** Built a brick-roofed loading bay with a tile rack, order desk, backed seat and short stone apron. Both ends were walked, and the original road and church footpath are unchanged. Discord Start to End: 10s (22:10:05–22:10:16 CET). [Report and two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581055543592882348).
 - **21:34 CET · Build · East Reach Signwriters’ Court (eB#024).** Built a sign-painting workroom, a separate drying shelter, and footpaths from the costume workshop lane and the covered stalls. Both links and the hall entrance were walked. Discord Start to End: 22m 13s (21:14:18–21:36:31 CET). [Report and exterior photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581047051356078140).
 - **21:34 CET · Refinement · Fitting out the Signwriters’ Court (eR#020).** Added the painter’s seat, sampling racks and backed notice, and widened the shelter entrance. Discord Start to End: 10s (21:35:55–21:36:05 CET). [Report and detail photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581046942438265017).
 
