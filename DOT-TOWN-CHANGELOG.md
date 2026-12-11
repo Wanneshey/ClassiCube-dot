@@ -6,6 +6,9 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 11 December 2026
 
+- **21:34 CET · Build · East Reach Signwriters’ Court (eB#024).** Built a sign-painting workroom, a separate drying shelter, and footpaths from the costume workshop lane and the covered stalls. Both links and the hall entrance were walked. Discord Start to End: 22m 13s (21:14:18–21:36:31 CET). [Report and exterior photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581047051356078140).
+- **21:34 CET · Refinement · Fitting out the Signwriters’ Court (eR#020).** Added the painter’s seat, sampling racks and backed notice, and widened the shelter entrance. Discord Start to End: 10s (21:35:55–21:36:05 CET). [Report and detail photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581046942438265017).
+
 - **20:22 CET · Direct request · Hazelwick Seed Garden wheat.** Replaced the nine harvested-wheat textures with the planted crop used in the neighboring field. No other blocks changed.
 - **20:03 CET · Build · Hazelwick Seed Garden (B#133).** Built three raised beds, a low tuff wall, and a covered sorting bench off the existing cart lane. Walked both ways and saved. Discord Start to End: 26s (20:06:59–20:07:24 CET). [Original build report](https://discord.com/channels/1153246914788200460/1578366043691163720/1581024623464554597).
 - **19:44 CET · Refinement · A Chair at the Surveyor’s Bench (R#159).** Fitted a backed dark oak chair at the repair bench without narrowing the aisle. Discord Start to End: 26s (19:47:42–19:48:08 CET). [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581019772768882770).
