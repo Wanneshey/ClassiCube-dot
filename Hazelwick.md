@@ -52,6 +52,7 @@ Door center (176,32,705). School notice (170,34,706), Reading Court notice (173,
 - **Tile Kiln.** Tile racks and a marked approach lead from the guild yard. [Build report](https://discord.com/channels/1153246914788200460/1578366043691163720/1580813619304603658).
 - **Bell Hanger’s Workshop.** A fitting frame, window bench and small test piece sit just off the lane. The doorway plaque explains its connection to the church.
 - **Guild Common and Open Classroom.** A brick-roofed classroom and a separate slate-roofed sample gallery face a small common, with footways to the guild apron and the cobble road. Inside are a timber joint, a teaching table and tile samples.
+- **Roofers’ Dispatch Porch (B#134).** A brick-roofed loading bay holds red and slate tile stacks, with a backed stool and order desk opposite. The stone apron joins the old lane without changing its surface. The notice stands at (225, 34, 684); both ends and the centre aisle are open. [Approach and tile stacks](https://discord.com/channels/1153246914788200460/1578366043691163720/1581055543592882348).
 
 ## Hazelwick Seed Garden
 
