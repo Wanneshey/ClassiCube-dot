@@ -1217,4 +1217,5 @@ South of the school at (90, 32, 154), a Dirt Path joins a 15×13 yard with a low
 - **South Road Weighing Shelter.** A short dirt spur off the cobbles leads to a sheltered balance with an iron pivot and a space for grain carriers to wait.
 - **South Fields Cold-Frame Beds.** A narrow aisle separates glass-covered seedlings from an open bed of mature wheat. The notice by the seed crate explains the trial.
 - **Southeast Survey Court.** Across the cobbles from the Map Room, a pale compass with a red north tip sits between two facing dark oak benches.
+- **South Road Surveyor’s Workshop (B#132).** Just west of the compass court, a small glazed timber shop opens onto the cobbles. Inside are an oak repair bench, reference books and a shelf of building samples. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581009516802351297).
 - **East Reach Open-Air Theatre and Costume Workshop.** Paths from the palace approach and workshop lane lead to an outdoor stage with two banks of benches. The neighbouring workroom has sewing and fitting furniture and folded cloth.
