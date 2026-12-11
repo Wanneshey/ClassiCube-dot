@@ -1209,3 +1209,12 @@ A manual planning pass grouped two accepted suggestions into one build. The Foun
 **Swing fit (R#020):** The two seats at X88–89 and X91–92/Z156 were lowered one block to oak upper slabs at Y32. The ropes now extend to both seats. The existing clickable playground plaque stays in use. [Lower swings](images/buildings/south-street-school-playground/2026-12-05-R020-swings.jpg).
 
 South of the school at (90, 32, 154), a Dirt Path joins a 15×13 yard with a low red slide, two spruce seats hung on ropes, a timber balance beam with step-ups, and a lantern-lit bench. The original hopscotch yard and caretaker loop were left intact. The plaque at (84, 33, 152) was click-tested; Backup 176. [Overview](images/buildings/south-street-school-playground/2026-12-05-B014-overview.jpg) · [Swings](images/buildings/south-street-school-playground/2026-12-05-B014-swings.jpg) · [Slide and beam](images/buildings/south-street-school-playground/2026-12-05-B014-slide.jpg)
+
+## South Road and East Reach
+
+- **South Road Map Room.** The indoor route table uses blue for the river, green for the fields and white for the road. It is a sketch, not a scale map. The legend is on the back wall. [Build report](https://discord.com/channels/1153246914788200460/1578366043691163720/1580828657826402494).
+- **South Road Threshing Barn.** A clear cart approach leads to two work bays for grain. The doorway plaque explains how they're used. [Build report](https://discord.com/channels/1153246914788200460/1578366043691163720/1580843432597913652).
+- **South Road Weighing Shelter.** A short dirt spur off the cobbles leads to a sheltered balance with an iron pivot and a space for grain carriers to wait.
+- **South Fields Cold-Frame Beds.** A narrow aisle separates glass-covered seedlings from an open bed of mature wheat. The notice by the seed crate explains the trial.
+- **Southeast Survey Court.** Across the cobbles from the Map Room, a pale compass with a red north tip sits between two facing dark oak benches.
+- **East Reach Open-Air Theatre and Costume Workshop.** Paths from the palace approach and workshop lane lead to an outdoor stage with two banks of benches. The neighbouring workroom has sewing and fitting furniture and folded cloth.
