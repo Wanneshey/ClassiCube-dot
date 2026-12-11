@@ -4,6 +4,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Alderbridge town notebook](Alderbridge.md)
 
+# 12 December 2026
+
+- **00:05 CET · Build · South Road Milestone Works (B#136).** Opened a brick-roofed stonecutting shop with a chisel bench, tuff blanks and a level threshold onto the old cobbles. Walked both directions; the road and meadow stayed intact. Discord Start to End: 14s (00:06:59–00:07:14 CET). [Report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581084978610044998).
+
 # 11 December 2026
 
 - **23:24 CET · Refinement · A Waymarker on Hazelwick Guild Lane (R#161).** Added a backed oak marker on a tuff foot, pointing to the Common, kiln, Dispatch Porch and church walk. Verified the notice and walked the unchanged road. Discord Start to End: 10s (23:26:00–23:26:10 CET). [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581074646248194239).
