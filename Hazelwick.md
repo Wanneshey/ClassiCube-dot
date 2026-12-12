@@ -61,4 +61,4 @@ Door center (176,32,705). School notice (170,34,706), Reading Court notice (173,
 
 ## Hazelwick East Road Lamp Shelter
 
-**Open in B#137.** From the diagonal gravel road, take the two-wide footway to the tuff threshold at (258,32,667). Under the brick stair roof, a backed oak bench faces a spare lamp and gear crate across the clear aisle. The backed oak notice directs visitors toward Guild Lane; the original gravel and meadow are unchanged. [Report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581117489113341962).
+**Open in B#137.** From the diagonal gravel road, take the two-wide footway to the tuff threshold at (258,32,667). Under the brick stair roof, a backed oak bench faces a spare lamp and gear crate across the clear aisle. The backed oak notice directs visitors toward Guild Lane; the original gravel and meadow are unchanged. [Report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581117489113341962). Beside the bench is a low stone boot rest and mat. [Boot rest (R#163)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581120043176042571).
