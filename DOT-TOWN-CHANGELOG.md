@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 12 December 2026
 
+- **12:21 · Refinement · R#179:** Added a small oak coat table with red cloth and a click-tested, south-backed fitting notice at current (343,34,536), next to the window seat at West Rise Alterations. The measured seat approach and central aisle remain open. Named save `west-rise-fitting-final` (before `west-rise-fitting-before`). [Fitting nook photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581271052510695536).
+
 - **12:09 · Build · B#145:** Opened the West Rise Alterations Shop (current X334–344/Z529–537) off the old seating court. The two-wide CurvePath uses 41 former grass blocks; the throughway, benches and flowers are unchanged. Matched dark oak stair courses cover two lamp-lit work bays, a fitting seat and a clear aisle. Walked the threshold and tested the backed oak plaque. Named backups `west-rise-alterations-before` and `west-rise-alterations-final`. [Exterior and workroom](https://discord.com/channels/1153246914788200460/1578366043691163720/1581267184590520430).
 
 - **11:46 CET · Refinement · An Offcut Bench at the Slate Workshop (R#178).** Two slate pieces now rest on a short oak bench under the west eave. Walked the unchanged verge; neither window nor the original footpath is blocked. Discord Start to End: 15s (11:47:49–11:48:03 CET). [Bench report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581261347214331915).
