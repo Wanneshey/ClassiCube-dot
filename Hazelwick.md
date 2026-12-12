@@ -58,3 +58,7 @@ Door center (176,32,705). School notice (170,34,706), Reading Court notice (173,
 ## Hazelwick Seed Garden
 
 **Open in B#133.** On the west side of the cobbled cart lane at X182–193/Z748–756, a three-wide tuff aisle leads between raised beds of ripe planted wheat and red and yellow flowers to a covered seed-sorting bench. The existing road and neighboring field remain unchanged.
+
+## Hazelwick East Road Lamp Shelter · Planned
+
+A small brick-roofed shelter is planned beside Hazelwick’s diagonal east road. A two-wide footway will lead to an open entrance, with a traveler’s bench by the east window and a spare-lamp and gear rack opposite. The gravel road and countryside remain unchanged. The plot and approach were checked on 12 December; this is a plan, not an open build.
