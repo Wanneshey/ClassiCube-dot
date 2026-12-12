@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 12 December 2026
 
+- **16:21 · Refinement · R#182:** Planted a small oak beside the Listening Garden’s east bench. Kept the meadow view, sign, and 54-Air central aisle clear. Named before and final backups confirmed. [Oak photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581331472353071184).
+
 - **16:09 · Build · B#148:** Opened the East Reach Listening Garden (current X732–740/Z615–623). Walked the 30-grass curved link beside the tuning pavilion and through the 54-Air central aisle. Verified paired oak slab-and-tread seats, low planting, supported lanterns and the backed garden sign. Named before and final backups confirmed. [Garden and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581327844246818878).
 
 - **15:06 · Build · B#147:** Opened South Road Cart-Cover Checkstand (current X865–871/Z851–857). Eight new CurvePath blocks connect to untouched cobble. Verified the three-course paired deepslate roof, supported spruce ceiling, matched timber gables, lit work ledges and 36-Air center aisle. Clicked the backed plaque and walked through from the road to the rear. Named before and final backups confirmed. [Checkstand and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581311795103273042).
