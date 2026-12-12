@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## East Reach Listening Garden
+
+Follow the meadow path around the tuning pavilion to two oak benches facing across a short stone walk. Dandelions mark the entrance, with low oak leaves, poppies and two lanterns at the back. The open view and the signed path back to the rehearsal hall give visitors a quiet place between sets. Saved on 12 December (B#148), current X732–740/Z615–623. [Approach and benches](https://discord.com/channels/1153246914788200460/1578366043691163720/1581327844246818878).
+
 ## South Road Cart-Cover Checkstand
 
 At the next bend past Canvas Repair, a short footpath leads from the South Road cobbles to a small open-sided stand. Four oak posts carry a slate stair roof and a lantern. A carter can lay blue or white canvas on the packing ledge, then use the low bench opposite to check lashings. A clear stone aisle goes straight through; the adjoining strip of grass was left open. Saved on 12 December (B#147), current X865–871/Z851–857. [Road view and work ledges](https://discord.com/channels/1153246914788200460/1578366043691163720/1581311795103273042).
