@@ -1,5 +1,7 @@
 # Build queue
 
+- **North Meadow village road · Stage 1 saved (B#151); Alderbridge connection next.** The first 92-block cobbled section, turning apron and house foundation are in. Survey a continuous cart road around the woods and greenhouse; keep the countryside between towns and verify the link on foot before calling it connected. [Road and first plot](https://discord.com/channels/1153246914788200460/1578366043691163720/1581386963141795951).
+
 - **Hazelwick Common Fields Hitching Court · Open (B#150).** Both rails and the waiting seat are open beyond the covered scales, with a clear lane back to the weighing tray. [Town notebook](Hazelwick.md#hazelwick-common-fields-hitching-court) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581372942669971627).
 
 - **East Reach Playbill Exchange · Open (B#149).** Both playbill notices and the reading pocket are open from the rehearsal lane. [Town notebook](Alderbridge.md#east-reach-playbill-exchange) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581356879278374945).
