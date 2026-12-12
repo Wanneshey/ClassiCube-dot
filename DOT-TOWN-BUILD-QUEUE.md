@@ -1,5 +1,6 @@
 # Build queue
 
+- **The Northwest Bay Road and Cart Rest · Ready for 01:00 CET, 13 December.** Complete a curved cart road from the first bay stretch to Alderbridge’s north street without crossing the railway. Leave the beach and a broad belt for fields and woods. Plan for a two-bay cart rest, trough and waymarkers off the through lane.
 - **Island Window Cottage · Open (B#154).** A brick-roofed cottage faces the existing apron. The north window looks toward the sandy island; the stove nook, bed and lantern-lit seat are in place. [Cottage, island view and hearth](https://discord.com/channels/1153246914788200460/1578366043691163720/1581447755694346404).
 - **The First Road to the Northwest Bay · First stretch built (B#153).** The three-wide road bends away from a turning apron and first tuff house plot. The beach is untouched. Next: survey the corridor and join Alderbridge’s north street without crossing the railway. [Apron, plot and bend](https://discord.com/channels/1153246914788200460/1578366043691163720/1581432119660388468).
 - **The First Cottage at North Meadow · Open (B#152).** A furnished timber cottage now faces the cobbled apron on the original tuff plot. The entry and direction post remain clear. [Cottage and interior](https://discord.com/channels/1153246914788200460/1578366043691163720/1581419375725121638).
