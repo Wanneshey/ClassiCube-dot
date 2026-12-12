@@ -65,4 +65,4 @@ Door center (176,32,705). School notice (170,34,706), Reading Court notice (173,
 
 ## Hazelwick East Road Washhouse
 
-**Planned.** On the opposite side of the road from the lamp shelter, a two-wide cobbled entrance will lead to a low brick-roofed washhouse. A stone basin and a folding counter will face each other across the aisle, with space to work under the lanterns. The old gravel and grass between buildings will stay as they are.
+**Open in B#140.** Across the East Road from the lamp shelter, a short cobbled turn leads to a brick-roofed washhouse. A stone basin with a pale blue inset sits below the west window. Across the clear aisle, folded linen rests on a dark oak counter under the drying rail. The backed oak plaque at (255, 34, 647) points visitors to both workspaces and back to the lamp shelter. The old gravel and grass between buildings are unchanged. [Washhouse report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581176082856546406).
