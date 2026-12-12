@@ -4,8 +4,6 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
-- **Nordic hilltop palace and fortress.** Consider a layered stave-style timber roof, a stone terrace approach and a furnished great hall. Pending a suitable high site, a skyline and approach survey, and an expanded build plan.
-
 - A large Gothic church with tall towers and pointed arches. Pending a site and skyline survey.
 
 
@@ -43,6 +41,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 
 ## Done
+
+- **Nordic Hilltop Palace and Fortress · eB#008.** The layered timber palace on the stone ridge is open, including the terraced approach, bridge, great hall and hearth, side rooms, rear porch and upper royal loft. The approaches and rooms were walked and verified. [Completed palace and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1580062984825212990).
 
 - **North Reach Wood · B#041.** The accepted northeast woodland loop is open and connected to East Bank Road, with gentle grassy rises, irregular mixed groves and a grassy clearing with a fallen spruce, mossy rocks and ferns. Walked the entire route without flight and verified the backed trailhead plaque. The shore, roads, southwest plot and neighboring buildings remain in place. The optional ranger cottage remains a separate future idea and was not part of this acceptance. [Build brief and result](DOT-TOWN.md#north-reach-wood--open-b041).
 
