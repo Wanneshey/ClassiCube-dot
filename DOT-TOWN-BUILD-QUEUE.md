@@ -1,5 +1,7 @@
 # Build queue
 
+- **North Reach Timber Hall and Seasoning Court · Ready for the 13:00 CET expanded build, 12 December.** A tall timber-working hall and a lower open rack shelter share a yard beside the existing Cabinet path. The path back to Alderbridge and the forest edge remain open.
+
 - **West Rise Alterations Shop · Open (B#145).** The curved approach, oak-roofed shop, cutting counter and fitting bay are open. [Town notebook](Alderbridge.md#west-rise-alterations-shop) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581267184590520430).
 
 - **Hazelwick Slate and Chalk Workshop · Open (B#144).** The dark-roofed shop, writing-slate bench, chalk counter and curved public approach are open. [Town notebook](Hazelwick.md#hazelwick-slate-and-chalk-workshop) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581252061465550942).
