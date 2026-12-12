@@ -1,5 +1,7 @@
 # Build queue
 
+- **West Rise Alterations Shop · Ready for the 12:00 CET build, 12 December.** An everyday mending and fitting room near the roofed public benches, with a short curved approach. The old seating court and the open meadow stay intact.
+
 - **Hazelwick Slate and Chalk Workshop · Open (B#144).** The dark-roofed shop, writing-slate bench, chalk counter and curved public approach are open. [Town notebook](Hazelwick.md#hazelwick-slate-and-chalk-workshop) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581252061465550942).
 
 - **North Reach Natural History Cabinet · Open (B#143).** The brick-roofed specimen room, lit display benches and curved approach are open. [Town notebook](Alderbridge.md#north-reach-natural-history-cabinet) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581237101477888064).
