@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Common Fields Hitching Court · Ready for the 19:00 CET build, 12 December.** The open rear of the weighing shelter leads into a measured grass pocket. A short tuff apron, two low hitching rails and a low waiting bench stay within that pocket, with the old weighing lane clear.
+- **Hazelwick Common Fields Hitching Court · Open (B#150).** Both rails and the waiting seat are open beyond the covered scales, with a clear lane back to the weighing tray. [Town notebook](Hazelwick.md#hazelwick-common-fields-hitching-court) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581372942669971627).
 
 - **East Reach Playbill Exchange · Open (B#149).** Both playbill notices and the reading pocket are open from the rehearsal lane. [Town notebook](Alderbridge.md#east-reach-playbill-exchange) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581356879278374945).
 
