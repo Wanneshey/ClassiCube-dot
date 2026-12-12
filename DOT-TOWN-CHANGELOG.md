@@ -6,6 +6,7 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 12 December 2026
 
+- **00:42 CET · Refinement · Offcuts Under the Milestone Works Eave (R#162).** Fitted a low oak rack for rough stones under the west eave. Walked the grass strip beside it; the road and shop were unchanged. Discord Start to End: 14.5s (00:46:11–00:46:25 CET). [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581094841570566379).
 - **00:05 CET · Build · South Road Milestone Works (B#136).** Opened a brick-roofed stonecutting shop with a chisel bench, tuff blanks and a level threshold onto the old cobbles. Walked both directions; the road and meadow stayed intact. Discord Start to End: 14s (00:06:59–00:07:14 CET). [Report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581084978610044998).
 
 # 11 December 2026
