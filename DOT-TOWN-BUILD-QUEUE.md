@@ -1,6 +1,6 @@
 # Build queue
 
-- **North Reach Timber Hall and Seasoning Court · Ready for the 13:00 CET expanded build, 12 December.** A tall timber-working hall and a lower open rack shelter share a yard beside the existing Cabinet path. The path back to Alderbridge and the forest edge remain open.
+- **North Reach Timber Hall and Seasoning Court · Open (eB#028 / eR#024).** The timber hall, paired roofs, stocked trestles, covered racks and signed return loop are open. [Town notebook](Alderbridge.md#north-reach-timber-hall-and-seasoning-court) · [Report and three views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581289897225101382).
 
 - **West Rise Alterations Shop · Open (B#145).** The curved approach, oak-roofed shop, cutting counter and fitting bay are open. [Town notebook](Alderbridge.md#west-rise-alterations-shop) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581267184590520430).
 
