@@ -22,7 +22,7 @@ Behind the guild workshops, a two-wide footpath turns from the old gravel lane t
 
 **Fieldworkers’ Cottage.** A brick-roofed home sits behind Clock Hall, with a curved lane back to the square. Inside the walk-through oak door are a boot bench, a small dining table, a lit hearth, and a red bed behind a timber screen. A low herb frame sits behind the back window, clear of the common ground. Go around the southwest side of the square to find it. [B#072 report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579742968024399934).
 
-- **Hazelwick Market** faces the north side of the square. A dark oak roof shelters two birch stall counters, crates and pendant lanterns. Take the short three-wide dirt walk; the backed notice is at (141,34,733).
+- **Hazelwick Market** faces the north side of the square. A dark oak roof shelters two birch stall counters, crates and pendant lanterns. Take the short three-wide dirt walk; the backed notice is at (141,34,733). The west counter shows Butter House parcels; the east has a grain sample from the Common Fields weighing court. Labels name both sources, and the walk between the stalls remains clear. [Market stalls (R#184)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581366657400447058).
 - **Hazelwick Wayhouse** stands opposite, with a red brick roof and pale walls. The waiting bench, lanterns, bookshelves and parcel counter are open from the square. The backed notice is at (136,34,757).
 - **The square** occupies X123–145/Z736–754. Keep its central cart lane open.
 
