@@ -57,7 +57,7 @@ Door center (176,32,705). School notice (170,34,706), Reading Court notice (173,
 
 ## Hazelwick Seed Garden
 
-**Open in B#133.** On the west side of the cobbled cart lane at X182–193/Z748–756, a three-wide tuff aisle leads between raised beds of ripe planted wheat and red and yellow flowers to a covered seed-sorting bench. The existing road and neighboring field remain unchanged.
+**Open in B#133.** On the west side of the cobbled cart lane at X182–193/Z748–756, a three-wide tuff aisle leads between raised beds of ripe planted wheat and red and yellow flowers to a covered seed-sorting bench. The existing road and neighboring field remain unchanged. Two lanterns on short spruce posts mark the turn from cobbles to tuff, with a clear passage between them. [Guide lamps (R#172)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581200518942957709).
 
 ## Hazelwick East Road Lamp Shelter
 
