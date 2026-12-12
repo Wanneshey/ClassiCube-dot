@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## North Reach Timber Hall and Seasoning Court
+
+From the Natural History Cabinet path, follow the bend along the woodland edge. Tall deepslate stairs roof a birch and spruce hall with a long measuring trestle, a dispatch bench, paired windows and two dark oak crossbeams. The east entrance leads over tuff to an open-sided drying shelter with two racks. A paved return leads back around to the public entry, whose backed plaque is at current (675,34,448). The original Cabinet approach, woodland and meadow are intact. Open and saved on 12 December (eB#028 / eR#024). [Hall, trestles and court](https://discord.com/channels/1153246914788200460/1578366043691163720/1581289897225101382) · [Furnishing details](https://discord.com/channels/1153246914788200460/1578366043691163720/1581289828975255683).
+
 ## West Rise Alterations Shop
 
 From the public benches, follow the little bend to a brick-footed birch shop with a dark oak stair roof. A lantern lights red and blue cloth on the cutting table; across the floor is a screened fitting seat and a shelf for white cloth. The backed sign at current (345,34,531) lists sleeves, hems and patches. Open and saved on 12 December (B#145); the old seating court and surrounding meadow are unchanged. [Exterior and workroom](https://discord.com/channels/1153246914788200460/1578366043691163720/1581267184590520430). A red-cloth coat table and a backed fitting notice now sit beside the window seat. [Fitting nook photo (R#179)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581271052510695536). Both pale gables now carry matching oak frames beneath the original stair roof. [Gable photo (R#180)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581276062183071895).
