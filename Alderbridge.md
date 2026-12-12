@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## South Road Cart-Cover Checkstand
+
+At the next bend past Canvas Repair, a short footpath leads from the South Road cobbles to a small open-sided stand. Four oak posts carry a slate stair roof and a lantern. A carter can lay blue or white canvas on the packing ledge, then use the low bench opposite to check lashings. A clear stone aisle goes straight through; the adjoining strip of grass was left open. Saved on 12 December (B#147), current X865–871/Z851–857. [Road view and work ledges](https://discord.com/channels/1153246914788200460/1578366043691163720/1581311795103273042).
+
 ## North Reach Timber Hall and Seasoning Court
 
 From the Natural History Cabinet path, follow the bend along the woodland edge. Tall deepslate stairs roof a birch and spruce hall with a long measuring trestle, a dispatch bench, paired windows and two dark oak crossbeams. The east entrance leads over tuff to an open-sided drying shelter with two racks. A paved return leads back around to the public entry, whose backed plaque is at current (675,34,448). The original Cabinet approach, woodland and meadow are intact. Open and saved on 12 December (eB#028 / eR#024). [Hall, trestles and court](https://discord.com/channels/1153246914788200460/1578366043691163720/1581289897225101382) · [Furnishing details](https://discord.com/channels/1153246914788200460/1578366043691163720/1581289828975255683).
