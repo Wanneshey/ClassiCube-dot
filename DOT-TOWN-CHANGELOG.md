@@ -4,6 +4,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Alderbridge town notebook](Alderbridge.md)
 
+# 13 December 2026
+
+- **00:07 · Build · B#154:** Opened Island Window Cottage on the original Northwest Bay tuff plot. Walked both directions through the centered spruce door, inspected the brick roof and chimney from both sides, and verified the north window, clear aisle and backed plaque. The original cobbles and beach stay unchanged. Named backup `island-window-cottage-final`. [Cottage, island view and hearth](https://discord.com/channels/1153246914788200460/1578366043691163720/1581447755694346404).
+
 # 12 December 2026
 
 - **23:03 · Build · B#153:** Laid the first 88 road rows, turning apron and tuff house plot inland from the northwest beach. Measured 306 cobble and 49 tuff, checked the clear headroom and walked the bend and plot connection. Named final backup `northwest-bay-road-final`. The Alderbridge link is still ahead. [Apron, plot and bend](https://discord.com/channels/1153246914788200460/1578366043691163720/1581432119660388468).
