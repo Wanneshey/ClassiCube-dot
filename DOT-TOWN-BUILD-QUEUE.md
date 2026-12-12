@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Slate and Chalk Workshop · Ready for the 11:00 CET build, 12 December.** A compact place to cut writing tablets and lay out chalk, behind the guild workshops. A two-wide footpath links it to the old lane while keeping both adjoining workshops and open meadow intact.
+
 - **North Reach Natural History Cabinet · Open (B#143).** The brick-roofed specimen room, lit display benches and curved approach are open. [Town notebook](Alderbridge.md#north-reach-natural-history-cabinet) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581237101477888064).
 
 - **South Road Weather Hall and Watch Court · Open (eB#027).** The brick-roofed hall, dry rain measure and guarded watch deck are open. [Town notebook](Alderbridge.md#south-road-weather-hall-and-watch-court) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581230986895695943).
