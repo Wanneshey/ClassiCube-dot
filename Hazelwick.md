@@ -8,6 +8,10 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## Around town
 
+### Hazelwick Common Fields Butter House
+
+From the Common Fields footpath, take the bend just beyond the last stone apron. The small birch house has a dark oak stair roof, a lamp-lit cream bench, a timber churn and a shelf for wrapping butter for the Common Oven. A backed oak seat stays out of the three-wide aisle. The fields and open meadow are unchanged. Open and saved on 12 December (B#146), current X153–163/Z795–803. [Exterior and workroom](https://discord.com/channels/1153246914788200460/1578366043691163720/1581297668057989150).
+
 ### Hazelwick Slate and Chalk Workshop
 
 Behind the guild workshops, a two-wide footpath turns from the old gravel lane toward a timber shop with a complete slate stair roof. Dark writing tablets and an oak seat are on one side, chalk and finished samples on the other. The lanterns light the benches without narrowing the straight public aisle or the wide doorway. The old gravel and northern meadow are unchanged. Open and saved on 12 December (B#144), X242–252/Z628–636. [Approach and workbench photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581252061465550942). A labeled school-order shelf now holds a finished slate and wooden crate in the chalk-bench corner. [Pickup shelf photo (R#177)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581255913548021840). Outside, an oak rest under the west eave holds rough slate offcuts without blocking either window. [Offcut bench photo (R#178)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581261347214331915).
