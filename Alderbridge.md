@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## West Rise Alterations Shop
+
+From the public benches, follow the little bend to a brick-footed birch shop with a dark oak stair roof. A lantern lights red and blue cloth on the cutting table; across the floor is a screened fitting seat and a shelf for white cloth. The backed sign at current (345,34,531) lists sleeves, hems and patches. Open and saved on 12 December (B#145); the old seating court and surrounding meadow are unchanged. [Exterior and workroom](https://discord.com/channels/1153246914788200460/1578366043691163720/1581267184590520430).
+
 ## North Reach Natural History Cabinet
 
 From the junction beside the last brick houses, follow the two-wide bend to a small timber room with a mirrored brick stair roof. Mossy stone and tuff sit under one set of windows; the other side holds fallen wood, leaves and field notebooks. Both displays have labels and lanterns, with seats by the end window and a three-wide aisle between them. The woods and the east meadow are untouched. Open and saved on 12 December (B#143), X672–682/Z464–472. [Approach and exhibit photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581237101477888064). Oak chairs now flank the far window, with a little stone ledge beside each. [Window chair photo (R#175)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581240780377432125). At the old junction, a stone-capped post marks the northbound turn. [Waymarker photo (R#176)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581249161024643253).
