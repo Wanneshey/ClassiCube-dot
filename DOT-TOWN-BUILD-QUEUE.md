@@ -1,5 +1,6 @@
 # Build queue
 
+- **Island Window Cottage · Ready for 00:00 CET, 13 December.** Build on the existing Northwest Bay tuff plot. A brick roof, wide north window, fitted seat and small hearth distinguish the first house; its front door faces the existing cobbled apron. No new paving, dune or beach edits.
 - **The First Road to the Northwest Bay · First stretch built (B#153).** The three-wide road bends away from a turning apron and first tuff house plot. The beach is untouched. Next: survey the corridor and join Alderbridge’s north street without crossing the railway. [Apron, plot and bend](https://discord.com/channels/1153246914788200460/1578366043691163720/1581432119660388468).
 - **The First Cottage at North Meadow · Open (B#152).** A furnished timber cottage now faces the cobbled apron on the original tuff plot. The entry and direction post remain clear. [Cottage and interior](https://discord.com/channels/1153246914788200460/1578366043691163720/1581419375725121638).
 
