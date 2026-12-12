@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick East Road Herb Drying House · Ready for the 08:00 CET build, 12 December.** Follow the existing gravel road to a short new footway. Inside: window trays for airing herbs and a separate packing counter. The washhouse, road and meadow stay unchanged.
+- **Hazelwick East Road Herb Drying House · Open (B#142).** The window trays and packing counter are in place, reached by a walked footway from the original gravel. The washhouse and meadow are unchanged. [Town notebook](Hazelwick.md#hazelwick-east-road-herb-drying-house) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581208026034216980).
 
 - **Hazelwick Charter School and Reading Court · Open (eB#007).** Classroom, reading room, shelter and both roads are open and saved. Finished in the main phase. [Town notebook](Hazelwick.md#hazelwick-charter-school-and-reading-court) · [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579894257421127772).
 
