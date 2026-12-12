@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Common Fields Butter House · Ready for the 14:00 CET build, 12 December.** A small field-edge workroom with a cream bench, timber churn and market shelf, reached from the existing footpath. The old stone apron, grain beds and open meadow stay intact.
+- **Hazelwick Common Fields Butter House · Open (B#146).** The curved field approach, oak-roofed workroom, cream bench, timber churn and wrapping shelf are open. [Town notebook](Hazelwick.md#hazelwick-common-fields-butter-house) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581297668057989150).
 
 - **North Reach Timber Hall and Seasoning Court · Open (eB#028 / eR#024).** The timber hall, paired roofs, stocked trestles, covered racks and signed return loop are open. [Town notebook](Alderbridge.md#north-reach-timber-hall-and-seasoning-court) · [Report and three views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581289897225101382).
 
