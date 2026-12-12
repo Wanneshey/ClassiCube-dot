@@ -59,6 +59,6 @@ Door center (176,32,705). School notice (170,34,706), Reading Court notice (173,
 
 **Open in B#133.** On the west side of the cobbled cart lane at X182–193/Z748–756, a three-wide tuff aisle leads between raised beds of ripe planted wheat and red and yellow flowers to a covered seed-sorting bench. The existing road and neighboring field remain unchanged.
 
-## Hazelwick East Road Lamp Shelter · Planned
+## Hazelwick East Road Lamp Shelter
 
-A small brick-roofed shelter is planned beside Hazelwick’s diagonal east road. A two-wide footway will lead to an open entrance, with a traveler’s bench by the east window and a spare-lamp and gear rack opposite. The gravel road and countryside remain unchanged. The plot and approach were checked on 12 December; this is a plan, not an open build.
+**Open in B#137.** From the diagonal gravel road, take the two-wide footway to the tuff threshold at (258,32,667). Under the brick stair roof, a backed oak bench faces a spare lamp and gear crate across the clear aisle. The backed oak notice directs visitors toward Guild Lane; the original gravel and meadow are unchanged. [Report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581117489113341962).
