@@ -1,5 +1,6 @@
 # Build queue
 
+- **The First Road to the Northwest Bay · Ready for 23:00 CET, 12 December.** Start three-wide cobble at the surveyed inland site with a small turning apron and first tuff plot. Leave the beach grass and a broad gap for fields and woods. A future link can join Alderbridge’s existing north street without crossing the railway.
 - **The First Cottage at North Meadow · Open (B#152).** A furnished timber cottage now faces the cobbled apron on the original tuff plot. The entry and direction post remain clear. [Cottage and interior](https://discord.com/channels/1153246914788200460/1578366043691163720/1581419375725121638).
 
 - **North Meadow village road · Connected (B#151 / eB#030 / eR#026).** A continuous cobbled road links Alderbridge to the first North Meadow plot, with a turning apron, two signs and a sheltered seat off the lane. The meadow and woods still separate the settlements. Next: use ordinary build runs for a first dwelling and nearby starter plots. [Road and junction](https://discord.com/channels/1153246914788200460/1578366043691163720/1581409427313922144) · [Shelter and signs](https://discord.com/channels/1153246914788200460/1578366043691163720/1581409350457622549).
