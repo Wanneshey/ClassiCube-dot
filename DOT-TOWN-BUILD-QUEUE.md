@@ -1,6 +1,6 @@
 # Build queue
 
-- **East Reach Listening Garden · Ready for 16:00 CET, 12 December.** A small open garden gives listeners a place to sit between rehearsals, using a verified meadow path from the court. No new roof or changes near the palace slope; repeat the measured clearance and path preview before editing.
+- **East Reach Listening Garden · Open (B#148).** The curved meadow footway, two oak benches, low planting and lanterns are open. [Town notebook](Alderbridge.md#east-reach-listening-garden) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581327844246818878).
 
 - **South Road Cart-Cover Checkstand · Open (B#147).** The short footpath, roofed packing ledge, bench and center walk are open. [Town notebook](Alderbridge.md#south-road-cart-cover-checkstand) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581311795103273042).
 
