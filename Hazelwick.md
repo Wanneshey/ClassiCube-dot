@@ -10,7 +10,7 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ### Hazelwick Common Fields Butter House
 
-From the Common Fields footpath, take the bend just beyond the last stone apron. The small birch house has a dark oak stair roof, a lamp-lit cream bench, a timber churn and a shelf for wrapping butter for the Common Oven. A backed oak seat stays out of the three-wide aisle. The fields and open meadow are unchanged. Open and saved on 12 December (B#146), current X153–163/Z795–803. [Exterior and workroom](https://discord.com/channels/1153246914788200460/1578366043691163720/1581297668057989150).
+From the Common Fields footpath, take the bend just beyond the last stone apron. The small birch house has a dark oak stair roof, a lamp-lit cream bench, a timber churn and a shelf for wrapping butter for the Common Oven. A backed oak seat stays out of the three-wide aisle. The fields and open meadow are unchanged. Open and saved on 12 December (B#146), current X153–163/Z795–803. [Exterior and workroom](https://discord.com/channels/1153246914788200460/1578366043691163720/1581297668057989150). The lowered spruce churn now has a centered oak pestle and leaves the window visible from the aisle. [Churn detail (R#181)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581301338837614632).
 
 ### Hazelwick Slate and Chalk Workshop
 
