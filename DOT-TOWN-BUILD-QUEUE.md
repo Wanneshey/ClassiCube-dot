@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Reach Listening Garden · Ready for 16:00 CET, 12 December.** A small open garden gives listeners a place to sit between rehearsals, using a verified meadow path from the court. No new roof or changes near the palace slope; repeat the measured clearance and path preview before editing.
+
 - **South Road Cart-Cover Checkstand · Open (B#147).** The short footpath, roofed packing ledge, bench and center walk are open. [Town notebook](Alderbridge.md#south-road-cart-cover-checkstand) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581311795103273042).
 
 - **Hazelwick Common Fields Butter House · Open (B#146).** The curved field approach, oak-roofed workroom, cream bench, timber churn and wrapping shelf are open. [Town notebook](Hazelwick.md#hazelwick-common-fields-butter-house) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581297668057989150).
