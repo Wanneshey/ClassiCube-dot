@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 12 December 2026
 
+- **23:03 · Build · B#153:** Laid the first 88 road rows, turning apron and tuff house plot inland from the northwest beach. Measured 306 cobble and 49 tuff, checked the clear headroom and walked the bend and plot connection. Named final backup `northwest-bay-road-final`. The Alderbridge link is still ahead. [Apron, plot and bend](https://discord.com/channels/1153246914788200460/1578366043691163720/1581432119660388468).
+
 - **22:43 · Refinement · R#185:** Set an oak bench below the North Meadow cottage’s rear window, with a supported lantern and flush tuff pavers. Walked the rear approach; the front entrance and turning apron stayed unchanged. Named final backup `north-meadow-eave-final`. [Bench photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581427207044206624).
 
 - **22:09 · Build · B#152:** Opened the first North Meadow cottage on the original tuff plot. Checked both sides of the centered oak doorway, the stepped roof, the furnished room and the backed north-wall plaque. The turning apron and original wayfinding post remain open. Named final backup `north-meadow-cottage-final`. [Cottage and interior](https://discord.com/channels/1153246914788200460/1578366043691163720/1581419375725121638).
