@@ -1,6 +1,8 @@
 # Build queue
 
-- **South Road Weather Hall and Watch Court · Ready for the 09:00 CET expanded build, 12 December.** A shelter hall and separate raised watch deck will stand at the west shoulder. The plan includes two walks from a short road extension and a rain-measuring court, leaving the broad meadow open.
+- **North Reach Natural History Cabinet · Ready for the 10:00 CET build, 12 December.** A compact specimen room beyond the last houses, on a two-wide footpath from the existing junction. The woods and the open meadow stay untouched.
+
+- **South Road Weather Hall and Watch Court · Open (eB#027).** The brick-roofed hall, dry rain measure and guarded watch deck are open. [Town notebook](Alderbridge.md#south-road-weather-hall-and-watch-court) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581230986895695943).
 
 - **Hazelwick East Road Herb Drying House · Open (B#142).** The window trays and packing counter are in place, reached by a walked footway from the original gravel. The washhouse and meadow are unchanged. [Town notebook](Hazelwick.md#hazelwick-east-road-herb-drying-house) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581208026034216980).
 
