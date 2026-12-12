@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 12 December 2026
 
+- **20:04 · Build · B#151:** Laid the first 92-block cobbled section of the North Meadow road, a turning apron and a 7×7 tuff starter foundation at current X630–645/Z124–215. Checked clearance, walked onto the plot and saved both named backups. The shore and woods are untouched; the road does not yet connect to Alderbridge. [Road and first plot](https://discord.com/channels/1153246914788200460/1578366043691163720/1581386963141795951).
+
 - **19:08 · Build · B#150:** Opened the Hazelwick Common Fields Hitching Court behind the existing weighing shelter. Added the flush stone apron, matched hitch rails, oak seat, lit tackle shelf and a backed sign. Walked both directions through the unchanged shelter threshold and verified the open center. Both named backups confirmed. [Court and rails](https://discord.com/channels/1153246914788200460/1578366043691163720/1581372942669971627).
 
 - **18:42 · Refinement · R#184:** Added wrapped parcels and a grain sample to the original Hazelwick Market counters, with two backed labels linking the Butter House and the weighing court. Walked the unchanged center aisle and verified both named backups. [Market stalls](https://discord.com/channels/1153246914788200460/1578366043691163720/1581366657400447058).
