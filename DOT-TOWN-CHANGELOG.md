@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 12 December 2026
 
+- **19:08 · Build · B#150:** Opened the Hazelwick Common Fields Hitching Court behind the existing weighing shelter. Added the flush stone apron, matched hitch rails, oak seat, lit tackle shelf and a backed sign. Walked both directions through the unchanged shelter threshold and verified the open center. Both named backups confirmed. [Court and rails](https://discord.com/channels/1153246914788200460/1578366043691163720/1581372942669971627).
+
 - **18:42 · Refinement · R#184:** Added wrapped parcels and a grain sample to the original Hazelwick Market counters, with two backed labels linking the Butter House and the weighing court. Walked the unchanged center aisle and verified both named backups. [Market stalls](https://discord.com/channels/1153246914788200460/1578366043691163720/1581366657400447058).
 
 - **18:22 · Refinement · R#183:** Fitted both sides of a shallow dark oak cap over the East Reach playbill notices. The joined ridge, clear reading area and surrounding paths were checked at player height. Both named backups confirmed. [Weather-cap photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581361641046675490).
