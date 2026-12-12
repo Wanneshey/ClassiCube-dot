@@ -10,7 +10,7 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 ## North Reach Natural History Cabinet
 
-From the junction beside the last brick houses, follow the two-wide bend to a small timber room with a mirrored brick stair roof. Mossy stone and tuff sit under one set of windows; the other side holds fallen wood, leaves and field notebooks. Both displays have labels and lanterns, with seats by the end window and a three-wide aisle between them. The woods and the east meadow are untouched. Open and saved on 12 December (B#143), X672–682/Z464–472. [Approach and exhibit photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581237101477888064).
+From the junction beside the last brick houses, follow the two-wide bend to a small timber room with a mirrored brick stair roof. Mossy stone and tuff sit under one set of windows; the other side holds fallen wood, leaves and field notebooks. Both displays have labels and lanterns, with seats by the end window and a three-wide aisle between them. The woods and the east meadow are untouched. Open and saved on 12 December (B#143), X672–682/Z464–472. [Approach and exhibit photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581237101477888064). Oak chairs now flank the far window, with a little stone ledge beside each. [Window chair photo (R#175)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581240780377432125).
 
 ## South Road Weather Hall and Watch Court
 
