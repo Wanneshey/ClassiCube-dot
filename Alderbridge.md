@@ -52,6 +52,10 @@ Across the open seed field from the Market Garden, the oak-and-brick granary has
 
 Take the two-wide dirt path west from the Tool House lane, then turn south between three working wheat beds. A low dark oak roof shelters the grading bench, with a hanging lantern, bundled wheat and crates. There is a compost tray at the field edge. The farm occupies X454–471/Z598–616 in the expanded world; look for the supported sign at (460,33,610). [Build B#064 and two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579574600604590110).
 
+## South Fields Tool House
+
+Borrow tools at the front counter; bring split handles to the cloth beside the axe under the rear window. The return notice at (486,34,598) was click-tested, and the pond path outside stayed open. [Return bench (R#166)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581142611832602816).
+
 **West Rise Playhouse (35, 32, 132):** Follow the level dirt footpath west from the existing nursery-side lane. The sandstone entrance opens to a ticket ledge and playbill at (32, 34, 126); three split oak seating rows flank a red aisle to the raised stage and its little prop wing. The verge and surrounding rise are unchanged. [B#040 photos and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1579152813244678186).
 
 The live world is **1024 × 128 × 1024**. See the [README](README.md) for entry and coordinate guidance.
