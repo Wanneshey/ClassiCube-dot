@@ -12,6 +12,10 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 Follow the path from the Butter House to the tuff court. A tall timber hall under a steep dark oak roof keeps the harvest dry; the lower brick-roofed shelter is open for weighing sacks. Straw and crates sit on raised racks, leaving a clear stone aisle to the lantern-lit inspection table. The east door connects the hall to the stone weighing tray, waiting bench, and drop-off crate. Open and saved on 12 December (eB#029 / eR#025), X174–204/Z797–819. [Approach and rooflines](https://discord.com/channels/1153246914788200460/1578366043691163720/1581349242918666243) · [Interior and scales](https://discord.com/channels/1153246914788200460/1578366043691163720/1581349153450102795).
 
+### Hazelwick Common Fields Hitching Court
+
+Follow the stone floor straight through the back of the weighing shelter. Two low timber rails stand on either side of the court, with an oak seat to the west and a lit tackle shelf to the east. Keep the center free for sacks on the way to the scales. Open and saved on 12 December (B#150), current X197–203/Z815–821. [Court and rails](https://discord.com/channels/1153246914788200460/1578366043691163720/1581372942669971627).
+
 ### Hazelwick Common Fields Butter House
 
 From the Common Fields footpath, take the bend just beyond the last stone apron. The small birch house has a dark oak stair roof, a lamp-lit cream bench, a timber churn and a shelf for wrapping butter for the Common Oven. A backed oak seat stays out of the three-wide aisle. The fields and open meadow are unchanged. Open and saved on 12 December (B#146), current X153–163/Z795–803. [Exterior and workroom](https://discord.com/channels/1153246914788200460/1578366043691163720/1581297668057989150). The lowered spruce churn now has a centered oak pestle and leaves the window visible from the aisle. [Churn detail (R#181)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581301338837614632).
