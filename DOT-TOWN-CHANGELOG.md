@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 12 December 2026
 
+- **17:34 · Extended Build · eB#029 / eR#025:** Opened the Hazelwick Common Fields Granary and Weighing Court (current X174–204/Z797–819). The Butter House footpath joins a broad tuff apron and two covered work areas. Walked both hall entrances and the scales in both directions. The grain racks, tally table, stone tray and two backed plaques are in place; the existing fields and paths are unchanged. Named final backup `hazelwick-granary-final`. [Completed build and rooflines](https://discord.com/channels/1153246914788200460/1578366043691163720/1581349242918666243) · [Interior and scale fittings](https://discord.com/channels/1153246914788200460/1578366043691163720/1581349153450102795).
+
 - **16:21 · Refinement · R#182:** Planted a small oak beside the Listening Garden’s east bench. Kept the meadow view, sign, and 54-Air central aisle clear. Named before and final backups confirmed. [Oak photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581331472353071184).
 
 - **16:09 · Build · B#148:** Opened the East Reach Listening Garden (current X732–740/Z615–623). Walked the 30-grass curved link beside the tuning pavilion and through the 54-Air central aisle. Verified paired oak slab-and-tread seats, low planting, supported lanterns and the backed garden sign. Named before and final backups confirmed. [Garden and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581327844246818878).
