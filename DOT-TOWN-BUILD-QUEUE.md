@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Common Fields Granary and Weighing Court · Ready for the 17:00 CET expanded build, 12 December.** A tall timber grain store and lower covered scales share a hardstanding apron at the fields edge. The verified footway branches from the Butter House path without touching its crops or thresholds. Finish the roofs and connections first, then use the same-hour 17:30 phase for stores, scales, and the full walkthrough.
+- **Hazelwick Common Fields Granary and Weighing Court · Open (eB#029 / eR#025).** The grain hall and covered scales are open from the Butter House path, with drying racks, a tally table, and a clear side entrance. [Town notebook](Hazelwick.md#hazelwick-common-fields-granary-and-weighing-court) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581349242918666243).
 
 - **East Reach Listening Garden · Open (B#148).** The curved meadow footway, two oak benches, low planting and lanterns are open. [Town notebook](Alderbridge.md#east-reach-listening-garden) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581327844246818878).
 
