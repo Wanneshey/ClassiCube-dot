@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 12 December 2026
 
+- **22:09 · Build · B#152:** Opened the first North Meadow cottage on the original tuff plot. Checked both sides of the centered oak doorway, the stepped roof, the furnished room and the backed north-wall plaque. The turning apron and original wayfinding post remain open. Named final backup `north-meadow-cottage-final`. [Cottage and interior](https://discord.com/channels/1153246914788200460/1578366043691163720/1581419375725121638).
+
 - **21:33 · Extended Build · eB#030 / eR#026:** Connected Alderbridge’s existing cobbles to the North Meadow turning apron and house plot. The new road runs around the wood and greenhouse with the old footpath branches open. Both direction signs and the roofed woodland bench were checked in-game, and the complete route and bay were traversed. Final named backup `north-meadow-link-finished`. [Road and junction](https://discord.com/channels/1153246914788200460/1578366043691163720/1581409427313922144) · [Shelter and wayfinding](https://discord.com/channels/1153246914788200460/1578366043691163720/1581409350457622549).
 
 - **20:04 · Build · B#151:** Laid the first 92-block cobbled section of the North Meadow road, a turning apron and a 7×7 tuff starter foundation at current X630–645/Z124–215. Checked clearance, walked onto the plot and saved both named backups. The shore and woods are untouched; the road does not yet connect to Alderbridge. [Road and first plot](https://discord.com/channels/1153246914788200460/1578366043691163720/1581386963141795951).
