@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## South Road Weather Hall and Watch Court
+
+At the end of South Road, the new cobble extension reaches a brick-roofed timber hall and a separate watch deck. The hall has road records, lanterns and two seating bays; outside, a flush tuff walk leads past the dry rain measure. Eight broad half-steps climb between stone guards to the deck and its north-pointing timber vane. The meadow south stays open. Open and saved on 12 December (eB#027 / eR#023). [Hall and court photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581230986895695943) · [Stair and watch deck photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581230923419099248).
+
 ## North Reach Riverwatch
 
 The town gravel and the North Reach woodland trail meet outside a stone hall with riverbank samples, a floor guide and a low river room. A blue and white gauge tells the visitor how to read the river from its west window. The bank and trees are unchanged. Open and saved in eB#006. [Photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1579834991938895882).
