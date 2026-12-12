@@ -66,3 +66,7 @@ Door center (176,32,705). School notice (170,34,706), Reading Court notice (173,
 ## Hazelwick East Road Washhouse
 
 **Open in B#140.** Across the East Road from the lamp shelter, a short cobbled turn leads to a brick-roofed washhouse. A stone basin with a pale blue inset sits below the west window. Across the clear aisle, folded linen rests on a dark oak counter under the drying rail. The backed oak plaque at (255, 34, 647) points visitors to both workspaces and back to the lamp shelter. The old gravel and grass between buildings are unchanged. [Washhouse report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581176082856546406). A crate tucks under the folding counter, with a gray sorting cloth beside the white linen ([Linen drop photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1581180490189246464)).
+
+## Hazelwick East Road Herb Drying House
+
+**Open in B#142.** A short footway turns off the old East Road gravel into a deepslate-roofed drying house. Pale trays under the windows face a lit oak wrapping counter and crate, with a clear spruce aisle between. The old gravel and north meadow are unchanged. [Build report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581208026034216980). A low oak stool and clean wrapping cloth sit beside the road window. [Packing corner (R#173)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581211139608678563).
