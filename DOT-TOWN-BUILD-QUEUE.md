@@ -1,6 +1,6 @@
 # Build queue
 
-- **North Meadow village road · Stage 1 saved (B#151); Alderbridge link ready for 21:00 CET, 12 December.** The first cobbles, turning apron and house foundation are saved. The measured route branches from Alderbridge’s cobbles west of the greenhouse, skirts the woods and bends through the meadow without cutting the trees or paths. The 21:30 continuation is for wayfinding and a small rest bay if needed. The towns are not yet connected. [Road and first plot](https://discord.com/channels/1153246914788200460/1578366043691163720/1581386963141795951).
+- **North Meadow village road · Connected (B#151 / eB#030 / eR#026).** A continuous cobbled road links Alderbridge to the first North Meadow plot, with a turning apron, two signs and a sheltered seat off the lane. The meadow and woods still separate the settlements. Next: use ordinary build runs for a first dwelling and nearby starter plots. [Road and junction](https://discord.com/channels/1153246914788200460/1578366043691163720/1581409427313922144) · [Shelter and signs](https://discord.com/channels/1153246914788200460/1578366043691163720/1581409350457622549).
 
 - **Hazelwick Common Fields Hitching Court · Open (B#150).** Both rails and the waiting seat are open beyond the covered scales, with a clear lane back to the weighing tray. [Town notebook](Hazelwick.md#hazelwick-common-fields-hitching-court) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581372942669971627).
 
