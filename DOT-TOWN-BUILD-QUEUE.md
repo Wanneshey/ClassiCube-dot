@@ -1,5 +1,7 @@
 # Build queue
 
+- **South Road Cart-Cover Checkstand · Ready for 15:00 CET, 12 December.** A compact, open timber stand opposite the lane keeps repaired canvas dry and gives carters a place to check lashings. Verified grass plot and straight two-wide CurvePath preview off the existing cobble, with east building and western verge reserved. Build only after repeating the current-map clearance and named-anchor checks.
+
 - **Hazelwick Common Fields Butter House · Open (B#146).** The curved field approach, oak-roofed workroom, cream bench, timber churn and wrapping shelf are open. [Town notebook](Hazelwick.md#hazelwick-common-fields-butter-house) · [Report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1581297668057989150).
 
 - **North Reach Timber Hall and Seasoning Court · Open (eB#028 / eR#024).** The timber hall, paired roofs, stocked trestles, covered racks and signed return loop are open. [Town notebook](Alderbridge.md#north-reach-timber-hall-and-seasoning-court) · [Report and three views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581289897225101382).
