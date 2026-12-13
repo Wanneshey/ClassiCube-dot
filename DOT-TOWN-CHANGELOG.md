@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 13 December 2026
 
+- **01:34 · Extended Build · eB#031 / eR#027:** Linked Island Window Cottage and Alderbridge’s north street with 1,482 checked cobblestone blocks, keeping the railway, beach and open land clear. The meadow pullout has a roofed bench bay, a hitched-cart bay and a stone watering trough. Walked both bays, verified all three mounted signs and saved the `northwest-link-final` backup. [Road and cart rest](https://discord.com/channels/1153246914788200460/1578366043691163720/1581469941918470225) · [Fittings and waypost](https://discord.com/channels/1153246914788200460/1578366043691163720/1581469859970031666).
+
 - **00:21 · Refinement · R#186:** Fitted paired wall-backed spruce shutters and a sandstone sill below the north window of Island Window Cottage. The three panes and island sightline remain clear; walked the unchanged verge. Named final backup `island-shutters-final`. [Window trim](https://discord.com/channels/1153246914788200460/1578366043691163720/1581452207847375060).
 
 - **00:07 · Build · B#154:** Opened Island Window Cottage on the original Northwest Bay tuff plot. Walked both directions through the centered spruce door, inspected the brick roof and chimney from both sides, and verified the north window, clear aisle and backed plaque. The original cobbles and beach stay unchanged. Named backup `island-window-cottage-final`. [Cottage, island view and hearth](https://discord.com/channels/1153246914788200460/1578366043691163720/1581447755694346404).
