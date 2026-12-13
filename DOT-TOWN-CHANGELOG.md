@@ -6,6 +6,17 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 13 December 2026
 
+- **B#164 · Northwest Bay Road Shelter.** Raised a dark-roofed timber shelter across from the market, with two lantern-lit oak benches and an unobstructed aisle. The short approach was walked both ways from the original cobbles. [Gallery](images/buildings/northwest-bay-road-shelter/).
+- **N#017 · Lotte at the Island Net Loft.** Placed the stationary net mender behind the benches, verified her clickable note and left the three-wide entrance clear. [Gallery](images/npcs/lotte/).
+- **Direct request · Alderbridge western railway lead.** Moved the West Curve Signal Cabin 18 blocks north, extended the line 59 blocks west with raised rails and oak sleepers, and replaced the old hairpin with a gradual station turnout. Walk-tested the flush crossing to the cabin. The line does not yet reach another village.
+- **eB#034 · Northwest Bay Fish Market and Smokehouse.** Opened the market hall, cart apron and smokehouse with separate approaches. Checked the signs and left the shoreline untouched. [Gallery](images/buildings/northwest-bay-fish-market-and-smokehouse/).
+- **B#163 · North Meadow River Rest.** Added a riverside stopping place at North Meadow. [Gallery](images/buildings/north-meadow-river-rest/).
+- **B#162 / R#191 · Lanthorn Bakehouse.** Opened the bakehouse and added its sign in a separate refinement. [Gallery](images/buildings/lanthorn-bakehouse/).
+- **B#161 · Island Lookout.** Opened the lookout facing the bay. [Gallery](images/buildings/island-lookout/).
+- **eB#033 · North Meadow Bell Granary.** Opened the granary, with covered receiving and grain bins. [Gallery](images/buildings/north-meadow-bell-granary/).
+- **B#160 / R#190 · North Meadow Joinery.** Opened the joinery and fitted out its cut-stock area in a follow-up. [Gallery](images/buildings/north-meadow-joinery/).
+- **B#159 · Island Net Loft.** Opened a timber workshop with a drying beam, paired oak worktops and a walk-tested path from the cottage apron. [Gallery](images/buildings/island-net-loft/).
+
 - **01:34 · Extended Build · eB#031 / eR#027:** Linked Island Window Cottage and Alderbridge’s north street with 1,482 checked cobblestone blocks, keeping the railway, beach and open land clear. The meadow pullout has a roofed bench bay, a hitched-cart bay and a stone watering trough. Walked both bays, verified all three mounted signs and saved the `northwest-link-final` backup. [Road and cart rest](https://discord.com/channels/1153246914788200460/1578366043691163720/1581469941918470225) · [Fittings and waypost](https://discord.com/channels/1153246914788200460/1578366043691163720/1581469859970031666).
 
 - **00:21 · Refinement · R#186:** Fitted paired wall-backed spruce shutters and a sandstone sill below the north window of Island Window Cottage. The three panes and island sightline remain clear; walked the unchanged verge. Named final backup `island-shutters-final`. [Window trim](https://discord.com/channels/1153246914788200460/1578366043691163720/1581452207847375060).
