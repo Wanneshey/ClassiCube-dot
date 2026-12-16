@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 16 December 2026
 
+- **22:08 CET · Build · North Meadow Glazier’s Cottage.** Added a furnished cottage beside the Glaziers’ Workshop, reached by a curved path from its existing apron. Checked the mounted plaque, the paired roof slopes, and the clear walk from the workshop into the cottage. [Town notebook](Alderbridge.md#north-meadow-glaziers-cottage).
+
 - **21:40 CET · Extended Build · East Reach Bathhouse and Walled Garden.** Opened the brick-roofed hall with a still pool and three walkable entrances. In the 21:30 continuation, added linen shelves, screened changing corners, flower beds, benches and two backed plaques. Both plaques and the garden gate were tested; the meadow remains open. [Town notebook](Alderbridge.md#east-reach-bathhouse-and-walled-garden).
 
 - **20:43 CET · Refinement · Jar Store entrance.** Set a lantern on a low tuff base in the grass beside the entrance. The two-lane approach to the loading court remains clear. Saved and verified in-game.
