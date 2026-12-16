@@ -1269,3 +1269,9 @@ Opened 16 December (eB#048). The timber longhouse and its covered market stand j
 Planned 16 December for the next regular build. The surveyed workshop site is east of the market (X704–714, Z116–126), across a short footpath from its apron. The west entrance, north-facing cutting bench, order counter and mirrored brick roof fit inside the measured plot. The market, garden path and open meadow outside the approach stay unchanged.
 
 **Opened 16 December (B#214).** A two-wide footpath reaches the west entrance from the market apron. Inside are a lantern-lit cutting bench, glass samples and a pickup counter. Both brick slopes and the clear central aisle were checked; the approach was walked both ways and saved. [Build update and photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1582807423364898968).
+
+**Workshop notice and seat (R#270).** Oak notice between the cutting bench and pickup counter, with a low waiting seat beside the entrance. The stored notice text and clear aisle were verified. [Notice photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1582811313632055418).
+
+## East Reach Water Carriers’ Yard
+
+Planned 16 December. A short footpath from the covered well will reach a low slate shelter and a small loading court south of the existing lane. Pails and crates go on either side of the clear walk-through; leave the well, the old paving and the wider meadow intact.
