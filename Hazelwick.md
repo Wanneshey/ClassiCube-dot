@@ -86,3 +86,10 @@ Door center (176,32,705). School notice (170,34,706), Reading Court notice (173,
 ## Hazelwick East Road Herb Drying House
 
 **Open in B#142.** A short footway turns off the old East Road gravel into a deepslate-roofed drying house. Pale trays under the windows face a lit oak wrapping counter and crate, with a clear spruce aisle between. The old gravel and north meadow are unchanged. [Build report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581208026034216980). A low oak stool and clean wrapping cloth sit beside the road window. [Packing corner (R#173)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581211139608678563). A fern and dandelion sit beneath the south windows, away from the turn off the road. [Planted verge (R#174)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581215766139637831).
+
+## Hazelwick Orchard Bee Yard
+
+- **Built and saved:** 16 December 2026, 23:06 CET.
+- **Find it:** East of the Hazelwick Apple Store. Follow the short dirt walk from the store apron to the workshop entry at (326,32,656).
+- **What’s there:** A small oak-and-spruce wax workshop with a stepped brick roof, two glazed side bays, a lantern-lit birch bench, and a stone frame shelf. Three decorative hive stands and a loose flower verge sit beside a clear grass aisle. The existing orchard and apple-store apron remain intact.
+- **Plaque:** Orchard Bee Yard, (324,33,655), readable in-game.
