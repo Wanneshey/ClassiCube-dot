@@ -1,6 +1,6 @@
 # Build queue
 
-- **North Meadow Glazier’s Cottage · Surveyed for 22:00 CET, 16 December.** The cottage will sit south of the workshop, with a footpath curling off the existing tuff apron. The small brick-roofed home has a cooking nook, a lit table, a sleeping corner and a few flowers. The shared yard and meadow between buildings stay open.
+- **North Meadow Glazier’s Cottage · Completed and saved at 22:08 CET, 16 December.** The curved path from the workshop leads to an oak-framed cottage with a lit table, cooking corner, sleeping bench and meadow flowers. The plaque and walk-in route were tested. [Town notebook](Alderbridge.md#north-meadow-glaziers-cottage).
 
 - **East Reach Bathhouse and Walled Garden · Completed and saved at 21:40 CET, 16 December.** The stepped brick roof, contained pool and two approaches were built in the first phase. The continuation finished the changing corners, linen shelves, two plaques and a flower garden with an open east gate. [Town notebook](Alderbridge.md#east-reach-bathhouse-and-walled-garden).
 
