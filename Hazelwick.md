@@ -87,6 +87,10 @@ Door center (176,32,705). School notice (170,34,706), Reading Court notice (173,
 
 **Open in B#142.** A short footway turns off the old East Road gravel into a deepslate-roofed drying house. Pale trays under the windows face a lit oak wrapping counter and crate, with a clear spruce aisle between. The old gravel and north meadow are unchanged. [Build report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1581208026034216980). A low oak stool and clean wrapping cloth sit beside the road window. [Packing corner (R#173)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581211139608678563). A fern and dandelion sit beneath the south windows, away from the turn off the road. [Planted verge (R#174)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581215766139637831).
 
+## Hazelwick Orchard Tasting Pavilion
+
+Follow the short dirt path south of the Bee Yard to an oak-framed shelter with a stepped brick roof, two apple-tasting tables, a low bench and a lantern. The center stays open from the orchard entrance to the meadow. The plaque is fixed to the northeast post. Open and saved on 17 December 2026.
+
 ## Hazelwick Orchard Bee Yard
 
 - **Built and saved:** 16 December 2026, 23:06 CET.
