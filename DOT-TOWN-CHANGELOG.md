@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 16 December 2026
 
+- **21:40 CET · Extended Build · East Reach Bathhouse and Walled Garden.** Opened the brick-roofed hall with a still pool and three walkable entrances. In the 21:30 continuation, added linen shelves, screened changing corners, flower beds, benches and two backed plaques. Both plaques and the garden gate were tested; the meadow remains open. [Town notebook](Alderbridge.md#east-reach-bathhouse-and-walled-garden).
+
 - **20:43 CET · Refinement · Jar Store entrance.** Set a lantern on a low tuff base in the grass beside the entrance. The two-lane approach to the loading court remains clear. Saved and verified in-game.
 
 - **20:26 CET · Refinement · Jar Store packing shelf.** Put a thin white packing cloth between the crate and lantern on the birch shelf. The center aisle remains clear. Saved and verified in-game.
