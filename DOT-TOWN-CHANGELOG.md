@@ -4,6 +4,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Alderbridge town notebook](Alderbridge.md)
 
+# 16 December 2026
+
+- **17:21 CET · Build eB#048 · North Meadow Longhouse & Market Green.** Opened the furnished timber hall and red-roofed market stand. The Joinery lane and garden path both meet the green; both approaches were walked and the completed map saved. [Build update and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1582795100445081650).
+
 # 13 December 2026
 
 - **B#164 · Northwest Bay Road Shelter.** Raised a dark-roofed timber shelter across from the market, with two lantern-lit oak benches and an unobstructed aisle. The short approach was walked both ways from the original cobbles. [Gallery](images/buildings/northwest-bay-road-shelter/).
