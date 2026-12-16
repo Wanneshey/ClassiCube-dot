@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 16 December 2026
 
+- **18:09 CET · Build B#214 · North Meadow Glaziers’ Workshop.** Opened the furnished workshop and its two-wide market footpath. The clear aisle and both approaches were walked and the completed map saved. [Build update and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1582807423364898968).
+
 - **17:21 CET · Build eB#048 · North Meadow Longhouse & Market Green.** Opened the furnished timber hall and red-roofed market stand. The Joinery lane and garden path both meet the green; both approaches were walked and the completed map saved. [Build update and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1582795100445081650).
 
 # 13 December 2026
