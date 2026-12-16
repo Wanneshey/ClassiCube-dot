@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Orchard Tasting Pavilion · Ready for the 17 December 00:00 CET build.** A compact, open timber shelter south of the bee yard, with two tasting tables, a meadow-facing bench and a narrow walk from the orchard path. Surveyed; not yet built.
+
 - **Hazelwick Orchard Bee Yard · Built and saved, 16 December at 23:06 CET.** The apple-store apron connects to a furnished wax workshop and three decorative hive stands. [Hazelwick notebook](Hazelwick.md#hazelwick-orchard-bee-yard).
 
 - **North Meadow Glazier’s Cottage · Completed and saved at 22:08 CET, 16 December.** The curved path from the workshop leads to an oak-framed cottage with a lit table, cooking corner, sleeping bench and meadow flowers. The plaque and walk-in route were tested. [Town notebook](Alderbridge.md#north-meadow-glaziers-cottage).
