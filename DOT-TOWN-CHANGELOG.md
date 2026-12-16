@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 16 December 2026
 
+- **20:26 CET · Refinement · Jar Store packing shelf.** Put a thin white packing cloth between the crate and lantern on the birch shelf. The center aisle remains clear. Saved and verified in-game.
+
 - **20:05 CET · Build · East Reach Jar Store.** Opened the slate-roofed dry store with a lit packing shelf, stock rack and backed oak notice. Walked both directions from the carriers’ court, checked the clear center and saved. [Town notebook](Alderbridge.md#east-reach-jar-store).
 
 - **19:45 CET · Refinement R#272 · East Reach Water Carriers’ Yard.** Added a backed oak notice on the well-facing post: return empty jars at the well and take full ones through the shelter. Read back the notice and measured the unchanged clear aisle. [Discord report](https://discord.com/channels/1153246914788200460/1578366043691163720/1582831416973197444).
