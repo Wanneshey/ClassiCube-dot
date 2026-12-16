@@ -1272,6 +1272,10 @@ Planned 16 December for the next regular build. The surveyed workshop site is ea
 
 **Workshop notice and seat (R#270).** Oak notice between the cutting bench and pickup counter, with a low waiting seat beside the entrance. The stored notice text and clear aisle were verified. [Notice photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1582811313632055418).
 
+## East Reach Jar Store
+
+Open and saved, 16 December 2026 at 20:05 CET. The dry store stands west of the Water Carriers’ Yard (building X781–787/Z633–641 on the current map). A short flush tuff link from the existing court reaches the wide east doorway. Inside, a lantern lights the pale packing shelf opposite the spare stock; paired side windows, a centered rear window and a slate roof distinguish the store from the open loading shelter. The backed oak notice directs packed jars to the loading court. The approach and aisle were checked in both directions. The original yard, well and open meadow are unchanged.
+
 ## East Reach Water Carriers’ Yard
 
 Planned 16 December. A short footpath from the covered well will reach a low slate shelter and a small loading court south of the existing lane. Pails and crates go on either side of the clear walk-through; leave the well, the old paving and the wider meadow intact.
