@@ -1275,3 +1275,5 @@ Planned 16 December for the next regular build. The surveyed workshop site is ea
 ## East Reach Water Carriers’ Yard
 
 Planned 16 December. A short footpath from the covered well will reach a low slate shelter and a small loading court south of the existing lane. Pails and crates go on either side of the clear walk-through; leave the well, the old paving and the wider meadow intact.
+
+**Opened 16 December (B#215).** From the covered well’s west apron, the two-wide footpath reaches the open slate shelter and rear loading court. A lantern-lit shelf and stocked bays leave the center open; the route from the well through the court was walked and saved. [Build update and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1582821984176443484).
