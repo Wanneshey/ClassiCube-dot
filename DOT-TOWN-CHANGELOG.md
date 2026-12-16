@@ -6,6 +6,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 16 December 2026
 
+### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
+
+Set a lantern on a low tuff stand opposite the wax workshop’s plaque. The three-wide doorway is still clear and was tested on foot. Saved with pre- and post-edit backups; Discord updates queued.
+
 ### 23:24 CET · Refinement · East Reach Bathhouse Linen Shelf
 
 Added a birch shelf with folded towels behind the west changing screen. The short approach remains open and was walked in-game. Saved with pre- and post-edit backups; Discord updates queued.
