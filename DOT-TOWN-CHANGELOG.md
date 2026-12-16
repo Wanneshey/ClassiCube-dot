@@ -14,6 +14,10 @@ Opened a timber pavilion south of the Bee Yard with a brick gable, two tasting t
 
 Fitted four matching spruce brackets at the post-to-beam joints. Rechecked the open walkway and backed plaque, then saved the world. Discord report queued.
 
+## East Reach Garden Wall Moss
+
+Added two low moss patches on the existing stone wall beside the garden’s east gate. Walked through the gate, confirmed the plaque still works, and saved the world. Discord report queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
