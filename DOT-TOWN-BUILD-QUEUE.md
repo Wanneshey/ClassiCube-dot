@@ -1,6 +1,6 @@
 # Build queue
 
-- **East Reach Bathhouse and Walled Garden · Surveyed for the 21:00 CET extended build, 16 December.** The site is south of the Readers’ Shelter, with a second checked approach from the Water Carriers’ court. Phase one is the brick-roofed public hall, shallow contained basin and both routes. If needed, the 21:30 continuation finishes the changing alcoves, garden benches and planting. The existing well, shelters and surrounding meadow are outside the build.
+- **East Reach Bathhouse and Walled Garden · Completed and saved at 21:40 CET, 16 December.** The stepped brick roof, contained pool and two approaches were built in the first phase. The continuation finished the changing corners, linen shelves, two plaques and a flower garden with an open east gate. [Town notebook](Alderbridge.md#east-reach-bathhouse-and-walled-garden).
 
 - **East Reach Jar Store · Open (16 December, 20:05 CET).** The slate-roofed store has a wide door onto the existing tuff court, a lantern-lit packing shelf and a separate stock shelf. The entrance notice and the walk from the court were tested, and the world was saved. The existing well, yard aisle and open meadow are unchanged.
 
