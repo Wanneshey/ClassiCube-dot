@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Orchard Bee Yard · Surveyed for 23:00 CET, 16 December.** East of the apple store, a short curving footpath will lead to a covered wax bench and three decorative hive stands among flowers. The existing apron, orchard and open meadow stay untouched.
+- **Hazelwick Orchard Bee Yard · Built and saved, 16 December at 23:06 CET.** The apple-store apron connects to a furnished wax workshop and three decorative hive stands. [Hazelwick notebook](Hazelwick.md#hazelwick-orchard-bee-yard).
 
 - **North Meadow Glazier’s Cottage · Completed and saved at 22:08 CET, 16 December.** The curved path from the workshop leads to an oak-framed cottage with a lit table, cooking corner, sleeping bench and meadow flowers. The plaque and walk-in route were tested. [Town notebook](Alderbridge.md#north-meadow-glaziers-cottage).
 
