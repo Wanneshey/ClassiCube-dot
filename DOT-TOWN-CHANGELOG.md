@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 16 December 2026
 
+- **19:27 CET · Refinement R#271 · North Meadow Glaziers’ Workshop.** Lowered the oak order notice to eye level without changing its text. Removed the upper copy, tested the new notice with a normal click, and saved. [Photo and report](https://discord.com/channels/1153246914788200460/1578366043691163720/1582827256865230978).
+
 - **19:06 CET · Build B#215 · East Reach Water Carriers’ Yard.** Opened an open-sided slate shelter and a loading court reached by a two-wide path from the existing well. Added shelves, lantern and crates without blocking the center; walked through the court and saved. [Build update and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1582821984176443484).
 - **18:23 CET · Refinement R#270 · North Meadow Glaziers’ Workshop.** Added a backed oak notice for window orders and a low waiting seat beside the entrance. The stored text and clear aisle were verified. [Notice photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1582811313632055418).
 
