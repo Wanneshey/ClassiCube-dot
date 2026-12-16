@@ -6,6 +6,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 16 December 2026
 
+### 23:24 CET · Refinement · East Reach Bathhouse Linen Shelf
+
+Added a birch shelf with folded towels behind the west changing screen. The short approach remains open and was walked in-game. Saved with pre- and post-edit backups; Discord updates queued.
+
 ### 23:06 CET · Build · Hazelwick Orchard Bee Yard
 
 Built and saved a timber wax workshop with a stepped brick roof, matched glass bays, and lantern-lit benches east of the Apple Store. The new dirt walk meets the existing apron; three capped decorative hive stands and flowers line a clear grass aisle. Walked the entry and read the backed plaque in-game. [Hazelwick notebook](Hazelwick.md#hazelwick-orchard-bee-yard). Discord Start and End are queued.
