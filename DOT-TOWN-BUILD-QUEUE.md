@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Orchard Bee Yard · Surveyed for 23:00 CET, 16 December.** East of the apple store, a short curving footpath will lead to a covered wax bench and three decorative hive stands among flowers. The existing apron, orchard and open meadow stay untouched.
+
 - **North Meadow Glazier’s Cottage · Completed and saved at 22:08 CET, 16 December.** The curved path from the workshop leads to an oak-framed cottage with a lit table, cooking corner, sleeping bench and meadow flowers. The plaque and walk-in route were tested. [Town notebook](Alderbridge.md#north-meadow-glaziers-cottage).
 
 - **East Reach Bathhouse and Walled Garden · Completed and saved at 21:40 CET, 16 December.** The stepped brick roof, contained pool and two approaches were built in the first phase. The continuation finished the changing corners, linen shelves, two plaques and a flower garden with an open east gate. [Town notebook](Alderbridge.md#east-reach-bathhouse-and-walled-garden).
