@@ -10,6 +10,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 Opened a timber pavilion south of the Bee Yard with a brick gable, two tasting tables, a low bench and a lantern. Verified the orchard approach, side entrance, through aisle and backed plaque, then saved the world. The meadow and bee yard were left intact. Discord report queued.
 
+### Orchard Pavilion Gable Brackets
+
+Fitted four matching spruce brackets at the post-to-beam joints. Rechecked the open walkway and backed plaque, then saved the world. Discord report queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
