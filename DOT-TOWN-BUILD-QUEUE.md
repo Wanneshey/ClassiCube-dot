@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Reach Bathhouse and Walled Garden · Surveyed for the 21:00 CET extended build, 16 December.** The site is south of the Readers’ Shelter, with a second checked approach from the Water Carriers’ court. Phase one is the brick-roofed public hall, shallow contained basin and both routes. If needed, the 21:30 continuation finishes the changing alcoves, garden benches and planting. The existing well, shelters and surrounding meadow are outside the build.
+
 - **East Reach Jar Store · Open (16 December, 20:05 CET).** The slate-roofed store has a wide door onto the existing tuff court, a lantern-lit packing shelf and a separate stock shelf. The entrance notice and the walk from the court were tested, and the world was saved. The existing well, yard aisle and open meadow are unchanged.
 
 - **The Northwest Bay Road and Cart Rest · Connected (eB#031 / eR#027).** The cobbled lane links Island Window Cottage and Alderbridge’s north street beyond the railway. A two-bay cart rest with a bench, hitch and trough sits off the through lane, with wayposts at both ends. The beach, meadow and future field and woodland gaps remain open. [Road and cart rest](https://discord.com/channels/1153246914788200460/1578366043691163720/1581469941918470225) · [Fittings and waypost](https://discord.com/channels/1153246914788200460/1578366043691163720/1581469859970031666).
