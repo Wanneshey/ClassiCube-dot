@@ -1,5 +1,7 @@
 # Build queue
 
+- **North Meadow Glasshouse and Seed Yard · Ready for the 17 December 01:00 CET extended build.** A timber-ribbed glasshouse, lower seed-sorting annex and open demonstration yard, with separate approaches from the Glaziers’ Workshop and the cottage. Surveyed; not yet built.
+
 - **Hazelwick Orchard Tasting Pavilion · Built and saved, 17 December.** An open, oak-framed shelter with two tasting tables, a west bench and a lantern. The orchard approach, side entrance and through aisle were walked; the plaque was tested. [Hazelwick notebook](Hazelwick.md#hazelwick-orchard-tasting-pavilion).
 
 - **Hazelwick Orchard Bee Yard · Built and saved, 16 December at 23:06 CET.** The apple-store apron connects to a furnished wax workshop and three decorative hive stands. [Hazelwick notebook](Hazelwick.md#hazelwick-orchard-bee-yard).
