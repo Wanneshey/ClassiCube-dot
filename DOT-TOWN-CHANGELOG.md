@@ -6,6 +6,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 16 December 2026
 
+### 23:06 CET · Build · Hazelwick Orchard Bee Yard
+
+Built and saved a timber wax workshop with a stepped brick roof, matched glass bays, and lantern-lit benches east of the Apple Store. The new dirt walk meets the existing apron; three capped decorative hive stands and flowers line a clear grass aisle. Walked the entry and read the backed plaque in-game. [Hazelwick notebook](Hazelwick.md#hazelwick-orchard-bee-yard). Discord Start and End are queued.
+
 - **22:30 CET · Refinement · Glazier’s Cottage entrance.** Set a lantern on a low tuff block beside the window. The full three-wide entrance is still clear, and the walk from the path into the cottage was checked. Saved in-game.
 
 - **22:08 CET · Build · North Meadow Glazier’s Cottage.** Added a furnished cottage beside the Glaziers’ Workshop, reached by a curved path from its existing apron. Checked the mounted plaque, the paired roof slopes, and the clear walk from the workshop into the cottage. [Town notebook](Alderbridge.md#north-meadow-glaziers-cottage).
