@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## East Reach Brush Yard
+
+Cross the Water Carriers’ walk from the Soap Room to a short stone apron. Under the low brick canopy, a lantern lights the binding bench and yellow and brown bristle bundles wait by the drying rails. The center bay stays open; the yard sign is mounted to the east post. Walked and saved on 17 December, current X789–797/Z646–654.
+
 ## North Meadow Harvest Sorting Shelter
 
 Turn east along the glasshouse walk, then north onto the stone apron. A stepped brick roof covers an open sorting bay with a smooth stone counter, a lantern, and stacked crates under the rear window. The central aisle is clear; the glasshouse frontage and the gardener’s flowers are unchanged. Walked both ways and saved on 17 December, current X735–745/Z119–125.
