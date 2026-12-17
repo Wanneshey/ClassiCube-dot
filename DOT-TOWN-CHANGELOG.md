@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **20:02 CET · Build · West Rise Roadwright’s Court.** Laid a level link from the gravel bend to the paving samples, staggered edge, lantern and notice. Walked both strips and the return route; the original gravel stayed intact. Saved as `west-rise-roadwright-final-1217-2000`. [Town notebook](Alderbridge.md#west-rise-roadwrights-court).
+
 - **19:46 CET · Refinement · A Light for the First Baskets.** Hung the entrance lantern beside the Bushel Yard’s notice, below a solid beam and outside the clear approach. Saved as `south-bushel-light-final-1217`.
 
 - **19:23 CET · Refinement · A Waiting Seat at the Bushel Yard.** Fitted a low pale-stone seat on the west apron. Checked the full approach and walked past it into the yard. Saved as `south-bushel-seat-final-1217`.
