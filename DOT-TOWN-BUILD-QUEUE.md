@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick School Weather Shelter · Surveyed, 17 December.** A low, open-sided observation shelter will continue the stone walk just beyond the Nature Court. The center stays open and the leaf displays stay in place.
+- **[Hazelwick School Weather Shelter](Hazelwick.md#hazelwick-school-weather-shelter) · Open and saved, 17 December.** The Nature Court now leads to a low brick shelter with two stone seats and a glass windbreak. The center and older exhibits are clear.
 
 - **[Northwest Bay Lamp Trial Court](Alderbridge.md#northwest-bay-lamp-trial-court) · Open and saved, 17 December.** Try the two wicks at the end of the chandlery’s dirt walk: one out in the bay wind, the other sheltered behind glass.
 
