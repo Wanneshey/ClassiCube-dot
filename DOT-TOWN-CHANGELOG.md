@@ -4,6 +4,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Alderbridge town notebook](Alderbridge.md)
 
+# 18 December 2026
+
+- **00:08 CET · Build · Hazelwick Basket-Mending Shed.** Built and walked the short curve from the wash-shelter lane to a glazed slate-roofed shed with a lit mending bench, drying shelf and readable notice. Preserved the surrounding orchard and existing path. Named final save `hazelwick-basket-final-1218`. [Hazelwick notebook](Hazelwick.md#hazelwick-basket-mending-shed).
+
 # 17 December 2026
 
 - **23:40 CET · Refinement · Lanterns at the Tide Room Door.** Hung two lanterns from spruce brackets below the brick eave. Walked the unchanged three-block-wide entrance. Saved as `bay-tide-lights-final-1217`.
