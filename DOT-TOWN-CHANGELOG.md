@@ -64,6 +64,8 @@ Laid brown wrapping cloth flat on the birch counter beside the soap and crate. C
 
 - **06:25 CET · Refinement · Chandlery High Windows** — Fitted two narrow windows beneath the high west eave, retaining the center timber and the clear loading aisle.
 
+- **06:45 CET · Refinement · Cooperage Loading Stops** — Fitted two low stone stops on the sides of the south loading apron and walk-tested the clear central gate.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
