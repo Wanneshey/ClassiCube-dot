@@ -32,6 +32,10 @@ Opened a compact cottage opposite the drying yard with matching brick stair cour
 
 - **02:20 CET · Refinement — Mending Cottage boot bench (Northwest Bay).** Added a low, two-block smooth-stone perch against the north wall under the eave. Confirmed grass footing and open clearance in front; the cottage entrance and road were untouched. Saved as `bay-boot-bench-final-1217-0220`. Discord report queued.
 
+### 02:46 CET · Refinement · North Meadow Seed House Storage
+
+Added a small spruce storage ledge and a seed crate against the north wall. Verified the full cross-aisle stayed clear and saved `meadow-seed-shelf-final-1217-0240`. Discord reports queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
