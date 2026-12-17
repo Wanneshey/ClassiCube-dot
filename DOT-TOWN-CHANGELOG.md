@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **23:10 CET · Build · Northwest Bay Shell and Tide Room.** Opened a four-tier brick-roofed room with a tall south window, dry sand, cobble and moss samples, a lit reading table and stone seat. Walked the paving from the lamp court approach and checked the backed plaque. Beach, railway and older buildings unchanged. Named final save `bay-tide-room-final-1217-2300`. [Town notebook](Alderbridge.md#northwest-bay-shell-and-tide-room).
+
 - **22:42 CET · Refinement · A Backrest beside the Survey Drawings.** Added a low spruce back to the existing stone bench. The nearby shelf, windows and three-wide passage remain clear. Saved as `west-survey-bench-final-1217`.
 
 - **22:26 CET · Refinement · A Shelf for the Survey Drawings.** Added a low spruce shelf beside the north window, with a plan crate and stone weight; the existing seat and hall aisle remained clear. Saved as `west-survey-archive-shelf-verified-1217`.
