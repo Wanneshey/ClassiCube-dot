@@ -28,6 +28,10 @@ Take the path east from the Sorting Shelter to a tall, brick-roofed nursery. The
 
 Turn east along the glasshouse walk, then north onto the stone apron. A stepped brick roof covers an open sorting bay with a smooth stone counter, a lantern, and stacked crates under the rear window. The central aisle is clear; the glasshouse frontage and the gardener’s flowers are unchanged. Walked both ways and saved on 17 December, current X735–745/Z119–125.
 
+## Northwest Bay Night Watch House
+
+Take the short stone bend beyond the lamp court to the oak watch house. A stone boot bench and hanging light face the birch log desk, where the lamps can be noted before the next round. The rear window looks over the meadow, and the original trial lamps and road remain in place. Both notices and the walk from the court were checked. Open and saved on 17 December 2026, current X144–152/Z356–364.
+
 ## Northwest Bay Lamp Trial Court
 
 Follow the chandlery’s dirt walk to the tuff-brick court. One wick stands in the open and one rests behind a glass windbreak, both at the same height under a low brick hood. The cobbled road is unchanged.
