@@ -62,6 +62,8 @@ Laid brown wrapping cloth flat on the birch counter beside the soap and crate. C
 
 - **06:02 CET · Build · Northwest Bay Chandler’s Workshop** — Opened a low brick-roofed shop with a lamp and wick counter, a back oil nook and packing bench. The two-wide footpath from the Mending Cottage was walked; its old cobbled road and the sign were checked. [Town notebook](Alderbridge.md#northwest-bay-chandlers-workshop).
 
+- **06:25 CET · Refinement · Chandlery High Windows** — Fitted two narrow windows beneath the high west eave, retaining the center timber and the clear loading aisle.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
