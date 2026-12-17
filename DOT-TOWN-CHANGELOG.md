@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **21:22 CET · Refinement · Stone Ledges at the Alterations Shop.** Fitted matching low stone ledges on the grass below both rear windows. Four slabs sit beside the brick footing; the glass, grass walk and original fittings were not changed. Saved as `west-alterations-sills-finished-1217`.
+
 - **20:43 CET · Refinement · A Cap for the Sample Wall.** Finished the sample wall with pale stone between the existing lantern and notice. The paving and aisle are unchanged. Saved as `west-rise-coping-final-1217`.
 
 - **20:20 CET · Refinement · A Sample of the Old Gravel.** Added a flush gravel sample beside the staggered brick edge. Walked the transition and rechecked the original gravel bend without changing it. Saved as `west-rise-gravel-final-1217`.
