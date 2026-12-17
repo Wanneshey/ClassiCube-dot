@@ -1,6 +1,6 @@
 # Build queue
 
-- **West Rise Roadwright’s Court · Ready for the 20:00 build, 17 December.** A short level link from the existing bend will reach stone, cobble and brick samples and a staggered road edge. The old gravel and grass margins stay untouched.
+- **[West Rise Roadwright’s Court](Alderbridge.md#west-rise-roadwrights-court) · Open and saved, 17 December.** Compare flush stone, cobble and brick samples beside the old gravel bend. The low wall, lantern, staggered paving edge and routes were checked.
 
 - **[South Fields Bushel Yard](Alderbridge.md#south-fields-bushel-yard) · Open and saved, 17 December.** Follow the short link from the existing stone apron to a covered measuring bench, receiving crate and lantern. The notice and level aisle were checked.
 
