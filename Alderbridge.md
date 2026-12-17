@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## South Fields Bushel Yard
+
+Follow the short stone turn beyond the last red-roof workshop in South Fields. Under its stepped brick hood, a lantern lights a smooth measuring bench across from the receiving crate. The notice on the near oak post explains where to leave dry baskets for the morning cart. The original workshop apron and both approaches are clear. Open and saved 17 December 2026, current coordinates X466–474/Z682–690.
+
 ## East Reach Reed Instrument Porch
 
 The Reed Yard’s stone path continues west to an open oak porch under a stepped brick roof. The pale cutting bench holds a reed sample; opposite it, a stone seat and lantern make a place to try a whistle. The backed porch notice and clear walk through to the grass were checked. Open and saved on 17 December 2026, floor X775–780/Z651–655.
