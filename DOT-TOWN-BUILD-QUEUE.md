@@ -1,6 +1,6 @@
 # Build queue
 
-- **East Reach Reed Instrument Porch · Surveyed, 17 December.** A low open porch beside the Reed Yard will have a reed-working bench, a seat and a short link to the existing stone walk. The meadow and palace view stay open.
+- **East Reach Reed Instrument Porch · Open and saved, 17 December.** The Reed Yard’s walk now reaches a low brick-roofed porch with a pale cutting bench, stone seat and lantern. The backed notice and walk through were checked. [Town notebook](Alderbridge.md#east-reach-reed-instrument-porch).
 
 - **Hazelwick Orchard School and Nature Court · Open and saved, 17 December.** Follow the Cooperage lane to the furnished school, then continue through the south door to the oak and spruce sample stands, seating and field note. The through route was checked. [Hazelwick notebook](Hazelwick.md#hazelwick-orchard-school-and-nature-court).
 
