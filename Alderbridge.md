@@ -1283,6 +1283,12 @@ Planned 16 December. A short footpath from the covered well will reach a low sla
 **Opened 16 December (B#215).** From the covered well’s west apron, the two-wide footpath reaches the open slate shelter and rear loading court. A lantern-lit shelf and stocked bays leave the center open; the route from the well through the court was walked and saved. [Build update and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1582821984176443484).
 
 
+## East Reach Soap Room
+
+Off the bathhouse service walk, a short stone apron leads to a brick-roofed timber room. The stone mixing bench has its own lantern, and a birch shelf on the other side holds pale soap and a wooden parcel crate. The central aisle is clear. The backed oak notice directs wrapped parcels to the bathhouse.
+
+Walked from the existing service path and into the room; checked both roof slopes, open aisle and plaque. The old through walk was not changed. Saved as `east-reach-soap-final-1217-0400` on 17 December.
+
 ## East Reach Bathhouse and Walled Garden
 
 Open and saved, 16 December 2026 at 21:40 CET. The hall stands just south of the Readers’ Shelter (X812–830/Z645–661 on the current map). A dirt path brings readers to the north entrance, and a tuff lane from the Water Carriers’ Yard serves the wide west door. Under the stepped brick roof, a smooth-stone rim surrounds a still pool. The birch shelves hold clean linen, with low seats and two screened changing corners out of the main aisle. The east doors open onto two flower beds, stone seats, and an open meadow gate. Both oak plaques work, and the paths, pool aisles and garden gate were checked on foot.
