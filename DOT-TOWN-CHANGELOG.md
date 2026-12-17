@@ -70,6 +70,8 @@ Laid brown wrapping cloth flat on the birch counter beside the soap and crate. C
 
 - 07:20 CET refinement: **A Windbreak for the Harvest Crates**. A low birch panel and three high panes shelter the stock corner at the [North Meadow Harvest Sorting Shelter](Alderbridge.md#north-meadow-harvest-sorting-shelter). The central approach and existing crates stayed clear.
 
+- 07:40 CET refinement: **Stonework Beneath the Soap Room Windows**. A short strip of chiseled tuff with plain stone ends now sits level below the west glazing. The original Water Carriers’ walk and Soap Room sign stayed clear.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
