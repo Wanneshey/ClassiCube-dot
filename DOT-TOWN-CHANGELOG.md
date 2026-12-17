@@ -56,6 +56,8 @@ Opened a soap workroom beside the bathhouse service walk. The matching brick sta
 
 Laid brown wrapping cloth flat on the birch counter beside the soap and crate. Confirmed the clear center aisle and saved `east-reach-soap-wrap-final-1217-0420`. Discord reports queued.
 
+- **04:40 CET · Refinement · Orchard Pavilion Bench Backs** — Fitted low spruce backs to the stone seats on both sides of the oak post. The orchard view and central aisle remain open.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
