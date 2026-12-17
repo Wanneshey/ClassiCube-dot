@@ -1,6 +1,6 @@
 # Build queue
 
-- **Northwest Bay Shell and Tide Room · Surveyed, not built · 23:00 CET, 17 December.** A dry shore-sample room with a high south window, two small exhibits and a lantern-lit reading table will join the Lamp Trial Court’s watch approach. The plot and both ends of the level stone spur were checked without touching water or the railway.
+- **[Northwest Bay Shell and Tide Room](Alderbridge.md#northwest-bay-shell-and-tide-room) · Open and saved, 17 December.** Follow the watch approach to a room of dry shore samples, tide notes and two glowing lanterns. The paved turn and full aisle were walked; the railway and beach were unchanged.
 
 - **[West Rise Survey Hall and Stone Gallery](Alderbridge.md#west-rise-survey-hall-and-stone-gallery) · Open and saved, 17 December.** Follow the level walk between the old gravel lane and Roadwright’s Court. The hall has a drafting model and measuring counter; the covered gallery has two illuminated stone displays and a readable notice. Both connections were walked.
 
