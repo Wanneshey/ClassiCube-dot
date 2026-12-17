@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Reach Reed Mat Hall and Drying Wing · Surveyed for the 01:00 expanded build, 18 December.** A high slate weaving hall, lower brick airing wing and two measured contacts at the Instrument Porch and delivery court. The old paving, existing props and meadow stay intact. Surveyed only; no ground changed.
+
 - **[Hazelwick Basket-Mending Shed](Hazelwick.md#hazelwick-basket-mending-shed) · Open and saved, 18 December.** The short curved path from the wash shelter now leads to a lit mending bench, drying shelf and backed notice. The center aisle, trees and seating are clear.
 
 - **[Northwest Bay Shell and Tide Room](Alderbridge.md#northwest-bay-shell-and-tide-room) · Open and saved, 17 December.** Follow the watch approach to a room of dry shore samples, tide notes and two glowing lanterns. The paved turn and full aisle were walked; the railway and beach were unchanged.
