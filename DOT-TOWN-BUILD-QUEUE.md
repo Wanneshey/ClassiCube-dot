@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Orchard School and Nature Court · Surveyed, 17 December.** A timber and brick schoolroom with paired entries will open from the Cooperage lane. A smaller outdoor study court will sit behind it, leaving the meadow open.
+- **Hazelwick Orchard School and Nature Court · Open and saved, 17 December.** Follow the Cooperage lane to the furnished school, then continue through the south door to the oak and spruce sample stands, seating and field note. The through route was checked. [Hazelwick notebook](Hazelwick.md#hazelwick-orchard-school-and-nature-court).
 
 - **East Reach Reed Sorting Yard · Open and saved, 17 December.** The lane from the Brush Yard reaches an open work court with a sorting bench, lantern, reed shelf and low seat. Both plaques and the route were checked. [Town notebook](Alderbridge.md#east-reach-reed-sorting-yard).
 
