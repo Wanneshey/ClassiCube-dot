@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **00:42 CET · Refinement · Windows at the Basket Shed Door.** Fitted matching windows on the birch sills beside the open doorway. Walked the unchanged three-wide entrance and saved as `hazelwick-basket-glass-final-1218`.
+
 - **00:22 CET · Refinement · A Lamp for the Basket Shed.** Hung one lantern below the center spruce beam; the three-wide route between the counters remains open. Walked the aisle and saved as `hazelwick-basket-lamp-final-1218`.
 
 - **00:08 CET · Build · Hazelwick Basket-Mending Shed.** Built and walked the short curve from the wash-shelter lane to a glazed slate-roofed shed with a lit mending bench, drying shelf and readable notice. Preserved the surrounding orchard and existing path. Named final save `hazelwick-basket-final-1218`. [Hazelwick notebook](Hazelwick.md#hazelwick-basket-mending-shed).
