@@ -1,6 +1,6 @@
 # Build queue
 
-- **East Reach Brush Yard · Measured plan for 17 December, 08:00 CET.** A low roof shelters the binding bench and drying rack. The open yard joins the Water Carriers’ walk across from the Soap Room, without altering the through path.
+- **East Reach Brush Yard · Open and saved, 17 December.** Follow the original Water Carriers’ walk to the new stone apron, lantern-lit bench and drying racks. The middle bay and both notices were checked. [Town notebook](Alderbridge.md#east-reach-brush-yard).
 
 - **North Meadow Harvest Sorting Shelter · Open and saved, 17 December.** Follow the glasshouse walk to the wide sorting bay, stone counter, lantern and stacked crates. The aisle and both signs were checked. [Town notebook](Alderbridge.md#north-meadow-harvest-sorting-shelter).
 
