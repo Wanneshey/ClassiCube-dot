@@ -26,6 +26,10 @@ Added a low stone seat with a spruce back facing the meadow. The grass and cotta
 
 Opened a timber-ribbed glasshouse, lower brick-roofed seed house and outdoor trial beds. The workshop and cottage approaches, both courtyard doors and both plaques were verified; the open meadow beyond the yard remains intact. Both phases saved. Discord reports queued.
 
+## Northwest Bay Mending Cottage
+
+Opened a compact cottage opposite the drying yard with matching brick stair courses, a red-cloth mending table and a small sleeping alcove. Walked the entry from the preserved cobbled lane and tested the oak-backed plaque before saving. Discord report queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
