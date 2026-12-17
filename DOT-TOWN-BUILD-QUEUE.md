@@ -1,6 +1,6 @@
 # Build queue
 
-- **North Meadow Gardener’s Cottage · Ready for 03:00 CET, 17 December.** A compact house north of the glasshouse supply path, with a centered south entry, mirrored brick stair roof and a furnished hearth and sleeping corner. The meadow footprint and ground, full headroom, and existing Dirt Path tie were measured. Leave the supply walk and glasshouse frontage untouched.
+- **North Meadow Gardener’s Cottage · Open and saved, 17 December.** A furnished cottage on the north side of the glasshouse supply walk. The stone approach, brick roof, entry plaque and clear interior were verified. [Town notebook](Alderbridge.md#north-meadow-gardeners-cottage).
 
 - **Northwest Bay Mending Cottage · Open and saved, 17 December.** The cottage has a lamp-lit mending table, furnished sleeping nook and short stone stoop to the existing lane. The sign and approach were tested. [Town notebook](Alderbridge.md#northwest-bay-mending-cottage).
 
