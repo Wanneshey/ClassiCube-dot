@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **15:20 CET refinement, A Seat at the Lamp Trial Court.** Added a low brick seat beside the two trial lamps without narrowing the walk. Both lamps and the clear aisle checked in-game. Saved as `bay-lamp-bench-final-1217-1520`.
+
 - **15:00 CET, Northwest Bay Lamp Trial Court.** Extended the chandlery’s dirt walk to a small tuff-brick court with two working lamps, a brick hood and a glass windbreak. The cobbled road is untouched. Saved as `bay-lamp-trial-final-1217-1500`.
 
 - **14:45 CET · Refinement:** Fitted matching spruce ties between the oak posts below the brick roof of the [Reed Instrument Porch](Alderbridge.md#east-reach-reed-instrument-porch). Both sides and the open walk were checked. Saved as `reed-porch-ties-final-1217-1440`.
