@@ -48,6 +48,10 @@ Planted a poppy and dandelion between two low stone slab ends beneath the east w
 
 Framed a closed-looking spruce door with oak posts and a spruce lintel. Walked through from the glasshouse path and back without altering the stoop, windows or plaque. Saved as `meadow-gardener-door-final-1217-0340`. Discord reports queued.
 
+### 04:04 CET · Build · East Reach Soap Room
+
+Opened a soap workroom beside the bathhouse service walk. The matching brick stairs, lit mixing bench, curing shelf and backed notice were checked. Walked the apron and center aisle, verified the unchanged existing path and saved `east-reach-soap-final-1217-0400`. [Town notebook](Alderbridge.md#east-reach-soap-room). Discord reports queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
