@@ -52,6 +52,10 @@ Framed a closed-looking spruce door with oak posts and a spruce lintel. Walked t
 
 Opened a soap workroom beside the bathhouse service walk. The matching brick stairs, lit mixing bench, curing shelf and backed notice were checked. Walked the apron and center aisle, verified the unchanged existing path and saved `east-reach-soap-final-1217-0400`. [Town notebook](Alderbridge.md#east-reach-soap-room). Discord reports queued.
 
+### 04:20 CET · Refinement · Soap Room Wrapping Cloth
+
+Laid brown wrapping cloth flat on the birch counter beside the soap and crate. Confirmed the clear center aisle and saved `east-reach-soap-wrap-final-1217-0420`. Discord reports queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
