@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## East Reach Reed Sorting Yard
+
+A two-wide lane around the Brush Yard reaches an open tuff court to its west. A lantern lights the smooth stone sorting bench opposite a spruce shelf of reed bundles. A low stone seat faces the shelf without narrowing the walk. The original apron remains open. Walked and saved 17 December 2026, current X782–787/Z649–654; backed sign at (783,33,649).
+
 ## East Reach Brush Yard
 
 Cross the Water Carriers’ walk from the Soap Room to a short stone apron. Under the low brick canopy, a lantern lights the binding bench and yellow and brown bristle bundles wait by the drying rails. The center bay stays open; the yard sign is mounted to the east post. Walked and saved on 17 December, current X789–797/Z646–654.
