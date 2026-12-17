@@ -1,5 +1,7 @@
 # Build queue
 
+- **West Rise Roadwright’s Court · Ready for the 20:00 build, 17 December.** A short level link from the existing bend will reach stone, cobble and brick samples and a staggered road edge. The old gravel and grass margins stay untouched.
+
 - **[South Fields Bushel Yard](Alderbridge.md#south-fields-bushel-yard) · Open and saved, 17 December.** Follow the short link from the existing stone apron to a covered measuring bench, receiving crate and lantern. The notice and level aisle were checked.
 
 - **[Northwest Bay Night Watch House](Alderbridge.md#northwest-bay-night-watch-house) · Open and saved, 17 December.** Follow the stone bend from the trial lamps to a lit log desk, boot bench and meadow window. Both notices and the walk from the court were checked.
