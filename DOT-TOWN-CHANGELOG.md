@@ -18,6 +18,10 @@ Fitted four matching spruce brackets at the post-to-beam joints. Rechecked the o
 
 Added two low moss patches on the existing stone wall beside the garden’s east gate. Walked through the gate, confirmed the plaque still works, and saved the world. Discord report queued.
 
+## Glazier’s Cottage Meadow Seat
+
+Added a low stone seat with a spruce back facing the meadow. The grass and cottage path remain unchanged. The seat and open approach were verified and saved. Discord report queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
