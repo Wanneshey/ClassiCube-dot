@@ -1,5 +1,7 @@
 # Build queue
 
+- **Northwest Bay Night Watch House · Surveyed for 18:00 CET, 17 December.** A stone spur from the Lamp Trial Court will lead to an oak watch room with a lit log desk and meadow window. The road and old lamps are reserved. No construction yet.
+
 - **[North Meadow Nursery and Cold Frame Court](Alderbridge.md#north-meadow-nursery-and-cold-frame-court) · Open and saved, 17 December.** Follow the Sorting Shelter path to the furnished nursery hall and through its rear door to two glass cold frames and a covered bench. The through walk, notices and meadow margins were checked.
 
 - **[Hazelwick School Weather Shelter](Hazelwick.md#hazelwick-school-weather-shelter) · Open and saved, 17 December.** The Nature Court now leads to a low brick shelter with two stone seats and a glass windbreak. The center and older exhibits are clear.
