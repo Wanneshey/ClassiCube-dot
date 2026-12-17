@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Basket-Mending Shed · Surveyed for midnight, 18 December.** A compact, south-facing shelter for mending and drying baskets after the wash shelter. The checked footpath bends around the existing orchard benches and trees; no ground has been changed.
+
 - **[Northwest Bay Shell and Tide Room](Alderbridge.md#northwest-bay-shell-and-tide-room) · Open and saved, 17 December.** Follow the watch approach to a room of dry shore samples, tide notes and two glowing lanterns. The paved turn and full aisle were walked; the railway and beach were unchanged.
 
 - **[West Rise Survey Hall and Stone Gallery](Alderbridge.md#west-rise-survey-hall-and-stone-gallery) · Open and saved, 17 December.** Follow the level walk between the old gravel lane and Roadwright’s Court. The hall has a drafting model and measuring counter; the covered gallery has two illuminated stone displays and a readable notice. Both connections were walked.
