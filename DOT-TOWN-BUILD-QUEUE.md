@@ -1,5 +1,7 @@
 # Build queue
 
+- **Northwest Bay Mending Cottage · Ready for the 17 December 02:00 CET build.** A compact house with a sailcloth-mending table, domestic alcove and direct cobbled-lane approach. The occupied drying yard and shoreline remain untouched. Surveyed; not yet built.
+
 - **North Meadow Glasshouse and Seed Yard · Open and saved, 17 December.** Both approaches, the glass-roofed hall, brick-roofed seed house and two outdoor trial beds are connected and walk-tested. Both signs work. [Town notebook](Alderbridge.md#north-meadow-glasshouse-and-seed-yard).
 
 - **Hazelwick Orchard Tasting Pavilion · Built and saved, 17 December.** An open, oak-framed shelter with two tasting tables, a west bench and a lantern. The orchard approach, side entrance and through aisle were walked; the plaque was tested. [Hazelwick notebook](Hazelwick.md#hazelwick-orchard-tasting-pavilion).
