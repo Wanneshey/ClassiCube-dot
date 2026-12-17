@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## West Rise Survey Hall and Stone Gallery
+
+Surveyed 17 December 2026; not yet open. A stone and timber hall with a steep brick roof will give the roadwrights a place to lay out drawings. The public walk will turn south out of Roadwright’s Court, pass through the hall and join the existing diagonal gravel lane. A separate roofed gallery will show the paving materials, with the original court and meadow left open. Main hall at current X302–318/Z581–595; gallery at X322–326/Z585–594.
+
 ## West Rise Roadwright’s Court
 
 At the west bend, take the short tuff walk off the original gravel. Three flush pads compare stone, cobble and brick; opposite them, staggered stones break up a brick edge. The lantern and backed notice finish the open court without blocking the middle. Both strips and the return to the gravel were walked and checked. Open and saved 17 December 2026, current coordinates X323–331/Z568–576.
