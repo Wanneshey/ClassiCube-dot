@@ -20,6 +20,10 @@ A two-wide lane around the Brush Yard reaches an open tuff court to its west. A 
 
 Cross the Water Carriers’ walk from the Soap Room to a short stone apron. Under the low brick canopy, a lantern lights the binding bench and yellow and brown bristle bundles wait by the drying rails. The center bay stays open; the yard sign is mounted to the east post. Walked and saved on 17 December, current X789–797/Z646–654.
 
+## North Meadow Nursery and Cold Frame Court
+
+Take the path east from the Sorting Shelter to a tall, brick-roofed nursery. The oak-framed hall has separate potting and receiving benches, twin windows and a three-wide aisle between both doors. The rear door leads to two oak cold frames with glazed lids and planted samples. Behind them, a low canopy shelters a stone seat, sorting shelf, hanging lanterns and a backed notice. The walk crosses the court without a step and the meadow is still open. Open and saved on 17 December: current hall X758–776/Z132–145; court X759–775/Z146–155.
+
 ## North Meadow Harvest Sorting Shelter
 
 Turn east along the glasshouse walk, then north onto the stone apron. A stepped brick roof covers an open sorting bay with a smooth stone counter, a lantern, and stacked crates under the rear window. The central aisle is clear; the glasshouse frontage and the gardener’s flowers are unchanged. Walked both ways and saved on 17 December, current X735–745/Z119–125.
