@@ -1,5 +1,7 @@
 # Build queue
 
+- **North Meadow Harvest Sorting Shelter · Measured plan for 17 December, 07:00 CET.** An open-front sorting bay with crate shelves and a short spur off the glasshouse walk. Keep the existing cottage garden and glasshouse frontage unchanged.
+
 - **Northwest Bay Chandler’s Workshop · Open and saved, 17 December.** A checked footpath from the Mending Cottage apron leads to the lit wick counter, oil nook and packing bench. The existing road is unchanged. [Town notebook](Alderbridge.md#northwest-bay-chandlers-workshop).
 
 - **Hazelwick Cooperage and Stave Court · Open and saved, 17 December.** Both orchard approaches lead to a furnished timber workshop with a clear loading aisle. The separate covered stave rack, stone walk and both notices were checked. [Hazelwick notebook](Hazelwick.md#hazelwick-cooperage-and-stave-court).
