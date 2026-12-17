@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## Northwest Bay Shell and Tide Room
+
+The watch house path forks onto a short stone walk to this birch and oak room. Under the rising brick roof, the tall south window lights a dry display of sand, cobble and moss. A lantern-lit reading table, crate and low seat sit across the clear aisle. The backed notice and walk from the lamp court approach were checked. Open and saved 17 December 2026, current X127–139/Z355–363. The beach and railway stayed untouched.
+
 ## West Rise Survey Hall and Stone Gallery
 
 Open and saved 17 December 2026. A stepped brick gable shelters a birch drafting table with a small stone-and-moss model, a stocked measuring counter and seats. From Roadwright’s Court the paved walk leads through the east doorway and out the south door to the old gravel lane. Beside the hall, the roofed Stone Gallery has two lantern-lit displays comparing stone, cobble, brick and tuff, a low seat and a readable oak notice. Both approaches, the gallery aisle and the original gravel were checked. Main hall at current X302–318/Z581–595; gallery at X322–326/Z585–594. [Build photographs](images/buildings/west-rise-survey-hall-and-stone-gallery/).
