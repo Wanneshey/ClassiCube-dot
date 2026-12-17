@@ -6,6 +6,7 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **14:03 CET · Build:** Opened the [East Reach Reed Instrument Porch](Alderbridge.md#east-reach-reed-instrument-porch) with a brick stair roof, cutting bench, stone seat and lantern. Walked through from the unchanged Reed Yard junction, checked the backed sign and saved as `reed-porch-final-1217-1400`.
 - **13:36 CET · Extended Build and continuation:** Opened the [Hazelwick Orchard School and Nature Court](Hazelwick.md#hazelwick-orchard-school-and-nature-court). The first phase furnished the hall and connected the Cooperage lane; the second finished the oak and spruce sample stands, benches, lanterns and backed field note. Both doors and the through route were checked. Saved as `hazel-school-final-1217-1300`.
 - **12:21 CET · Refinement:** A low stone seat beside the Reed Sorting Yard lantern faces the reed shelf without narrowing the aisle. Walked and saved as `reed-seat-final-1217-1220`.
 - **12:06 CET · Build:** Opened the East Reach Reed Sorting Yard and walked its new two-wide lane from the Brush Yard. Checked both signs and the unchanged original apron. Saved as `reed-yard-final-1217-1200`.
