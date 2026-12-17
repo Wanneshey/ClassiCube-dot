@@ -8,6 +8,10 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## Around town
 
+### Hazelwick Basket-Mending Shed
+
+From the Orchard Wash Shelter, follow the bend past the tree benches. The south-facing shed has a dark slate roof, glazed sides, a lantern-lit mending bench and a separate drying shelf. Its backed notice reminds orchard workers to dry the baskets before mending the handles. The door and center aisle were walked; the trees, benches and old path stayed intact. Open and saved on 18 December at X112–120/Z670–676.
+
 ### Hazelwick School Weather Shelter
 
 Continue past the leaf samples to a low brick shelter with two stone seats and a glass windbreak on one side. The lesson sign asks where the wind catches the shelter. The stone link and open center were walked and checked; the school doors and the leaf displays were left untouched.
