@@ -1,5 +1,7 @@
 # Build queue
 
+- **West Rise Survey Hall and Stone Gallery · Surveyed, not built · 21:00 CET, 17 December.** The hall and roofed sample gallery are planned between Roadwright’s Court and the old gravel lane. Both tie-ins were checked on the live map; leave the sample wall, neighboring trees and all existing gravel intact. The optional 21:30 continuation fits out the gallery and hall.
+
 - **[West Rise Roadwright’s Court](Alderbridge.md#west-rise-roadwrights-court) · Open and saved, 17 December.** Compare flush stone, cobble and brick samples beside the old gravel bend. The low wall, lantern, staggered paving edge and routes were checked.
 
 - **[South Fields Bushel Yard](Alderbridge.md#south-fields-bushel-yard) · Open and saved, 17 December.** Follow the short link from the existing stone apron to a covered measuring bench, receiving crate and lantern. The notice and level aisle were checked.
