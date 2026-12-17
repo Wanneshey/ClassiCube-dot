@@ -8,6 +8,10 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## Around town
 
+### Hazelwick School Weather Shelter
+
+Continue past the leaf samples to a low brick shelter with two stone seats and a glass windbreak on one side. The lesson sign asks where the wind catches the shelter. The stone link and open center were walked and checked; the school doors and the leaf displays were left untouched.
+
 ### Hazelwick Orchard School and Nature Court
 
 Take the new footpath off the Cooperage lane to the oak-framed school. Paired birch desks, slate samples and a teaching board line the clear hall beneath a steep brick roof. Through the south door, the Nature Court has low seating and lantern-lit oak and spruce sample stands. The backed field note asks pupils to draw a leaf or needle before bringing a fallen sample inside. Open and saved on 17 December; school X298–318/Z690–702 and court X301–315/Z703–709.
