@@ -44,6 +44,10 @@ Opened a furnished oak-and-birch cottage opposite the glasshouse, with twin bric
 
 Planted a poppy and dandelion between two low stone slab ends beneath the east windows. The neighboring grass strip, glazing and supply path stay clear. Saved as `meadow-gardener-verge-final-1217-0320`. Discord reports queued.
 
+### 03:40 CET · Refinement · Gardener’s Cottage Spruce Door
+
+Framed a closed-looking spruce door with oak posts and a spruce lintel. Walked through from the glasshouse path and back without altering the stoop, windows or plaque. Saved as `meadow-gardener-door-final-1217-0340`. Discord reports queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
