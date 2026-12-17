@@ -36,6 +36,10 @@ Opened a compact cottage opposite the drying yard with matching brick stair cour
 
 Added a small spruce storage ledge and a seed crate against the north wall. Verified the full cross-aisle stayed clear and saved `meadow-seed-shelf-final-1217-0240`. Discord reports queued.
 
+### 03:05 CET · Build · North Meadow Gardener’s Cottage
+
+Opened a furnished oak-and-birch cottage opposite the glasshouse, with twin brick stair slopes and a short stone stoop. Walked the entry, checked the backed plaque and confirmed the original supply path remained clear. Saved the final map. [Town notebook](Alderbridge.md#north-meadow-gardeners-cottage). Discord reports queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
