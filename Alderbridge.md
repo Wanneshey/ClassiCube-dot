@@ -1288,6 +1288,10 @@ Planned 16 December. A short footpath from the covered well will reach a low sla
 Open and saved, 16 December 2026 at 21:40 CET. The hall stands just south of the Readers’ Shelter (X812–830/Z645–661 on the current map). A dirt path brings readers to the north entrance, and a tuff lane from the Water Carriers’ Yard serves the wide west door. Under the stepped brick roof, a smooth-stone rim surrounds a still pool. The birch shelves hold clean linen, with low seats and two screened changing corners out of the main aisle. The east doors open onto two flower beds, stone seats, and an open meadow gate. Both oak plaques work, and the paths, pool aisles and garden gate were checked on foot.
 
 
+## Northwest Bay Mending Cottage
+
+Across the cobbled lane from the drying yard, the cottage has a lamp-lit birch table with a piece of red cloth, a shelf, and a quiet sleeping nook. Its brick roof has matching stair courses and the short tuff stoop meets the existing road without changing the cobbles. The oak-backed plaque and entrance were tested. Open and saved on 17 December 2026.
+
 ## North Meadow Glasshouse and Seed Yard
 
 Two footpaths, one from the Glaziers’ Workshop and one from the cottage, meet a timber-ribbed glasshouse with raised flower beds and a clear central aisle. Its east door opens to a brick-roofed seed house with two sorting tables, a lantern and crates. Outside, a stone walk links the doors past separate poppy and dandelion beds. The meadow begins just beyond the low seat. Both approaches and two plaques were verified; opened and saved on 17 December 2026.
