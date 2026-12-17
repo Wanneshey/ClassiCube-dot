@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **19:46 CET · Refinement · A Light for the First Baskets.** Hung the entrance lantern beside the Bushel Yard’s notice, below a solid beam and outside the clear approach. Saved as `south-bushel-light-final-1217`.
+
 - **19:23 CET · Refinement · A Waiting Seat at the Bushel Yard.** Fitted a low pale-stone seat on the west apron. Checked the full approach and walked past it into the yard. Saved as `south-bushel-seat-final-1217`.
 
 - **19:09 CET · Build · South Fields Bushel Yard.** Built the stone approach and covered receiving and measuring bays. The backed oak notice, lantern and clear aisle were checked; the original apron stays intact. Saved as `south-bushel-final-1217-1900`. [Town notebook](Alderbridge.md#south-fields-bushel-yard).
