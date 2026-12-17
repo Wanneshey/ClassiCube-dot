@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **15:00 CET, Northwest Bay Lamp Trial Court.** Extended the chandlery’s dirt walk to a small tuff-brick court with two working lamps, a brick hood and a glass windbreak. The cobbled road is untouched. Saved as `bay-lamp-trial-final-1217-1500`.
+
 - **14:45 CET · Refinement:** Fitted matching spruce ties between the oak posts below the brick roof of the [Reed Instrument Porch](Alderbridge.md#east-reach-reed-instrument-porch). Both sides and the open walk were checked. Saved as `reed-porch-ties-final-1217-1440`.
 - **14:26 CET · Refinement:** Added a low stone-capped field-guide shelf beside the teaching board at [Hazelwick Orchard School](Hazelwick.md#hazelwick-orchard-school-and-nature-court). The main aisle and both doors are unchanged. Checked the shelf and saved as `hazel-school-guides-final-1217-1420`.
 - **14:03 CET · Build:** Opened the [East Reach Reed Instrument Porch](Alderbridge.md#east-reach-reed-instrument-porch) with a brick stair roof, cutting bench, stone seat and lantern. Walked through from the unchanged Reed Yard junction, checked the backed sign and saved as `reed-porch-final-1217-1400`.
