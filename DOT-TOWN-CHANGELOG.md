@@ -68,6 +68,8 @@ Laid brown wrapping cloth flat on the birch counter beside the soap and crate. C
 
 - 07:00 CET build: **North Meadow Harvest Sorting Shelter** opened and saved. Six oak posts carry a stepped brick canopy above a stone sorting counter, lantern and crate bay. A short spur connects to the glasshouse walk. Walked the open central aisle both ways, checked both signs, and kept the glasshouse front and cottage garden intact. [Town notebook](Alderbridge.md#north-meadow-harvest-sorting-shelter).
 
+- 07:20 CET refinement: **A Windbreak for the Harvest Crates**. A low birch panel and three high panes shelter the stock corner at the [North Meadow Harvest Sorting Shelter](Alderbridge.md#north-meadow-harvest-sorting-shelter). The central approach and existing crates stayed clear.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
