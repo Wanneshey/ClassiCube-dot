@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **19:09 CET · Build · South Fields Bushel Yard.** Built the stone approach and covered receiving and measuring bays. The backed oak notice, lantern and clear aisle were checked; the original apron stays intact. Saved as `south-bushel-final-1217-1900`. [Town notebook](Alderbridge.md#south-fields-bushel-yard).
+
 - **18:41 CET · Refinement · A Notice by the Watch House Bench.** Mounted and click-tested the oak notice under the east window. The existing bench and clear center aisle are unchanged. Saved as `bay-watch-final-1217-1840`.
 
 - **18:10 CET · Build · Northwest Bay Night Watch House.** Opened an oak watch room with a lit birch log desk, stone boot bench and wide meadow window. The short stone link was walked both ways and both signs were read back. Saved as `bay-watch-final-1217-1800`. [Town notebook](Alderbridge.md#northwest-bay-night-watch-house).
