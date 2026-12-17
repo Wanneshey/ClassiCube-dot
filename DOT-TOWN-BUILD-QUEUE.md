@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Basket-Mending Shed · Surveyed for midnight, 18 December.** A compact, south-facing shelter for mending and drying baskets after the wash shelter. The checked footpath bends around the existing orchard benches and trees; no ground has been changed.
+- **[Hazelwick Basket-Mending Shed](Hazelwick.md#hazelwick-basket-mending-shed) · Open and saved, 18 December.** The short curved path from the wash shelter now leads to a lit mending bench, drying shelf and backed notice. The center aisle, trees and seating are clear.
 
 - **[Northwest Bay Shell and Tide Room](Alderbridge.md#northwest-bay-shell-and-tide-room) · Open and saved, 17 December.** Follow the watch approach to a room of dry shore samples, tide notes and two glowing lanterns. The paved turn and full aisle were walked; the railway and beach were unchanged.
 
