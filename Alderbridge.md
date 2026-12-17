@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## Northwest Bay Chandler’s Workshop
+
+The Mending Cottage apron leads to a short dirt path and a low brick eave. Just inside, a lamp lights the spare wicks on the birch counter. Crates and a packing bench sit along the back, leaving the doorway and aisle clear. The original cobbled lane and the meadow are unchanged. Open and saved on 17 December, current X134–144/Z334–342.
+
 ## East Reach Playbill Exchange
 
 From the rehearsal lane, a short spur leads to two birch notices framed in spruce: fresh playbills on one side and returns on the other. A folded bill sits on the collecting ledge opposite a lantern. The two through paths remain open, and the Listening Garden is just down the lane. Saved on 12 December (B#149), current X727–731/Z593–596. [Approach and notices](https://discord.com/channels/1153246914788200460/1578366043691163720/1581356879278374945). A shallow, double-pitched dark oak cap now shelters both notices. [Weather-cap photo (R#183)](https://discord.com/channels/1153246914788200460/1578366043691163720/1581361641046675490).
