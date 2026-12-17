@@ -8,6 +8,10 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## Around town
 
+### Hazelwick Orchard School and Nature Court
+
+Take the new footpath off the Cooperage lane to the oak-framed school. Paired birch desks, slate samples and a teaching board line the clear hall beneath a steep brick roof. Through the south door, the Nature Court has low seating and lantern-lit oak and spruce sample stands. The backed field note asks pupils to draw a leaf or needle before bringing a fallen sample inside. Open and saved on 17 December; school X298–318/Z690–702 and court X301–315/Z703–709.
+
 ### Hazelwick Cooperage and Stave Court
 
 Take the stone court from the Orchard Tasting Pavilion or come around the Bee Yard. The oak-framed workshop has a steep brick roof, wide gates and a clear loading aisle between the planing and hoop benches. Outside, a lantern lights the pale staves stacked under the low spruce rack. Both approaches and notices are open and checked. Built and saved on 17 December, workshop X327–343/Z675–689, stave rack X348–351/Z677–689.
