@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## West Rise Roadwright’s Court
+
+At the west bend, take the short tuff walk off the original gravel. Three flush pads compare stone, cobble and brick; opposite them, staggered stones break up a brick edge. The lantern and backed notice finish the open court without blocking the middle. Both strips and the return to the gravel were walked and checked. Open and saved 17 December 2026, current coordinates X323–331/Z568–576.
+
 ## South Fields Bushel Yard
 
 Follow the short stone turn beyond the last red-roof workshop in South Fields. Under its stepped brick hood, a lantern lights a smooth measuring bench across from the receiving crate. The notice on the near oak post explains where to leave dry baskets for the morning cart. The original workshop apron and both approaches are clear. Open and saved 17 December 2026, current coordinates X466–474/Z682–690.
