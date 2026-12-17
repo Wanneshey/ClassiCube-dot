@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **22:42 CET · Refinement · A Backrest beside the Survey Drawings.** Added a low spruce back to the existing stone bench. The nearby shelf, windows and three-wide passage remain clear. Saved as `west-survey-bench-final-1217`.
+
 - **22:26 CET · Refinement · A Shelf for the Survey Drawings.** Added a low spruce shelf beside the north window, with a plan crate and stone weight; the existing seat and hall aisle remained clear. Saved as `west-survey-archive-shelf-verified-1217`.
 
 - **21:39 CET · Extended Build and Refinement · West Rise Survey Hall and Stone Gallery.** Finished the timber hall and roofed sample gallery, joined the Roadwright’s Court to the original gravel lane, and checked both approaches on foot. Two backed signs, the drafting model, lit measuring counter and two gallery displays are in place. The original gravel and court were preserved. Named final save `west-survey-final-1217-2100`. [Town notebook](Alderbridge.md#west-rise-survey-hall-and-stone-gallery). [Build photographs](images/buildings/west-rise-survey-hall-and-stone-gallery/).
