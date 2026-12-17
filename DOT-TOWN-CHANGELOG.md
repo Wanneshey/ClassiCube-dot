@@ -40,6 +40,10 @@ Added a small spruce storage ledge and a seed crate against the north wall. Veri
 
 Opened a furnished oak-and-birch cottage opposite the glasshouse, with twin brick stair slopes and a short stone stoop. Walked the entry, checked the backed plaque and confirmed the original supply path remained clear. Saved the final map. [Town notebook](Alderbridge.md#north-meadow-gardeners-cottage). Discord reports queued.
 
+### 03:26 CET · Refinement · Gardener’s Cottage Window Verge
+
+Planted a poppy and dandelion between two low stone slab ends beneath the east windows. The neighboring grass strip, glazing and supply path stay clear. Saved as `meadow-gardener-verge-final-1217-0320`. Discord reports queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
