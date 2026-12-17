@@ -1,6 +1,6 @@
 # Build queue
 
-- **Northwest Bay Lamp Trial Court · Surveyed, 17 December.** A small open-air demonstration for the chandlery compares a bare lamp and one behind a windbreak. The existing dirt path will extend to the court without changing the cobbled road.
+- **[Northwest Bay Lamp Trial Court](Alderbridge.md#northwest-bay-lamp-trial-court) · Open and saved, 17 December.** Try the two wicks at the end of the chandlery’s dirt walk: one out in the bay wind, the other sheltered behind glass.
 
 - **East Reach Reed Instrument Porch · Open and saved, 17 December.** The Reed Yard’s walk now reaches a low brick-roofed porch with a pale cutting bench, stone seat and lantern. The backed notice and walk through were checked. [Town notebook](Alderbridge.md#east-reach-reed-instrument-porch).
 
