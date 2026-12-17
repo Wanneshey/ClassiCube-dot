@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Reach Brush Yard · Measured plan for 17 December, 08:00 CET.** A low roof shelters the binding bench and drying rack. The open yard joins the Water Carriers’ walk across from the Soap Room, without altering the through path.
+
 - **North Meadow Harvest Sorting Shelter · Open and saved, 17 December.** Follow the glasshouse walk to the wide sorting bay, stone counter, lantern and stacked crates. The aisle and both signs were checked. [Town notebook](Alderbridge.md#north-meadow-harvest-sorting-shelter).
 
 - **Northwest Bay Chandler’s Workshop · Open and saved, 17 December.** A checked footpath from the Mending Cottage apron leads to the lit wick counter, oil nook and packing bench. The existing road is unchanged. [Town notebook](Alderbridge.md#northwest-bay-chandlers-workshop).
