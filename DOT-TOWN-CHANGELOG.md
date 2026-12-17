@@ -22,6 +22,10 @@ Added two low moss patches on the existing stone wall beside the garden’s east
 
 Added a low stone seat with a spruce back facing the meadow. The grass and cottage path remain unchanged. The seat and open approach were verified and saved. Discord report queued.
 
+## North Meadow Glasshouse and Seed Yard
+
+Opened a timber-ribbed glasshouse, lower brick-roofed seed house and outdoor trial beds. The workshop and cottage approaches, both courtyard doors and both plaques were verified; the open meadow beyond the yard remains intact. Both phases saved. Discord reports queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
