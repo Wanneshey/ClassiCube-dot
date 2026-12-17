@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## East Reach Reed Instrument Porch
+
+The Reed Yard’s stone path continues west to an open oak porch under a stepped brick roof. The pale cutting bench holds a reed sample; opposite it, a stone seat and lantern make a place to try a whistle. The backed porch notice and clear walk through to the grass were checked. Open and saved on 17 December 2026, floor X775–780/Z651–655.
+
 ## East Reach Reed Sorting Yard
 
 A two-wide lane around the Brush Yard reaches an open tuff court to its west. A lantern lights the smooth stone sorting bench opposite a spruce shelf of reed bundles. A low stone seat faces the shelf without narrowing the walk. The original apron remains open. Walked and saved 17 December 2026, current X782–787/Z649–654; backed sign at (783,33,649).
