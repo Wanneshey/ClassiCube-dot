@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **16:20 CET refinement, A Floor Compass at Hazelwick.** Inlaid the weather shelter’s compass flush with the aisle. A red brick marks north toward the school, and the backed oak legend explains the markers. Walked the unchanged level approach. Saved as `hazel-compass-final-1217-1620`.
+
 - **16:00 CET, Hazelwick School Weather Shelter.** Built the stone link beyond the Nature Court, a low brick roof, two stone seats and a one-sided glass windbreak. Checked the practice sign and walked the open center. Saved as `hazel-weather-final-1217-1600`.
 
 - **15:40 CET refinement, A Leaf Study at Hazelwick Orchard School.** Mounted a classroom sign beside the court door linking the field guides, leaf samples and sketching table. Verified the full doorway stays clear. Saved as `hazel-id-sign-final-1217-1540`.
