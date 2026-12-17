@@ -1,6 +1,6 @@
 # Build queue
 
-- **Northwest Bay Mending Cottage · Ready for the 17 December 02:00 CET build.** A compact house with a sailcloth-mending table, domestic alcove and direct cobbled-lane approach. The occupied drying yard and shoreline remain untouched. Surveyed; not yet built.
+- **Northwest Bay Mending Cottage · Open and saved, 17 December.** The cottage has a lamp-lit mending table, furnished sleeping nook and short stone stoop to the existing lane. The sign and approach were tested. [Town notebook](Alderbridge.md#northwest-bay-mending-cottage).
 
 - **North Meadow Glasshouse and Seed Yard · Open and saved, 17 December.** Both approaches, the glass-roofed hall, brick-roofed seed house and two outdoor trial beds are connected and walk-tested. Both signs work. [Town notebook](Alderbridge.md#north-meadow-glasshouse-and-seed-yard).
 
