@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **18:10 CET · Build · Northwest Bay Night Watch House.** Opened an oak watch room with a lit birch log desk, stone boot bench and wide meadow window. The short stone link was walked both ways and both signs were read back. Saved as `bay-watch-final-1217-1800`. [Town notebook](Alderbridge.md#northwest-bay-night-watch-house).
+
 - **17:00 extended build and 17:30 continuation, North Meadow Nursery and Cold Frame Court.** Opened a glazed potting hall and connected it to the Sorting Shelter. Finished two cold frames, a lantern-lit covered bench, and the level through route. Checked both signs and the unchanged grass margins. Saved as `meadow-nursery-final-fittings-1217`. [Town notebook](Alderbridge.md#north-meadow-nursery-and-cold-frame-court).
 
 - **16:20 CET refinement, A Floor Compass at Hazelwick.** Inlaid the weather shelter’s compass flush with the aisle. A red brick marks north toward the school, and the backed oak legend explains the markers. Walked the unchanged level approach. Saved as `hazel-compass-final-1217-1620`.
