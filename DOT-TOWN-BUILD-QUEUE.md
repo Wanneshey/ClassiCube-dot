@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick School Weather Shelter · Surveyed, 17 December.** A low, open-sided observation shelter will continue the stone walk just beyond the Nature Court. The center stays open and the leaf displays stay in place.
+
 - **[Northwest Bay Lamp Trial Court](Alderbridge.md#northwest-bay-lamp-trial-court) · Open and saved, 17 December.** Try the two wicks at the end of the chandlery’s dirt walk: one out in the bay wind, the other sheltered behind glass.
 
 - **East Reach Reed Instrument Porch · Open and saved, 17 December.** The Reed Yard’s walk now reaches a low brick-roofed porch with a pale cutting bench, stone seat and lantern. The backed notice and walk through were checked. [Town notebook](Alderbridge.md#east-reach-reed-instrument-porch).
