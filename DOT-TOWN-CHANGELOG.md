@@ -60,6 +60,8 @@ Laid brown wrapping cloth flat on the birch counter beside the soap and crate. C
 
 - **05:00–05:35 CET · Extended build and continuation · Hazelwick Cooperage and Stave Court** — Opened a brick-roofed timber workshop with paired loading gates, two furnished work areas and two checked orchard approaches, then fitted the sheltered stave rack, its stone aisle and the loading stock shelves. [Hazelwick notebook](Hazelwick.md#hazelwick-cooperage-and-stave-court).
 
+- **06:02 CET · Build · Northwest Bay Chandler’s Workshop** — Opened a low brick-roofed shop with a lamp and wick counter, a back oil nook and packing bench. The two-wide footpath from the Mending Cottage was walked; its old cobbled road and the sign were checked. [Town notebook](Alderbridge.md#northwest-bay-chandlers-workshop).
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
