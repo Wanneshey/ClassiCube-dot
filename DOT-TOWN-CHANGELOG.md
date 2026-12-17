@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **16:00 CET, Hazelwick School Weather Shelter.** Built the stone link beyond the Nature Court, a low brick roof, two stone seats and a one-sided glass windbreak. Checked the practice sign and walked the open center. Saved as `hazel-weather-final-1217-1600`.
+
 - **15:40 CET refinement, A Leaf Study at Hazelwick Orchard School.** Mounted a classroom sign beside the court door linking the field guides, leaf samples and sketching table. Verified the full doorway stays clear. Saved as `hazel-id-sign-final-1217-1540`.
 
 - **15:20 CET refinement, A Seat at the Lamp Trial Court.** Added a low brick seat beside the two trial lamps without narrowing the walk. Both lamps and the clear aisle checked in-game. Saved as `bay-lamp-bench-final-1217-1520`.
