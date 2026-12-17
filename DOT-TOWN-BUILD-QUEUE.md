@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Reach Soap Room · Ready for 04:00 CET, 17 December.** A compact workroom off the bathhouse service walk, with a covered drying rack, stone mixing bench and parcel shelf. The flat site and short connection were measured. Keep the water carriers’ through route and bathhouse wall unchanged.
+
 - **North Meadow Gardener’s Cottage · Open and saved, 17 December.** A furnished cottage on the north side of the glasshouse supply walk. The stone approach, brick roof, entry plaque and clear interior were verified. [Town notebook](Alderbridge.md#north-meadow-gardeners-cottage).
 
 - **Northwest Bay Mending Cottage · Open and saved, 17 December.** The cottage has a lamp-lit mending table, furnished sleeping nook and short stone stoop to the existing lane. The sign and approach were tested. [Town notebook](Alderbridge.md#northwest-bay-mending-cottage).
