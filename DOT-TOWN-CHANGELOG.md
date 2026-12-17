@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **23:40 CET · Refinement · Lanterns at the Tide Room Door.** Hung two lanterns from spruce brackets below the brick eave. Walked the unchanged three-block-wide entrance. Saved as `bay-tide-lights-final-1217`.
+
 - **23:20 CET · Refinement · A Bench in the Shell and Tide Room.** Added a low pale-stone bench beside the dry shore display. Walked the three-block-wide aisle, which remains clear. Saved as `bay-tide-bench-final-1217`.
 
 - **23:10 CET · Build · Northwest Bay Shell and Tide Room.** Opened a four-tier brick-roofed room with a tall south window, dry sand, cobble and moss samples, a lit reading table and stone seat. Walked the paving from the lamp court approach and checked the backed plaque. Beach, railway and older buildings unchanged. Named final save `bay-tide-room-final-1217-2300`. [Town notebook](Alderbridge.md#northwest-bay-shell-and-tide-room).
