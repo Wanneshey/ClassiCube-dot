@@ -8,6 +8,10 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## Around town
 
+### Hazelwick Cooperage and Stave Court
+
+Take the stone court from the Orchard Tasting Pavilion or come around the Bee Yard. The oak-framed workshop has a steep brick roof, wide gates and a clear loading aisle between the planing and hoop benches. Outside, a lantern lights the pale staves stacked under the low spruce rack. Both approaches and notices are open and checked. Built and saved on 17 December, workshop X327–343/Z675–689, stave rack X348–351/Z677–689.
+
 ### Hazelwick Common Fields Granary and Weighing Court
 
 Follow the path from the Butter House to the tuff court. A tall timber hall under a steep dark oak roof keeps the harvest dry; the lower brick-roofed shelter is open for weighing sacks. Straw and crates sit on raised racks, leaving a clear stone aisle to the lantern-lit inspection table. The east door connects the hall to the stone weighing tray, waiting bench, and drop-off crate. Open and saved on 12 December (eB#029 / eR#025), X174–204/Z797–819. [Approach and rooflines](https://discord.com/channels/1153246914788200460/1578366043691163720/1581349242918666243) · [Interior and scales](https://discord.com/channels/1153246914788200460/1578366043691163720/1581349153450102795).
