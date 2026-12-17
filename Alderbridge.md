@@ -1292,6 +1292,12 @@ Open and saved, 16 December 2026 at 21:40 CET. The hall stands just south of the
 
 Across the cobbled lane from the drying yard, the cottage has a lamp-lit birch table with a piece of red cloth, a shelf, and a quiet sleeping nook. Its brick roof has matching stair courses and the short tuff stoop meets the existing road without changing the cobbles. The oak-backed plaque and entrance were tested. Open and saved on 17 December 2026.
 
+## North Meadow Gardener’s Cottage
+
+On the north side of the glasshouse supply path, a short stone stoop leads into a birch and oak cottage with a matched brick roof. The open doorway looks directly toward the glasshouse. Inside, a lantern lights the stone hearth corner; a red-and-white bed and spruce work ledge sit on the other side. The backed oak plaque points visitors across to the seed yard.
+
+The original Dirt Path and glasshouse frontage remain open. The walk from the path into the cottage, the plaque and the matching roof slopes were verified. Saved as `meadow-gardener-final-1217-0300` on 17 December.
+
 ## North Meadow Glasshouse and Seed Yard
 
 Two footpaths, one from the Glaziers’ Workshop and one from the cottage, meet a timber-ribbed glasshouse with raised flower beds and a clear central aisle. Its east door opens to a brick-roofed seed house with two sorting tables, a lantern and crates. Outside, a stone walk links the doors past separate poppy and dandelion beds. The meadow begins just beyond the low seat. Both approaches and two plaques were verified; opened and saved on 17 December 2026.
