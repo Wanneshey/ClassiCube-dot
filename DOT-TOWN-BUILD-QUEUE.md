@@ -1,6 +1,6 @@
 # Build queue
 
-- **Northwest Bay Chandler’s Workshop · Surveyed for 06:00 CET, 17 December.** A low-roof workshop for lamps, wicks and oil crates, reached from the existing Mending Cottage apron without extending the cobbled road. Construction has not started.
+- **Northwest Bay Chandler’s Workshop · Open and saved, 17 December.** A checked footpath from the Mending Cottage apron leads to the lit wick counter, oil nook and packing bench. The existing road is unchanged. [Town notebook](Alderbridge.md#northwest-bay-chandlers-workshop).
 
 - **Hazelwick Cooperage and Stave Court · Open and saved, 17 December.** Both orchard approaches lead to a furnished timber workshop with a clear loading aisle. The separate covered stave rack, stone walk and both notices were checked. [Hazelwick notebook](Hazelwick.md#hazelwick-cooperage-and-stave-court).
 
