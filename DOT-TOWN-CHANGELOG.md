@@ -6,6 +6,9 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **12:21 CET · Refinement:** A low stone seat beside the Reed Sorting Yard lantern faces the reed shelf without narrowing the aisle. Walked and saved as `reed-seat-final-1217-1220`.
+- **12:06 CET · Build:** Opened the East Reach Reed Sorting Yard and walked its new two-wide lane from the Brush Yard. Checked both signs and the unchanged original apron. Saved as `reed-yard-final-1217-1200`.
+
 ## Hazelwick Orchard Tasting Pavilion
 
 Opened a timber pavilion south of the Bee Yard with a brick gable, two tasting tables, a low bench and a lantern. Verified the orchard approach, side entrance, through aisle and backed plaque, then saved the world. The meadow and bee yard were left intact. Discord report queued.
