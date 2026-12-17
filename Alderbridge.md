@@ -1294,7 +1294,7 @@ Across the cobbled lane from the drying yard, the cottage has a lamp-lit birch t
 
 ## North Meadow Gardener’s Cottage
 
-On the north side of the glasshouse supply path, a short stone stoop leads into a birch and oak cottage with a matched brick roof. The open doorway looks directly toward the glasshouse. Inside, a lantern lights the stone hearth corner; a red-and-white bed and spruce work ledge sit on the other side. The backed oak plaque points visitors across to the seed yard.
+On the north side of the glasshouse supply path, a short stone stoop leads into a birch and oak cottage with a matched brick roof. The oak-framed spruce door faces the glasshouse. It looks closed, but remains walk-through. Inside, a lantern lights the stone hearth corner; a red-and-white bed and spruce work ledge sit on the other side. The backed oak plaque points visitors across to the seed yard.
 
 The original Dirt Path and glasshouse frontage remain open. The walk from the path into the cottage, the plaque and the matching roof slopes were verified. Saved as `meadow-gardener-final-1217-0300` on 17 December.
 
