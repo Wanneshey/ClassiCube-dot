@@ -1,6 +1,6 @@
 # Build queue
 
-- **South Fields Bushel Yard · Ready for the 19:00 build, 17 December.** Beyond the last farm workshop’s stone apron, a short walk will reach a covered measuring bench and receiving bays. The existing stone, trees and through lane will stay as they are.
+- **[South Fields Bushel Yard](Alderbridge.md#south-fields-bushel-yard) · Open and saved, 17 December.** Follow the short link from the existing stone apron to a covered measuring bench, receiving crate and lantern. The notice and level aisle were checked.
 
 - **[Northwest Bay Night Watch House](Alderbridge.md#northwest-bay-night-watch-house) · Open and saved, 17 December.** Follow the stone bend from the trial lamps to a lit log desk, boot bench and meadow window. Both notices and the walk from the court were checked.
 
