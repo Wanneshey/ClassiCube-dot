@@ -1,6 +1,6 @@
 # Build queue
 
-- **North Meadow Nursery and Cold Frame Court · Surveyed for 17:00 CET, 17 December.** Follow the existing sorting-shelter walk east to a timber potting hall; the 17:30 detail pass adds sheltered cold frames beyond its rear door. The glasshouse eave and open meadow are reserved. No construction yet.
+- **[North Meadow Nursery and Cold Frame Court](Alderbridge.md#north-meadow-nursery-and-cold-frame-court) · Open and saved, 17 December.** Follow the Sorting Shelter path to the furnished nursery hall and through its rear door to two glass cold frames and a covered bench. The through walk, notices and meadow margins were checked.
 
 - **[Hazelwick School Weather Shelter](Hazelwick.md#hazelwick-school-weather-shelter) · Open and saved, 17 December.** The Nature Court now leads to a low brick shelter with two stone seats and a glass windbreak. The center and older exhibits are clear.
 
