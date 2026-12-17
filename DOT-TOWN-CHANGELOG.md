@@ -30,6 +30,8 @@ Opened a timber-ribbed glasshouse, lower brick-roofed seed house and outdoor tri
 
 Opened a compact cottage opposite the drying yard with matching brick stair courses, a red-cloth mending table and a small sleeping alcove. Walked the entry from the preserved cobbled lane and tested the oak-backed plaque before saving. Discord report queued.
 
+- **02:20 CET · Refinement — Mending Cottage boot bench (Northwest Bay).** Added a low, two-block smooth-stone perch against the north wall under the eave. Confirmed grass footing and open clearance in front; the cottage entrance and road were untouched. Saved as `bay-boot-bench-final-1217-0220`. Discord report queued.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
