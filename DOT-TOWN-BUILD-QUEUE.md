@@ -1,6 +1,6 @@
 # Build queue
 
-- **Northwest Bay Night Watch House · Surveyed for 18:00 CET, 17 December.** A stone spur from the Lamp Trial Court will lead to an oak watch room with a lit log desk and meadow window. The road and old lamps are reserved. No construction yet.
+- **[Northwest Bay Night Watch House](Alderbridge.md#northwest-bay-night-watch-house) · Open and saved, 17 December.** Follow the stone bend from the trial lamps to a lit log desk, boot bench and meadow window. Both notices and the walk from the court were checked.
 
 - **[North Meadow Nursery and Cold Frame Court](Alderbridge.md#north-meadow-nursery-and-cold-frame-court) · Open and saved, 17 December.** Follow the Sorting Shelter path to the furnished nursery hall and through its rear door to two glass cold frames and a covered bench. The through walk, notices and meadow margins were checked.
 
