@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 17 December 2026
 
+- **20:43 CET · Refinement · A Cap for the Sample Wall.** Finished the sample wall with pale stone between the existing lantern and notice. The paving and aisle are unchanged. Saved as `west-rise-coping-final-1217`.
+
 - **20:20 CET · Refinement · A Sample of the Old Gravel.** Added a flush gravel sample beside the staggered brick edge. Walked the transition and rechecked the original gravel bend without changing it. Saved as `west-rise-gravel-final-1217`.
 
 - **20:02 CET · Build · West Rise Roadwright’s Court.** Laid a level link from the gravel bend to the paving samples, staggered edge, lantern and notice. Walked both strips and the return route; the original gravel stayed intact. Saved as `west-rise-roadwright-final-1217-2000`. [Town notebook](Alderbridge.md#west-rise-roadwrights-court).
