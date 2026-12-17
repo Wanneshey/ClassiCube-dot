@@ -74,6 +74,8 @@ Laid brown wrapping cloth flat on the birch counter beside the soap and crate. C
 
 - 08:00 CET build: **East Reach Brush Yard** opened and saved. Six oak posts carry a stepped brick canopy above a lantern-lit binding bench and separate drying rails. The new apron joins the unchanged Water Carriers’ walk; the middle bay and both notices were verified. [Town notebook](Alderbridge.md#east-reach-brush-yard).
 
+- 08:40 CET refinement: **A Seat at the Binding Bench**. A low stone seat sits by the lantern-lit binding counter in the [East Reach Brush Yard](Alderbridge.md#east-reach-brush-yard). The middle bay remains clear.
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
