@@ -58,6 +58,8 @@ Laid brown wrapping cloth flat on the birch counter beside the soap and crate. C
 
 - **04:40 CET · Refinement · Orchard Pavilion Bench Backs** — Fitted low spruce backs to the stone seats on both sides of the oak post. The orchard view and central aisle remain open.
 
+- **05:00–05:35 CET · Extended build and continuation · Hazelwick Cooperage and Stave Court** — Opened a brick-roofed timber workshop with paired loading gates, two furnished work areas and two checked orchard approaches, then fitted the sheltered stave rack, its stone aisle and the loading stock shelves. [Hazelwick notebook](Hazelwick.md#hazelwick-cooperage-and-stave-court).
+
 # 16 December 2026
 
 ### 23:40 CET · Refinement · Orchard Bee Yard Door Lantern
