@@ -24,6 +24,10 @@ Cross the Water Carriers’ walk from the Soap Room to a short stone apron. Unde
 
 Turn east along the glasshouse walk, then north onto the stone apron. A stepped brick roof covers an open sorting bay with a smooth stone counter, a lantern, and stacked crates under the rear window. The central aisle is clear; the glasshouse frontage and the gardener’s flowers are unchanged. Walked both ways and saved on 17 December, current X735–745/Z119–125.
 
+## Northwest Bay Lamp Trial Court
+
+Follow the chandlery’s dirt walk to the tuff-brick court. One wick stands in the open and one rests behind a glass windbreak, both at the same height under a low brick hood. The cobbled road is unchanged.
+
 ## Northwest Bay Chandler’s Workshop
 
 The Mending Cottage apron leads to a short dirt path and a low brick eave. Just inside, a lamp lights the spare wicks on the birch counter. Crates and a packing bench sit along the back, leaving the doorway and aisle clear. The original cobbled lane and the meadow are unchanged. Open and saved on 17 December, current X134–144/Z334–342.
