@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Cooperage and Stave Court · Surveyed for 05:00 CET, 17 December.** A timber and brick workshop with separate planing and hoop benches, a broad loading door and an open stave rack. The measured routes join the tasting pavilion and the Bee Yard without disturbing the orchard. Construction has not started.
+- **Hazelwick Cooperage and Stave Court · Open and saved, 17 December.** Both orchard approaches lead to a furnished timber workshop with a clear loading aisle. The separate covered stave rack, stone walk and both notices were checked. [Hazelwick notebook](Hazelwick.md#hazelwick-cooperage-and-stave-court).
 
 - **East Reach Soap Room · Open and saved, 17 December.** The bathhouse supply walk connects to a timber workroom with a lit mixing bench, curing shelf and backed notice. The approach, aisle and plaque were checked. [Town notebook](Alderbridge.md#east-reach-soap-room).
 
