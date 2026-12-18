@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Festival Hall and Players’ Court · Planned for 09:00 CET, 18 December.** An indoor stage and audience hall, with a covered way to an outdoor rehearsal court. Two approaches connect the cobbled town street and the existing public forecourt. Main hall X239–257 / Z739–757. Leave the nearby houses and meadow intact.
+- **[Hazelwick Festival Hall and Players’ Court](Hazelwick.md#hazelwick-festival-hall-and-players-court) · Open and saved, 18 December.** Follow the existing cobble street or civic forecourt to the stage and benches. The linked rehearsal court has a smaller dais, two lamps, seating and a prop shelf. Both entrances and notices verified. X239–257 / Z739–774.
 
 - **[South Fields Scale Stand](Alderbridge.md#south-fields-scale-stand) · Open and saved, 18 December.** Follow the farm lane to a roofed balance with two hanging pans, a sack bench and a notice. The pond and wheat beds stayed in place. X452–458 / Z594–598.
 
