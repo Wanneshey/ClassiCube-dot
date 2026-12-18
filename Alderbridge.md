@@ -1375,3 +1375,9 @@ Location: X450–458 / Z675–683. The west-backed notice reads: “Cart Mending
 Open and saved, 18 December 2026. A short stone walk leads west from the Shell and Tide Room apron to a wide doorway between matched windows. The spruce roof shelters a side-window weighing counter, a rack for dry salt sacks and stacked crates, with two hanging lamps over the clear aisle.
 
 Location: X112–122 / Z348–356. Walked the apron link and checked the backed notice: “Salt Packing Shop. Dry sacks go on the west rack; weigh them at the window.” Saved as `bay-salt-packing-final-1218-0400`. The existing apron, shore and railway were not altered.
+
+## Northwest Bay Pilot Hall and Chart School
+
+Open and saved, 18 December 2026. A blue-and-birch model of the shore hangs in the lantern-lit public hall, facing low dark-oak benches. A covered passage leads to the brick-roofed drafting wing, where three desks, a paper and ink counter, and a drying rack give pilots a place to work.
+
+Location: main hall X89–111 / Z320–341, wing X89–105 / Z305–318. The southern paved lane joins the Salt Packing Shop approach. The east footpath joins the village road by the cloth stalls. Three backed notices and both connections were checked. Saved as `bay-chart-school-final-1218`; the shore, rails, nearby roofs and west meadow were left untouched.
