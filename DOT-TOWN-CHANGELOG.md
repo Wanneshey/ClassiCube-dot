@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **20:20 CET · Refinement · Daylight at the Sharpening House.** Fitted two high south panes and a low dark-oak blade rest beside the wheel in the [Sharpening House](Alderbridge.md#south-fields-sharpening-house). Checked the original dirt lane and walked the clear doorway and aisle. Saved as `sharp-daylight-final-1218`; one view queued for Discord.
+
 - **20:05 CET · Build · South Fields Sharpening House.** Opened a [birch workshop](Alderbridge.md#south-fields-sharpening-house) with a static dark-stone wheel, oak hub and checking bench under a stepped brick roof. Walked the unchanged field lane and doorway, read the notice, and saved as `sharp-house-final-1218`. Three views queued for Discord.
 
 - **19:41 CET · Refinement · Oak Ties Under the Pulley Workshop Eaves.** Fitted four oak ties where the brick eaves meet the corner posts. Both gables and the open doorway were checked and saved as `pulley-eaves-final-1218`. One view queued for Discord.
