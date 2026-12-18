@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **11:41 CET — Refinement — Reed Mat Hall Drying Wing Roof.** Refined all six courses on both brick slopes, leaving the paired ridge, slate hall and reed racks unchanged. Walked the covered passage. Built and verified 11:40–11:41 CET; Discord delivery pending.
+
 - **11:24 CET — Refinement — Lanternkeeper’s Cottage Roof.** Refined all six exposed brick courses on both slopes with stair blocks. The original ridge and both porch lamps remain in place; the existing entrance was walk-tested. Built and verified 11:22–11:24 CET; Discord delivery pending.
 
 - **11:07 CET — Build — Northwest Bay Sounding Line Yard.** Built the open teaching frame, two weighted practice lines, a lit winding bench and a short spur from the school lane. The sign and full approach were checked. Built and verified 11:05–11:07 CET; Discord delivery pending.
