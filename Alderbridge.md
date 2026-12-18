@@ -1404,3 +1404,9 @@ The open training frame beside the Chart School (X118–125, Z319–325) shows t
 ## East Reach Lamplighters’ Depot and Lantern Court
 
 Follow the compass paving east to the tall brick assembly hall, or come in from the garden walk behind the lower dispatch shop. The hall has separate glass fitting tables and a clear aisle between its north and south doors. Two trial lamps hang over the court rack, and the repair counter has its own notice. Both old approaches and the garden beds stayed intact. Opened and saved 18 December, 13:12 CET. X832–856, Z615–641.
+
+## South Fields Seed Sieve Room
+
+Open and saved, 18 December 2026. A short doorstep links the old field lane to a dry seed-cleaning room beside the Scale Stand. The brick stair roof shelters a sieve bench on the west wall and shelves for clean seed opposite, with a clear aisle to the north windows.
+
+Location: X460–468 / Z585–592. Follow the three-wide path from the field lane. The supported entrance notice and walk-in approach were checked. The wheat beds and pond stayed untouched.
