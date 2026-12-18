@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Orchard Ladder Shop** | **Ready, 18 Dec 18:00 CET** | West of the Seedling Terrace at X80–88/Z685–693. A brick-roofed repair workshop with a rung bench, ladder rack and short level approach off the old terrace.
+
 - **Northwest Bay Sail Loft & Rigging Court** | **Done, 18 Dec 17:08 CET** | X85–109/Z359–378. Finished the roofed canvas loft, rigging wing, covered passage and working yard. Walked both town connections and read both notices. No continuation needed.
 
 - **[West Rise Crate-Wash Porch](Alderbridge.md#west-rise-crate-wash-porch)** | **Done, 18 Dec 16:00 CET** | Brick-roofed wash porch at X447–453/Z575–581. The trough, crate rack, notice and level stone approach are saved; the Exchange cart entrance stays clear.
