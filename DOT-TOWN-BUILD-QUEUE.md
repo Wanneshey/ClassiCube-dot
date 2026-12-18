@@ -1,6 +1,8 @@
 # Build queue
 
-- **South Fields Sharpening House** | **Ready, 18 Dec 20:00 CET** | X402–409/Z618–626 off the existing South Fields dirt lane. A sheltered stone wheel and checking bench, with a short dirt doorstep; the field lane and crop beds stay intact.
+- **East Reach Laundry Hall and Drying Court** | **Ready, 18 Dec 21:00 CET** | A roofed washing hall and low drying gallery east of the Lamplighters’ Depot. Two walking links reach the depot terrace and garden court; the surrounding meadow stays open.
+
+- **[South Fields Sharpening House](Alderbridge.md#south-fields-sharpening-house)** | **Done, 18 Dec 20:05 CET** | The stone wheel and checking bench are under the finished brick roof. The lane, aisle and plaque were checked. High panes and a blade rest were saved at 20:20.
 
 - **[Northwest Bay Pulley Workshop](Alderbridge.md#northwest-bay-pulley-workshop)** | **Done, 18 Dec 19:06 CET** | X100–108/Z383–391. Repair bench, stock rack and approach walked and saved. The later seat, notice and four oak eave ties are also saved.
 
