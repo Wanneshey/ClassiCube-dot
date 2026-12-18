@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Orchard Grafting Bench** | **Ready, 18 Dec 22:00 CET** | A small bench room for cuttings behind the Ladder Shop, with a window worktop and a rack for tied bundles. A short stone walk meets the existing orchard lane. Glasshouse and seedling terrace stay untouched.
+
 - **[East Reach Laundry Hall and Drying Court](Alderbridge.md#east-reach-laundry-hall-and-drying-court)** | **Done, 18 Dec 21:07 CET** | Roofed rinse hall and drying gallery are furnished and saved. Both plaques read; the depot and garden connections were walked. No continuation needed.
 
 - **[South Fields Sharpening House](Alderbridge.md#south-fields-sharpening-house)** | **Done, 18 Dec 20:05 CET** | The stone wheel and checking bench are under the finished brick roof. The lane, aisle and plaque were checked. High panes and a blade rest were saved at 20:20.
