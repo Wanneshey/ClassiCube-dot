@@ -1432,3 +1432,7 @@ Location: X460–468 / Z585–592. Follow the three-wide path from the field lan
 Open and saved, 18 December 2026. A short two-wide turn off the field lane leads to the covered work bench. Twine waits on the crate beside the table, a lamp hangs from the oak crossbeam, and tied bundles sit on the rack. The pairs of tuff plinths and brick slopes frame the two-wide doorway.
 
 Location: X445–450 / Z608–614. The entrance notice and walk from the old lane were checked. The neighboring eaves, crops and two grass margins were left intact.
+
+## East Reach Laundry Hall and Drying Court
+
+Opened 18 December 2026. Follow the Lamplighters’ Depot terrace into a tall birch hall with stone rinse basins, a folding counter and opposed doors. The lower drying gallery shelters the rail and benches. The southern walk goes behind the dispatch wing to the lantern garden, leaving the eastern meadow open. Hall X858–874 / Z621–633; gallery X869–877 / Z635–642. Both connections and notices were tested in-game.
