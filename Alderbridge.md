@@ -8,6 +8,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## East Reach Reed Mat Hall and Drying Wing
+
+Follow the tuff lane from the Reed Instrument Porch or the shared delivery court. The slate-roofed hall holds twin oak weaving frames, stone worktops and a separate sorting counter. A four-wide covered passage leads to the brick-roofed wing, where three pale mats hang on the drying rack and a lantern lights the folding bench and crate opposite. Both notices and approaches were checked, and the original paving and props remain undisturbed. Open and saved 18 December 2026. Current footprints: main hall X753–771/Z632–648; drying wing X753–766/Z650–659.
+
 ## Northwest Bay Shell and Tide Room
 
 The watch house path forks onto a short stone walk to this birch and oak room. Under the rising brick roof, the tall south window lights a dry display of sand, cobble and moss. A lantern-lit reading table, crate and low seat sit across the clear aisle. The backed notice and walk from the lamp court approach were checked. Open and saved 17 December 2026, current X127–139/Z355–363. The beach and railway stayed untouched.
