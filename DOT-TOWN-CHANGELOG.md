@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **06:24 CET · Refinement · Brick Stairs Over the Handcart Counter.** Fitted matching brick stair courses on both slopes and a low slab ridge. Walked the unchanged entry to the lit counter; the original roof lining and posts stayed in place. Saved as `east-handcart-roof-final-1218`.
+
 - **06:04 CET · Build · East Reach Handcart Counter.** Opened a low brick-roofed check-in bay with a lit counter, two crates and a notice for carriers. Walked the short tuff approach from the old reed workshop lane and checked the palace sightline. Saved as `east-handcart-final-1218`.
 
 - **05:22 CET · Refinement · The Chart School’s Lantern Beam.** Joined the spruce crossbeam to both walls with paired brackets. Both lanterns and the furnishings stayed in place, and the center aisle remains clear. Saved as `chart-school-beam-final-1218`.
