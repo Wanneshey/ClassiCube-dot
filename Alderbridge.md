@@ -1396,3 +1396,7 @@ Location: X778–784 / Z626–631. Follow the short tuff approach from the Reed 
 ### Alderbridge North Bend Grit Store
 
 A small brick-roofed shelter off the cobbled north road (X465–471, Z419–424). A lantern lights the shovel shelf opposite the stone-lined sand bin. The flush two-wide spur meets the road at X476, Z421–422 without narrowing it. Both approaches, the aisle and the supported notice were checked on 18 December.
+
+### Northwest Bay Sounding Line Yard
+
+The open training frame beside the Chart School (X118–125, Z319–325) shows two ways a pilot lowers a sounding weight. A short line holds one stone over its dry sand bed; the longer line lets the other reach bottom. A lit winding bench sits off the two-wide footpath from the east school lane. The sign and approach were checked on 18 December.
