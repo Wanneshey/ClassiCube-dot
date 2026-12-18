@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **07:02 CET · Build · Hazelwick Seedling Terrace.** Built two raised beds planted with red poppies and yellow dandelions, with a potting bench and backed notice beside the glasshouse. Walked both legs of the new stone path; the existing paving, windows and meadow remain intact. Saved as `hazelwick-seedling-final-1218`.
+
 - **06:41 CET · Refinement · A Dispatch Shelf for the Handcart Counter.** Fitted a backed shelf with paired brackets and a readable tag notice over the counter. The original notice, lantern and crates stayed in place and the entrance remains clear. Saved as `handcart-shelf-final-1218`.
 
 - **06:24 CET · Refinement · Brick Stairs Over the Handcart Counter.** Fitted matching brick stair courses on both slopes and a low slab ridge. Walked the unchanged entry to the lit counter; the original roof lining and posts stayed in place. Saved as `east-handcart-roof-final-1218`.
