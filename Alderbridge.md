@@ -1369,3 +1369,9 @@ Open and saved, 16 December 2026 at 22:08 CET. This home sits south of the Glazi
 Open and saved, 18 December 2026. A short tuff walk leaves the old dirt path at (462, 31, 674), just beyond the bench and trees. The open repair bay has a paired timber frame under a steep brick roof, matched side windows, and a dry rack beside a lamp-lit workbench. There is room to walk straight in from the lane; the old bench, trees and path were left in place.
 
 Location: X450–458 / Z675–683. The west-backed notice reads: “Cart Mending Shelter. Worn spokes on the bench; dry ones on the rack.” The entry and notice were checked in game. Saved as `alderbridge-cart-shelter-final-1218-0300`.
+
+## Northwest Bay Salt Packing Shop
+
+Open and saved, 18 December 2026. A short stone walk leads west from the Shell and Tide Room apron to a wide doorway between matched windows. The spruce roof shelters a side-window weighing counter, a rack for dry salt sacks and stacked crates, with two hanging lamps over the clear aisle.
+
+Location: X112–122 / Z348–356. Walked the apron link and checked the backed notice: “Salt Packing Shop. Dry sacks go on the west rack; weigh them at the window.” Saved as `bay-salt-packing-final-1218-0400`. The existing apron, shore and railway were not altered.
