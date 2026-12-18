@@ -1410,3 +1410,9 @@ Follow the compass paving east to the tall brick assembly hall, or come in from 
 Open and saved, 18 December 2026. A short doorstep links the old field lane to a dry seed-cleaning room beside the Scale Stand. The brick stair roof shelters a sieve bench on the west wall and shelves for clean seed opposite, with a clear aisle to the north windows.
 
 Location: X460–468 / Z585–592. Follow the three-wide path from the field lane. The supported entrance notice and walk-in approach were checked. The wheat beds and pond stayed untouched.
+
+## South Fields Binding Bench
+
+Open and saved, 18 December 2026. A short two-wide turn off the field lane leads to the covered work bench. Twine waits on the crate beside the table, a lamp hangs from the oak crossbeam, and tied bundles sit on the rack. The pairs of tuff plinths and brick slopes frame the two-wide doorway.
+
+Location: X445–450 / Z608–614. The entrance notice and walk from the old lane were checked. The neighboring eaves, crops and two grass margins were left intact.
