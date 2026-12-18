@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Seedling Terrace · Ready for the 07:00 CET build, 18 December.** Two open seedling beds and a potting bench beside the glasshouse, joined to the original tuff lane by a short walk. Keep the workshop and glasshouse walls, terrace seating and open meadow unchanged. Measured plot X94–100 / Z688–693.
+- **Hazelwick Seedling Terrace · Open and saved, 18 December.** Follow the existing tuff lane to two raised flower beds, a potting bench and a small notice beside the glasshouse. The meadow and surrounding buildings remain clear. X94–100 / Z688–693.
 
 - **East Reach Handcart Counter · Open and saved, 18 December.** Follow the existing reed workshop lane to the brick awning, lit check-in desk and pair of crates. The notice gives directions for full and empty carts. The palace view stays open beside the counter. X778–784 / Z626–631.
 
