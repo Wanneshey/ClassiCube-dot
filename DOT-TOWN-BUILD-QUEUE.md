@@ -1,6 +1,8 @@
 # Build queue
 
-- **Hazelwick Orchard Ladder Shop** | **Ready, 18 Dec 18:00 CET** | West of the Seedling Terrace at X80–88/Z685–693. A brick-roofed repair workshop with a rung bench, ladder rack and short level approach off the old terrace.
+- **Northwest Bay Pulley Workshop** | **Ready, 18 Dec 19:00 CET** | X100–108/Z383–391, just south of the rigging court. A connected timber shop with a separate repair bench and finished-pulley rack; the older court and meadow stay open.
+
+- **[Hazelwick Orchard Ladder Shop](Hazelwick.md#hazelwick-orchard-ladder-shop)** | **Done, 18 Dec** | West of Seedling Terrace at X80–88/Z685–693. The shop, backed notice, widened stone doorstep and lantern are saved; the approach and aisle were walked.
 
 - **Northwest Bay Sail Loft & Rigging Court** | **Done, 18 Dec 17:08 CET** | X85–109/Z359–378. Finished the roofed canvas loft, rigging wing, covered passage and working yard. Walked both town connections and read both notices. No continuation needed.
 
