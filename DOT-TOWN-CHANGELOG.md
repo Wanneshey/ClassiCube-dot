@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **06:04 CET · Build · East Reach Handcart Counter.** Opened a low brick-roofed check-in bay with a lit counter, two crates and a notice for carriers. Walked the short tuff approach from the old reed workshop lane and checked the palace sightline. Saved as `east-handcart-final-1218`.
+
 - **05:22 CET · Refinement · The Chart School’s Lantern Beam.** Joined the spruce crossbeam to both walls with paired brackets. Both lanterns and the furnishings stayed in place, and the center aisle remains clear. Saved as `chart-school-beam-final-1218`.
 
 - **05:08 CET · Expanded build · Northwest Bay Pilot Hall and Chart School.** Built a slate public hall with a blue-and-birch shore chart and a brick drafting wing with three desks, a paper counter and a drying rack. Verified the covered passage, three notices and the routes to the salt shop and village road. The beach, neighboring buildings and rail were untouched. Saved as `bay-chart-school-final-1218`.
