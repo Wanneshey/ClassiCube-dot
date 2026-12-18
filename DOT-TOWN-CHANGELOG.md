@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **04:07 CET · Build · Northwest Bay Salt Packing Shop.** Built a birch and spruce shop with an open entry, weighing counter, dry sacks, crates and two hanging lanterns. Walked the 18-block link from the existing Tide Room apron and checked the backed notice. Saved as `bay-salt-packing-final-1218-0400`. [Alderbridge notebook](Alderbridge.md#northwest-bay-salt-packing-shop).
+
 - **03:47 CET · Refinement · A Window Bench for the Cart Shelter.** Added a low workbench under the south window, with a wooden work pad and slim iron guide. The glass, old rack and walking aisle remain unchanged. Saved as `alderbridge-cart-bench-final-1218`.
 
 - **03:27 CET · Refinement · Brick Stairs for the Cart Shelter.** Reworked the full roof with matching inward-facing brick stairs, from both eaves to the centered ridge. Checked the symmetrical gable from outside and walked the unchanged bay under the original lanterns. Saved as `alderbridge-cart-roof-final-1218`.
