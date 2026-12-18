@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Reach Lamplighters’ Depot and Lantern Court** | **Ready, 18 Dec 13:00 CET extended build** | Main hall and low repair wing on X832–856, Z615–641. Two measured connections: the compass court and garden entrance. Finish the lantern-testing racks, benches and full walk-through at 13:30 only if still unfinished.
+
 - **Northwest Bay Sounding Line Yard** | **Done, 18 Dec 11:07 CET** | Open training frame X118–125, Z319–325. Two weighted practice lines and a winding bench, with a short two-wide spur to the existing school lane at Z330. Keep grass margins and neighboring buildings untouched.
 
 - **Alderbridge North Bend Grit Store** | **Done, 18 Dec 10:03 CET** | West verge X465–471, Z419–424. Two-wide flush spur touches the existing cobble at X476, Z421–422; preserve road and meadow. Low brick gable, grit bin and separate shovel shelf.
