@@ -15,7 +15,7 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 ## West Rise Crate-Wash Porch
 
-Take the short tuff doorstep off the cobbled street beside the Exchange cart portico. Under the stepped brick gable, two lanterns light a dry stone trough and a dark oak crate rack on opposite sides of the clear aisle. The backed porch notice and the walk from the original cobbles were checked. The Exchange’s cart approach and lawn margins are unchanged. Current map: X447–453 / Z575–581. Saved 18 December at 16:02 CET.
+Take the short tuff doorstep off the cobbled street beside the Exchange cart portico. Under the stepped brick gable, two lanterns light a stone trough filled with still water and a dark oak crate rack on opposite sides of the clear aisle. The backed porch notice and the walk from the original cobbles were checked. The Exchange’s cart approach and lawn margins are unchanged. Current map: X447–453 / Z575–581. Saved 18 December at 16:02 CET.
 
 ## East Reach Reed Mat Hall and Drying Wing
 
