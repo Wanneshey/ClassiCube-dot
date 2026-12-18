@@ -1,5 +1,10 @@
 # Hazelwick
 
+## Hazelwick Festival Hall and Players’ Court
+
+From the cobbled town street or the civic forecourt, two stone approaches lead to a slate-roofed hall with a raised stage, red curtains, a green tree backdrop and four banks of seats. A roofed south passage leads to the brick-roofed Players’ Court, with a second dais, benches, lanterns and a backed shelf for props. Both notices and routes were checked on foot; the old paving, homes and meadow were preserved. Main hall X239–257 / Z739–757; court X237–253 / Z760–774. Open and saved 18 December, 09:10 CET.
+
+
 Hazelwick is a market settlement southwest of [Alderbridge](Alderbridge.md) in [Dot World](README.md). The first two buildings face each other across an open square. A long stretch of meadow and a roadside copse separate the two towns; a continuous gravel road joins them.
 
 ## Getting there
