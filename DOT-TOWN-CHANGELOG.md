@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **16:27 CET · Refinement · Water in the Exchange Trough.** Added one contained still-water cell to the West Rise Crate-Wash Porch. Checked the full stone rim and dry aisle, then saved as `crate-wash-water-final-1218`. One view queued for Discord.
+
 - **16:02 CET · Build · West Rise Crate-Wash Porch.** Opened an oak-framed wash porch with a stone trough, a drying rack and two hanging lanterns. Walked the six-cell doorstep from the original cobbles, read the plaque and saved the world. The Exchange cart entrance stays clear. Two views queued for Discord.
 
 - **15:03 CET · Build · South Fields Binding Bench.** Opened an oak-framed shelter off the original field lane, with a lantern over the tying table, twine, and two finished bales in the rack. Walked the entry, read the backed notice, and saved the world. The neighboring eaves and wheat beds stayed intact. Two views queued for Discord.
