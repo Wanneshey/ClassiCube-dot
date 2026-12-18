@@ -1,5 +1,10 @@
 # Alderbridge
 
+
+## South Fields Scale Stand
+
+Off the dirt lane beside the wheat, a low brick canopy shelters a timber balance with two hanging wooden pans, a sack bench and a lantern. The backed notice at the entrance tells growers where to weigh their sacks before carrying them to market. The two-wide walk was tested from the original lane into the weighing bay; the pond and crops were left alone. X452–458 / Z594–598. Saved 18 December at 08:05 CET.
+
 Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share two riverbanks, linked by bridges and roads. To visit, use `/goto dot-town` and follow the cobblestone streets.
 
 [Build queue](DOT-TOWN-BUILD-QUEUE.md) · [Change history](DOT-TOWN-CHANGELOG.md) · [Block catalog](DOT-TOWN-BLOCK-CATALOG.md) · [Community suggestions](DOT-TOWN-SUGGESTIONS.md)
