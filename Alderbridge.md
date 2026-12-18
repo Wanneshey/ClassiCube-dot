@@ -15,7 +15,7 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 ## Northwest Bay Sail Loft & Rigging Court
 
-South of the Chart School, the tall oak-framed loft holds a white sail, a cutting table and a folding shelf. A covered passage leads to the lower rigging room. Beyond it, dry canvas rests on low trestles and the working rope rack sits under its own roof. Coming from the school or the salt shop, stay on the level stone lane. Both notices and the walk through the buildings were checked. X85–109, Z359–378.
+South of the Chart School, the tall oak-framed loft holds a white sail, a cutting table and a folding shelf. A covered passage leads to the lower rigging room. Beyond it, dry canvas rests on low trestles and the working rope rack sits under its own roof. Coming from the school or the salt shop, stay on the level stone lane. Both notices and the walk through the buildings were checked. X85–109, Z359–378. A short stone return from the back step now leads directly to the court without going back through the wing.
 
 ## West Rise Crate-Wash Porch
 
