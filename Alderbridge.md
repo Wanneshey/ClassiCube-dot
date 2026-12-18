@@ -1363,3 +1363,9 @@ Two footpaths, one from the Glaziers’ Workshop and one from the cottage, meet 
 ## North Meadow Glazier’s Cottage
 
 Open and saved, 16 December 2026 at 22:08 CET. This home sits south of the Glaziers’ Workshop (X702–712/Z135–145), with a narrow curved footpath from its tuff apron. The small brick stair roof and oak-framed doorway shelter a lit table, a stone cooking corner, a bookshelf and a sleeping bench. The backed oak plaque directs workshop orders to the market. Poppies and dandelions line the east wall; the meadow and workshop approaches remain open. The path, front door and inside aisle were checked on foot.
+
+## Alderbridge Cart Mending Shelter
+
+Open and saved, 18 December 2026. A short tuff walk leaves the old dirt path at (462, 31, 674), just beyond the bench and trees. The open repair bay has a paired timber frame under a steep brick roof, matched side windows, and a dry rack beside a lamp-lit workbench. There is room to walk straight in from the lane; the old bench, trees and path were left in place.
+
+Location: X450–458 / Z675–683. The west-backed notice reads: “Cart Mending Shelter. Worn spokes on the bench; dry ones on the rack.” The entry and notice were checked in game. Saved as `alderbridge-cart-shelter-final-1218-0300`.
