@@ -1,5 +1,7 @@
 # Build queue
 
+- **South Fields Binding Bench** | **Ready, 18 Dec 15:00 CET** | Open-sided brick-roofed binding bench at X445–450, Z608–614, with a worktable, dry bundle rack and short two-wide link to the field lane. Leave both side clearances and all existing crops in place.
+
 - **[South Fields Seed Sieve Room](Alderbridge.md#south-fields-seed-sieve-room)** | **Done, 18 Dec 14:00 CET** | Open off the field lane at X460–468, Z585–592. The plaque reads, the path is walkable, and the sieve bench and seed shelves are under cover.
 
 - **East Reach Lamplighters’ Depot and Lantern Court** | **Done, 18 Dec 13:12 CET** | Open hall, low dispatch wing, lantern-testing rack and two readable notices. The compass and garden connections were walked and the map saved. No continuation needed.
