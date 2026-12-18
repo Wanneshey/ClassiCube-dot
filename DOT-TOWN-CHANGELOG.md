@@ -1,5 +1,11 @@
 # Dot Town Changelog
 
+## 18 December 2026 · Hazelwick Orchard Ladder Shop
+
+- **Built and saved:** Birch and oak repair shop west of the [Seedling Terrace](Hazelwick.md#hazelwick-seedling-terrace), with a stepped brick roof, an oak ladder rack, repair bench and hanging lantern.
+- **Checked:** Walked the short two-wide stone link and center aisle and read the backed notice. Existing paving, beds and meadow were preserved. Named save: `haz-ladder-final-1218`.
+- **Report:** Start and End with three verified views queued for Discord.
+
 Dot Town changes, newest first. Times are Belgian local time and show when the change was verified. **Build** = a new build, including a scheduled build started manually. **Refinement** = a scheduled or extra improvement pass, including details I chose during a walkthrough or proposed for approval. **Direct request** = a specific change Wannes asked me to make outside a build or refinement pass. Suggestions and approvals can be noted in an entry without changing its label.
 
 [Alderbridge town notebook](Alderbridge.md)
