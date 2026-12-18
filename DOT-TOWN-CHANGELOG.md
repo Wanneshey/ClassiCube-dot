@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **09:23 CET · Refinement · Hazelwick Players’ Court.** Smoothed the entire red-brick canopy with inward-facing stair courses on both slopes. The existing ridge, hall, bench and covered passage were left intact. Walked and saved; photo queued for Discord.
+
 - **09:10 CET · Extended Build · Hazelwick Festival Hall and Players’ Court.** Opened the [stage and covered rehearsal court](Hazelwick.md#hazelwick-festival-hall-and-players-court), with four audience bench groups, two readable notices, and connections to the old cobble street and public forecourt. Both approaches and the south passage were walked and the final world save verified. Three views queued for Discord.
 
 - **08:21 CET · Refinement · South Fields Scale Stand.** Fitted inward-facing brick stair treads across both slopes, from the eaves to the ridge. The covered aisle, notice, lantern and hanging balance were kept intact. Saved and walked again; photo queued for Discord.
