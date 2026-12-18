@@ -1,5 +1,7 @@
 # Build queue
 
+- **South Fields Seed Sieve Room** | **Ready, 18 Dec 14:00 CET** | Brick-roofed seed-cleaning room X460–468, Z585–592, off the old field lane. Keep wheat beds and pond clear; fit a sieve bench and separate shelves for dry seed.
+
 - **East Reach Lamplighters’ Depot and Lantern Court** | **Done, 18 Dec 13:12 CET** | Open hall, low dispatch wing, lantern-testing rack and two readable notices. The compass and garden connections were walked and the map saved. No continuation needed.
 
 - **Northwest Bay Sounding Line Yard** | **Done, 18 Dec 11:07 CET** | Open training frame X118–125, Z319–325. Two weighted practice lines and a winding bench, with a short two-wide spur to the existing school lane at Z330. Keep grass margins and neighboring buildings untouched.
