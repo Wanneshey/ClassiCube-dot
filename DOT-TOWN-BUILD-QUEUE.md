@@ -1,5 +1,7 @@
 # Build queue
 
+- **West Rise Crate-Wash Porch** | **Ready, 18 Dec 16:00 CET** | Measured grass plot X447–453/Z575–581 beside the Exchange cart portico. A brick-roofed wash trough and drying rack, with a six-cell stone doorstep to the existing cobble at Z571. Keep the portico, street and lawn buffers intact.
+
 - **[South Fields Binding Bench](Alderbridge.md#south-fields-binding-bench)** | **Done, 18 Dec 15:00 CET** | Open off the field lane at X445–450, Z608–614. The lantern-lit table, twine, bundle rack, entrance plaque and two-wide path are in place.
 
 - **[South Fields Seed Sieve Room](Alderbridge.md#south-fields-seed-sieve-room)** | **Done, 18 Dec 14:00 CET** | Open off the field lane at X460–468, Z585–592. The plaque reads, the path is walkable, and the sieve bench and seed shelves are under cover.
