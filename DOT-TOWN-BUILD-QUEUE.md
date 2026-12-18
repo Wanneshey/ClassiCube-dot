@@ -1,6 +1,6 @@
 # Build queue
 
-- **Hazelwick Lanternkeeper’s Cottage · Surveyed for the 02:00 build, 18 December.** A compact brick-roofed home off the west wash-shelter terrace, with a wick-trimming bench, sleeping nook and short stone doorstep. The older sign, benches and lantern stay in place. Survey only; no ground changed.
+- **[Hazelwick Lanternkeeper’s Cottage](Hazelwick.md#hazelwick-lanternkeepers-cottage) · Open and saved, 18 December.** Follow the existing terrace to the short stone doorway. The cottage has two porch lamps, a lit wick-trimming bench and a sleeping nook; the old terrace remains intact.
 
 - **[East Reach Reed Mat Hall and Drying Wing](Alderbridge.md#east-reach-reed-mat-hall-and-drying-wing) · Open and saved, 18 December.** Twin looms, a covered link and a furnished drying wing are open from the Instrument Porch and delivery court. Both notices and clear aisles were checked.
 
