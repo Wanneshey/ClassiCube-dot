@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **10:47 CET — Refinement — Chart School Brick Roof.** Refined all eight courses on both brick slopes, leaving the ridge and Pilot Hall slate untouched. Walked the drafting wing through to the hall. Built and verified 10:45–10:47 CET; Discord delivery pending.
+
 - **10:21 CET — Refinement — Grit Store Rear Window.** Framed two meadow-facing panes in dark oak. The existing sand bin and lantern shelf stayed in place and the full aisle remains open. Built and verified 10:20–10:21 CET; Discord delivery pending.
 
 - **10:03 CET — Build — Alderbridge North Bend Grit Store.** Added a brick-roofed shelter with a sand bin, lantern-lit shovel shelf and a flush, two-wide road spur. Both approaches and the notice were verified. Built and verified 10:00–10:03 CET; Discord delivery pending.
