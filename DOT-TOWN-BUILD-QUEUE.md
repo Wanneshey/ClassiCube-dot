@@ -1,5 +1,7 @@
 # Build queue
 
+- **Alderbridge North Bend Grit Store** | **Ready, 18 Dec 10:00 CET** | West verge X465–471, Z419–424. Two-wide flush spur touches the existing cobble at X476, Z421–422; preserve road and meadow. Low brick gable, grit bin and separate shovel shelf.
+
 - **[Hazelwick Festival Hall and Players’ Court](Hazelwick.md#hazelwick-festival-hall-and-players-court) · Open and saved, 18 December.** Follow the existing cobble street or civic forecourt to the stage and benches. The linked rehearsal court has a smaller dais, two lamps, seating and a prop shelf. Both entrances and notices verified. X239–257 / Z739–774.
 
 - **[South Fields Scale Stand](Alderbridge.md#south-fields-scale-stand) · Open and saved, 18 December.** Follow the farm lane to a roofed balance with two hanging pans, a sack bench and a notice. The pond and wheat beds stayed in place. X452–458 / Z594–598.
