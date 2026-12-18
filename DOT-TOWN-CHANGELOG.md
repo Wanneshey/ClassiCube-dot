@@ -6,6 +6,7 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- 12:06 CET, build: East Reach Shoemakers’ Bench opened off the lane with a fitting stool, repair bench, hanging lamp, and a stepped brick roof. The sign and two-wide approach were checked in-game.
 - **11:41 CET — Refinement — Reed Mat Hall Drying Wing Roof.** Refined all six courses on both brick slopes, leaving the paired ridge, slate hall and reed racks unchanged. Walked the covered passage. Built and verified 11:40–11:41 CET; Discord delivery pending.
 
 - **11:24 CET — Refinement — Lanternkeeper’s Cottage Roof.** Refined all six exposed brick courses on both slopes with stair blocks. The original ridge and both porch lamps remain in place; the existing entrance was walk-tested. Built and verified 11:22–11:24 CET; Discord delivery pending.
