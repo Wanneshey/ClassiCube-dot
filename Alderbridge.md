@@ -1400,3 +1400,7 @@ A small brick-roofed shelter off the cobbled north road (X465–471, Z419–424)
 ### Northwest Bay Sounding Line Yard
 
 The open training frame beside the Chart School (X118–125, Z319–325) shows two ways a pilot lowers a sounding weight. A short line holds one stone over its dry sand bed; the longer line lets the other reach bottom. A lit winding bench sits off the two-wide footpath from the east school lane. The sign and approach were checked on 18 December.
+
+## East Reach Lamplighters’ Depot and Lantern Court
+
+Follow the compass paving east to the tall brick assembly hall, or come in from the garden walk behind the lower dispatch shop. The hall has separate glass fitting tables and a clear aisle between its north and south doors. Two trial lamps hang over the court rack, and the repair counter has its own notice. Both old approaches and the garden beds stayed intact. Opened and saved 18 December, 13:12 CET. X832–856, Z615–641.
