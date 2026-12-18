@@ -1,6 +1,6 @@
 # Build queue
 
-- **East Reach Handcart Counter · Ready for the 06:00 CET build, 18 December.** A compact brick awning, check-in ledger and crate bay beside the reed workshops. The short tuff approach joins the existing work lane, with the palace sightline left open beside it. Measured plot X778–784 / Z626–631.
+- **East Reach Handcart Counter · Open and saved, 18 December.** Follow the existing reed workshop lane to the brick awning, lit check-in desk and pair of crates. The notice gives directions for full and empty carts. The palace view stays open beside the counter. X778–784 / Z626–631.
 
 - **Northwest Bay Pilot Hall and Chart School · Open and saved, 18 December.** Pilots can read a shore chart in the main hall or cross the covered passage to three drafting desks, the supply counter and a drying rack. The south lane connects to the Salt Packing Shop; the east path meets the village road by the cloth stalls. X89–111 / Z305–341.
 
