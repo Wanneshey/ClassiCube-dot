@@ -1,6 +1,8 @@
 # Build queue
 
-- **Northwest Bay Pulley Workshop** | **Ready, 18 Dec 19:00 CET** | X100–108/Z383–391, just south of the rigging court. A connected timber shop with a separate repair bench and finished-pulley rack; the older court and meadow stay open.
+- **South Fields Sharpening House** | **Ready, 18 Dec 20:00 CET** | X402–409/Z618–626 off the existing South Fields dirt lane. A sheltered stone wheel and checking bench, with a short dirt doorstep; the field lane and crop beds stay intact.
+
+- **[Northwest Bay Pulley Workshop](Alderbridge.md#northwest-bay-pulley-workshop)** | **Done, 18 Dec 19:06 CET** | X100–108/Z383–391. Repair bench, stock rack and approach walked and saved. The later seat, notice and four oak eave ties are also saved.
 
 - **[Hazelwick Orchard Ladder Shop](Hazelwick.md#hazelwick-orchard-ladder-shop)** | **Done, 18 Dec** | West of Seedling Terrace at X80–88/Z685–693. The shop, backed notice, widened stone doorstep and lantern are saved; the approach and aisle were walked.
 
