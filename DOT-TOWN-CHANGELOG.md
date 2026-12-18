@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **18:28 CET · Refinement · A Lamp for the Ladder Shop.** Hung a lantern from a centered oak bracket at the [Hazelwick shop](Hazelwick.md#hazelwick-orchard-ladder-shop). The approach and three-wide doorway stay clear. Walked through and saved as `haz-ladder-lamp-final-1218`. One view queued for Discord.
+
 - **17:22 CET · Refinement · A Return Walk at the Sail Loft.** Joined the back step directly to the rigging court with a level, two-wide tuff walk. Walked the full strip, kept both existing stone contacts and the open meadow, and saved as `sail-loft-return-final-1218`. One view queued for Discord.
 - **17:08 CET · Extended Build · Northwest Bay Sail Loft & Rigging Court.** Raised the two roofed workshops, fitted a hanging white sail and working benches, and finished the open trestle court and sheltered rope rack. Both old lanes, the covered link and both notices were tested. Saved as `sail-loft-final-1218`; no continuation needed.
 - **16:27 CET · Refinement · Water in the Exchange Trough.** Added one contained still-water cell to the West Rise Crate-Wash Porch. Checked the full stone rim and dry aisle, then saved as `crate-wash-water-final-1218`. One view queued for Discord.
