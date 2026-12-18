@@ -1,6 +1,6 @@
 # Build queue
 
-- **Northwest Bay Sail Loft & Rigging Court** | **Ready, 18 Dec 17:00 CET** | South of Chart School: a tall canvas loft, lower rigging wing, and working yard, with level links from the school and salt shop. Furnish the loft and wing in the main run; finish any remaining yard work at 17:30 CET.
+- **Northwest Bay Sail Loft & Rigging Court** | **Done, 18 Dec 17:08 CET** | X85–109/Z359–378. Finished the roofed canvas loft, rigging wing, covered passage and working yard. Walked both town connections and read both notices. No continuation needed.
 
 - **[West Rise Crate-Wash Porch](Alderbridge.md#west-rise-crate-wash-porch)** | **Done, 18 Dec 16:00 CET** | Brick-roofed wash porch at X447–453/Z575–581. The trough, crate rack, notice and level stone approach are saved; the Exchange cart entrance stays clear.
 
