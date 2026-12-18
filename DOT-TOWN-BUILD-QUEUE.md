@@ -1,5 +1,7 @@
 # Build queue
 
+- **Northwest Bay Pilot Hall and Chart School · Ready for the 05:00 CET expanded build, 18 December.** A tall public chart hall and a tucked-away drafting wing share a short covered link. The south entrance leads to the salt shop lane; a second passage opens toward the village road by the cloth stalls. Measured plot X89–111 / Z305–341; preserve the beach, neighboring roofs and rail.
+
 - **[Northwest Bay Salt Packing Shop](Alderbridge.md#northwest-bay-salt-packing-shop) · Open and saved, 18 December.** Follow the existing stone apron west to the wide entry. Lanterns light the weighing counter, crates and shelf for dry sacks; the old apron and shoreline are unchanged.
 
 - **[Alderbridge Cart Mending Shelter](Alderbridge.md#alderbridge-cart-mending-shelter) · Open and saved, 18 December.** Follow the original dirt path to the short stone bend and open repair bay. The bench, dry rack and notice are in place, and the old lane bench and trees remain clear.
