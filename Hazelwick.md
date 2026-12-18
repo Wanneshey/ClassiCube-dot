@@ -117,3 +117,9 @@ Follow the short dirt path south of the Bee Yard to an oak-framed shelter with a
 - **Find it:** East of the Hazelwick Apple Store. Follow the short dirt walk from the store apron to the workshop entry at (326,32,656).
 - **What’s there:** A small oak-and-spruce wax workshop with a stepped brick roof, two glazed side bays, a lantern-lit birch bench, and a stone frame shelf. Three decorative hive stands and a loose flower verge sit beside a clear grass aisle. The existing orchard and apple-store apron remain intact.
 - **Plaque:** Orchard Bee Yard, (324,33,655), readable in-game.
+
+## Hazelwick Seedling Terrace
+
+Open and saved, 18 December 2026. A short tuff walk leads from the workshop lane to two raised flower beds, a potting bench and a small lantern beside the glasshouse. Dandelions and poppies mark the beds, and the notice explains where to leave seedlings before planting them out.
+
+Location: X94–100 / Z688–693. Both legs of the walk and the backed notice were checked in game. The meadow and adjacent buildings were left untouched. Saved as `hazelwick-seedling-final-1218`.
