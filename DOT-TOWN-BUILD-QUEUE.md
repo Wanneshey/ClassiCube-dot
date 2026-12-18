@@ -1,6 +1,6 @@
 # Build queue
 
-- **East Reach Lamplighters’ Depot and Lantern Court** | **Ready, 18 Dec 13:00 CET extended build** | Main hall and low repair wing on X832–856, Z615–641. Two measured connections: the compass court and garden entrance. Finish the lantern-testing racks, benches and full walk-through at 13:30 only if still unfinished.
+- **East Reach Lamplighters’ Depot and Lantern Court** | **Done, 18 Dec 13:12 CET** | Open hall, low dispatch wing, lantern-testing rack and two readable notices. The compass and garden connections were walked and the map saved. No continuation needed.
 
 - **Northwest Bay Sounding Line Yard** | **Done, 18 Dec 11:07 CET** | Open training frame X118–125, Z319–325. Two weighted practice lines and a winding bench, with a short two-wide spur to the existing school lane at Z330. Keep grass margins and neighboring buildings untouched.
 
