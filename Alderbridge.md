@@ -1381,3 +1381,9 @@ Location: X112–122 / Z348–356. Walked the apron link and checked the backed 
 Open and saved, 18 December 2026. A blue-and-birch model of the shore hangs in the lantern-lit public hall, facing low dark-oak benches. A covered passage leads to the brick-roofed drafting wing, where three desks, a paper and ink counter, and a drying rack give pilots a place to work.
 
 Location: main hall X89–111 / Z320–341, wing X89–105 / Z305–318. The southern paved lane joins the Salt Packing Shop approach. The east footpath joins the village road by the cloth stalls. Three backed notices and both connections were checked. Saved as `bay-chart-school-final-1218`; the shore, rails, nearby roofs and west meadow were left untouched.
+
+## East Reach Handcart Counter
+
+Open and saved, 18 December 2026. A low brick awning shelters a lit check-in counter and two crates beside the reed workshops. The notice tells carriers to leave full carts on the lane side and take the empty carts back to the reed yard. The palace view is still open to the west.
+
+Location: X778–784 / Z626–631. Follow the short tuff approach from the Reed Mat Hall delivery lane. The sign and the open entrance were checked at player height. Saved as `east-handcart-final-1218`.
