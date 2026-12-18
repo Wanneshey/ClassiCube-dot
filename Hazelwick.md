@@ -8,6 +8,10 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## Around town
 
+### Hazelwick Lanternkeeper’s Cottage
+
+At the west end of the Orchard Wash Shelter terrace, follow the six-block stone doorstep between the old lamps and benches. The oak-and-birch cottage has twin lanterns under the stepped brick eave, paired front windows, a stone wick-trimming bench, a window table and a low sleeping nook. The entrance, central aisle and backed notice were checked. Open and saved 18 December 2026, current X94–102/Z669–676. The original seats, lamp and post remain.
+
 ### Hazelwick Basket-Mending Shed
 
 From the Orchard Wash Shelter, follow the bend past the tree benches. The south-facing shed has a dark slate roof, glazed sides, a lantern-lit mending bench and a separate drying shelf. Its backed notice reminds orchard workers to dry the baskets before mending the handles. The door and center aisle were walked; the trees, benches and old path stayed intact. Open and saved on 18 December at X112–120/Z670–676.
