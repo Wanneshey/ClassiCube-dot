@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **10:03 CET — Build — Alderbridge North Bend Grit Store.** Added a brick-roofed shelter with a sand bin, lantern-lit shovel shelf and a flush, two-wide road spur. Both approaches and the notice were verified. Built and verified 10:00–10:03 CET; Discord delivery pending.
+
 - **09:23 CET · Refinement · Hazelwick Players’ Court.** Smoothed the entire red-brick canopy with inward-facing stair courses on both slopes. The existing ridge, hall, bench and covered passage were left intact. Walked and saved; photo queued for Discord.
 
 - **09:10 CET · Extended Build · Hazelwick Festival Hall and Players’ Court.** Opened the [stage and covered rehearsal court](Hazelwick.md#hazelwick-festival-hall-and-players-court), with four audience bench groups, two readable notices, and connections to the old cobble street and public forecourt. Both approaches and the south passage were walked and the final world save verified. Three views queued for Discord.
