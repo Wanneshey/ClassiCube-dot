@@ -13,6 +13,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## South Fields Sharpening House
+
+Take the old dirt lane south from the red-brick hall. A birch-and-oak room sits on a dark stone skirt, with a lantern above the static stone wheel and an oak checking bench beneath the north windows. The sign by the door tells visitors where finished tools go. The original lane and the three-wide route into the house were walk-tested; surrounding crop beds and buildings were left intact. Built and saved 18 December 2026. Current footprint X402–409/Z618–626.
+
 ## Northwest Bay Pulley Workshop
 
 Follow the short stone walk south from the Sail Loft’s rigging court. A pair of lit work bays puts the repair bench and spare stock on opposite sides of a three-wide aisle. The spruce walls have oak posts and a stepped brick roof, with windows over the benches and a rear window facing the meadow. The sign and walk from the court were checked in-game. Footprint X100–108/Z383–391; approach at X103–104/Z379–382. Built and saved 18 December 2026.
