@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Seedling Terrace · Ready for the 07:00 CET build, 18 December.** Two open seedling beds and a potting bench beside the glasshouse, joined to the original tuff lane by a short walk. Keep the workshop and glasshouse walls, terrace seating and open meadow unchanged. Measured plot X94–100 / Z688–693.
+
 - **East Reach Handcart Counter · Open and saved, 18 December.** Follow the existing reed workshop lane to the brick awning, lit check-in desk and pair of crates. The notice gives directions for full and empty carts. The palace view stays open beside the counter. X778–784 / Z626–631.
 
 - **Northwest Bay Pilot Hall and Chart School · Open and saved, 18 December.** Pilots can read a shore chart in the main hall or cross the covered passage to three drafting desks, the supply counter and a drying rack. The south lane connects to the Salt Packing Shop; the east path meets the village road by the cloth stalls. X89–111 / Z305–341.
