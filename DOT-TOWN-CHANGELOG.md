@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **19:41 CET · Refinement · Oak Ties Under the Pulley Workshop Eaves.** Fitted four oak ties where the brick eaves meet the corner posts. Both gables and the open doorway were checked and saved as `pulley-eaves-final-1218`. One view queued for Discord.
+
 - **19:22 CET · Refinement · A Seat at the Pulley Bench.** Fitted a low oak seat and backed repair notice inside the [Pulley Workshop](Alderbridge.md#northwest-bay-pulley-workshop). Click-tested the notice; the three-wide aisle was unchanged and walked from the court. Saved as `pulley-bench-final-1218`. One view queued for Discord.
 
 - **19:06 CET · Build · Northwest Bay Pulley Workshop.** Opened a [spruce workshop](Alderbridge.md#northwest-bay-pulley-workshop) off the rigging court, with repair and stock bays under stepped brick. Walked the stone approach and clear aisle, read the sign and saved as `bay-pulley-final-1218`. Three views queued for Discord.
