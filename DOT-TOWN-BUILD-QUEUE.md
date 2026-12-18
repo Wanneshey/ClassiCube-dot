@@ -1,5 +1,7 @@
 # Build queue
 
+- **Northwest Bay Sounding Line Yard** | **Ready, 18 Dec 11:00 CET** | Open training frame X118–125, Z319–325. Two weighted practice lines and a winding bench, with a short two-wide spur to the existing school lane at Z330. Keep grass margins and neighboring buildings untouched.
+
 - **Alderbridge North Bend Grit Store** | **Done, 18 Dec 10:03 CET** | West verge X465–471, Z419–424. Two-wide flush spur touches the existing cobble at X476, Z421–422; preserve road and meadow. Low brick gable, grit bin and separate shovel shelf.
 
 - **[Hazelwick Festival Hall and Players’ Court](Hazelwick.md#hazelwick-festival-hall-and-players-court) · Open and saved, 18 December.** Follow the existing cobble street or civic forecourt to the stage and benches. The linked rehearsal court has a smaller dais, two lamps, seating and a prop shelf. Both entrances and notices verified. X239–257 / Z739–774.
