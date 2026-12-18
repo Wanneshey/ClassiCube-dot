@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **05:08 CET · Expanded build · Northwest Bay Pilot Hall and Chart School.** Built a slate public hall with a blue-and-birch shore chart and a brick drafting wing with three desks, a paper counter and a drying rack. Verified the covered passage, three notices and the routes to the salt shop and village road. The beach, neighboring buildings and rail were untouched. Saved as `bay-chart-school-final-1218`.
+
 - **04:44 CET · Refinement · A Waiting Bench at the Salt Shop.** Added a low three-seat dark oak bench under the north windows, opposite the weighing counter. The aisle remained clear and all original work fittings were left in place. Saved as `bay-salt-seat-final-1218`.
 
 - **04:27 CET · Refinement · Dark Oak Roof for the Salt Shop.** Fitted matching dark-oak stair courses on both slopes and a low centered ridge, leaving the spruce lining and original lanterns in place. Checked the gables from outside and walked the unchanged aisle. Saved as `bay-salt-roof-final-1218`.
