@@ -1,6 +1,6 @@
 # Build queue
 
-- **South Fields Scale Stand · Planned for 08:00 CET, 18 December.** An open-front weighing shelter at the edge of the meadow, with a balance, a sack bench and one footpath to the existing lane. Keep the crops, pond and old lane untouched. X452–458 / Z594–598.
+- **[South Fields Scale Stand](Alderbridge.md#south-fields-scale-stand) · Open and saved, 18 December.** Follow the farm lane to a roofed balance with two hanging pans, a sack bench and a notice. The pond and wheat beds stayed in place. X452–458 / Z594–598.
 
 - **Hazelwick Seedling Terrace · Open and saved, 18 December.** Follow the existing tuff lane to two raised flower beds, a potting bench and a small notice beside the glasshouse. The meadow and surrounding buildings remain clear. X94–100 / Z688–693.
 
