@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **02:02 CET · Build · Hazelwick Lanternkeeper’s Cottage.** Built a brick-roofed cottage with paired porch lanterns, a lit wick-trimming bench, window table and sleeping nook. Walked the six-block tuff doorstep and checked the clear aisle and backed notice. Named final save `hazelwick-lantern-home-final-1218`. [Hazelwick notebook](Hazelwick.md#hazelwick-lanternkeepers-cottage).
+
 - **01:38 CET · Expanded build and continuation · East Reach Reed Mat Hall and Drying Wing.** Built the slate weaving hall, lower brick airing wing and covered link. Added twin looms, a drying rack, a lantern-lit folding station and two notices. Walked both tuff approaches and the wing link; old paving and props remain intact. Named final save `east-reed-mat-final-1218`. [Alderbridge notebook](Alderbridge.md#east-reach-reed-mat-hall-and-drying-wing).
 
 - **00:42 CET · Refinement · Windows at the Basket Shed Door.** Fitted matching windows on the birch sills beside the open doorway. Walked the unchanged three-wide entrance and saved as `hazelwick-basket-glass-final-1218`.
