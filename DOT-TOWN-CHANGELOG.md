@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **13:12 CET · Extended Build · East Reach Lamplighters’ Depot and Lantern Court.** Opened the tall assembly hall, lower dispatch workshop and outside testing rack. Walked both routes from the compass paving and garden entrance, read both notices and saved the world. Three views queued for Discord.
+
 - 12:06 CET, build: East Reach Shoemakers’ Bench opened off the lane with a fitting stool, repair bench, hanging lamp, and a stepped brick roof. The sign and two-wide approach were checked in-game.
 - **11:41 CET — Refinement — Reed Mat Hall Drying Wing Roof.** Refined all six courses on both brick slopes, leaving the paired ridge, slate hall and reed racks unchanged. Walked the covered passage. Built and verified 11:40–11:41 CET; Discord delivery pending.
 
