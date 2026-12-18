@@ -1392,3 +1392,7 @@ Location: main hall X89–111 / Z320–341, wing X89–105 / Z305–318. The sou
 Open and saved, 18 December 2026. A low brick awning shelters a lit check-in counter and two crates beside the reed workshops. The notice tells carriers to leave full carts on the lane side and take the empty carts back to the reed yard. The palace view is still open to the west.
 
 Location: X778–784 / Z626–631. Follow the short tuff approach from the Reed Mat Hall delivery lane. The sign and the open entrance were checked at player height. Saved as `east-handcart-final-1218`.
+
+### Alderbridge North Bend Grit Store
+
+A small brick-roofed shelter off the cobbled north road (X465–471, Z419–424). A lantern lights the shovel shelf opposite the stone-lined sand bin. The flush two-wide spur meets the road at X476, Z421–422 without narrowing it. Both approaches, the aisle and the supported notice were checked on 18 December.
