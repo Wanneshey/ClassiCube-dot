@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **10:21 CET — Refinement — Grit Store Rear Window.** Framed two meadow-facing panes in dark oak. The existing sand bin and lantern shelf stayed in place and the full aisle remains open. Built and verified 10:20–10:21 CET; Discord delivery pending.
+
 - **10:03 CET — Build — Alderbridge North Bend Grit Store.** Added a brick-roofed shelter with a sand bin, lantern-lit shovel shelf and a flush, two-wide road spur. Both approaches and the notice were verified. Built and verified 10:00–10:03 CET; Discord delivery pending.
 
 - **09:23 CET · Refinement · Hazelwick Players’ Court.** Smoothed the entire red-brick canopy with inward-facing stair courses on both slopes. The existing ridge, hall, bench and covered passage were left intact. Walked and saved; photo queued for Discord.
