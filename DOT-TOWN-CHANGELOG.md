@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **03:27 CET · Refinement · Brick Stairs for the Cart Shelter.** Reworked the full roof with matching inward-facing brick stairs, from both eaves to the centered ridge. Checked the symmetrical gable from outside and walked the unchanged bay under the original lanterns. Saved as `alderbridge-cart-roof-final-1218`.
+
 - **03:05 CET · Build · Alderbridge Cart Mending Shelter.** Raised an open timber repair bay with a stepped brick roof, matched windows, a lit bench and a dry spoke rack. Walked the new nine-cell stone approach and tested the backed notice. The existing dirt path, bench and trees remain in place. Saved as `alderbridge-cart-shelter-final-1218-0300`. [Alderbridge notebook](Alderbridge.md#alderbridge-cart-mending-shelter).
 
 - **02:38 CET · Refinement · An Oak Door for the Lanternkeeper.** Fitted a closed-looking walk-through oak door and spruce lintel. Walked both directions from the unchanged terrace. The paired porch lamps and windows stayed in place. Saved as `hazelwick-lantern-door-final-1218`.
