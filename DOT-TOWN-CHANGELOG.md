@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **19:22 CET · Refinement · A Seat at the Pulley Bench.** Fitted a low oak seat and backed repair notice inside the [Pulley Workshop](Alderbridge.md#northwest-bay-pulley-workshop). Click-tested the notice; the three-wide aisle was unchanged and walked from the court. Saved as `pulley-bench-final-1218`. One view queued for Discord.
+
 - **19:06 CET · Build · Northwest Bay Pulley Workshop.** Opened a [spruce workshop](Alderbridge.md#northwest-bay-pulley-workshop) off the rigging court, with repair and stock bays under stepped brick. Walked the stone approach and clear aisle, read the sign and saved as `bay-pulley-final-1218`. Three views queued for Discord.
 
 - **18:40 CET · Refinement · A Wider Step at the Ladder Shop.** Widened the flush tuff landing by three blocks to match the doorway. Walked the new edge and saved as `haz-ladder-step-final-1218`. One view queued for Discord.
