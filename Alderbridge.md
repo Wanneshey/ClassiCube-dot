@@ -13,6 +13,10 @@ Alderbridge is the first town in [Dot World](README.md). Its neighborhoods share
 
 # Around town
 
+## Northwest Bay Pulley Workshop
+
+Follow the short stone walk south from the Sail Loft’s rigging court. A pair of lit work bays puts the repair bench and spare stock on opposite sides of a three-wide aisle. The spruce walls have oak posts and a stepped brick roof, with windows over the benches and a rear window facing the meadow. The sign and walk from the court were checked in-game. Footprint X100–108/Z383–391; approach at X103–104/Z379–382. Built and saved 18 December 2026.
+
 ## Northwest Bay Sail Loft & Rigging Court
 
 South of the Chart School, the tall oak-framed loft holds a white sail, a cutting table and a folding shelf. A covered passage leads to the lower rigging room. Beyond it, dry canvas rests on low trestles and the working rope rack sits under its own roof. Coming from the school or the salt shop, stay on the level stone lane. Both notices and the walk through the buildings were checked. X85–109, Z359–378. A short stone return from the back step now leads directly to the court without going back through the wing.
