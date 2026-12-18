@@ -6,6 +6,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **08:05 CET · Build · South Fields Scale Stand.** Opened the [field shelter](Alderbridge.md#south-fields-scale-stand) with two hanging scale pans, a sack bench, a lantern and a readable notice. Walked the two-wide dirt approach from the old lane; crops and pond untouched. Named final save verified. The photo and report are queued for Discord.
+
 - **07:25 CET · Refinement · A Bench at the Seedling Terrace.** Added two low dark-oak seats on the grass alongside the poppies. Both flower beds and the original notice remain in place; the full stone walk is clear. Saved as `seedling-seat-final-1218`.
 
 - **07:02 CET · Build · Hazelwick Seedling Terrace.** Built two raised beds planted with red poppies and yellow dandelions, with a potting bench and backed notice beside the glasshouse. Walked both legs of the new stone path; the existing paving, windows and meadow remain intact. Saved as `hazelwick-seedling-final-1218`.
