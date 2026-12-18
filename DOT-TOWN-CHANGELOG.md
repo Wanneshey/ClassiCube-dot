@@ -12,6 +12,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **19:06 CET · Build · Northwest Bay Pulley Workshop.** Opened a [spruce workshop](Alderbridge.md#northwest-bay-pulley-workshop) off the rigging court, with repair and stock bays under stepped brick. Walked the stone approach and clear aisle, read the sign and saved as `bay-pulley-final-1218`. Three views queued for Discord.
+
+- **18:40 CET · Refinement · A Wider Step at the Ladder Shop.** Widened the flush tuff landing by three blocks to match the doorway. Walked the new edge and saved as `haz-ladder-step-final-1218`. One view queued for Discord.
+
 - **18:28 CET · Refinement · A Lamp for the Ladder Shop.** Hung a lantern from a centered oak bracket at the [Hazelwick shop](Hazelwick.md#hazelwick-orchard-ladder-shop). The approach and three-wide doorway stay clear. Walked through and saved as `haz-ladder-lamp-final-1218`. One view queued for Discord.
 
 - **17:22 CET · Refinement · A Return Walk at the Sail Loft.** Joined the back step directly to the rigging court with a level, two-wide tuff walk. Walked the full strip, kept both existing stone contacts and the open meadow, and saved as `sail-loft-return-final-1218`. One view queued for Discord.
