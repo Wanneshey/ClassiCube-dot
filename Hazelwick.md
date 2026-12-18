@@ -13,6 +13,10 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## Around town
 
+### Hazelwick Orchard Ladder Shop
+
+From the Seedling Terrace, take the short stone walk west to the birch-and-oak workshop. Under the steep brick roof, an oak rack and lantern-lit repair bench face each other across a clear central aisle. The backed notice is at (89,34,687). Open and saved on 18 December 2026; X80–88/Z685–693. The terrace paving, flowerbeds and west meadow were left intact.
+
 ### Hazelwick Lanternkeeper’s Cottage
 
 At the west end of the Orchard Wash Shelter terrace, follow the six-block stone doorstep between the old lamps and benches. The oak-and-birch cottage has twin lanterns under the stepped brick eave, paired front windows, a stone wick-trimming bench, a window table and a low sleeping nook. The entrance, central aisle and backed notice were checked. Open and saved 18 December 2026, current X94–102/Z669–676. The original seats, lamp and post remain.
