@@ -1,6 +1,6 @@
 # Build queue
 
-- **Alderbridge Cart Mending Shelter · Ready for 03:00 CET, 18 December.** In South Fields, the open east bay will lead to a backed workbench and a dry spoke rack. The measured plot is X450–458 / Z675–683; turn off the dirt path at (462, 31, 674), leaving both trees and the bench untouched.
+- **[Alderbridge Cart Mending Shelter](Alderbridge.md#alderbridge-cart-mending-shelter) · Open and saved, 18 December.** Follow the original dirt path to the short stone bend and open repair bay. The bench, dry rack and notice are in place, and the old lane bench and trees remain clear.
 
 - **[Hazelwick Lanternkeeper’s Cottage](Hazelwick.md#hazelwick-lanternkeepers-cottage) · Open and saved, 18 December.** Follow the existing terrace to the short stone doorway. The cottage has two porch lamps, a lit wick-trimming bench and a sleeping nook; the old terrace remains intact.
 
