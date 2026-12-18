@@ -6,6 +6,7 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 18 December 2026
 
+- **17:08 CET · Extended Build · Northwest Bay Sail Loft & Rigging Court.** Raised the two roofed workshops, fitted a hanging white sail and working benches, and finished the open trestle court and sheltered rope rack. Both old lanes, the covered link and both notices were tested. Saved as `sail-loft-final-1218`; no continuation needed.
 - **16:27 CET · Refinement · Water in the Exchange Trough.** Added one contained still-water cell to the West Rise Crate-Wash Porch. Checked the full stone rim and dry aisle, then saved as `crate-wash-water-final-1218`. One view queued for Discord.
 
 - **16:02 CET · Build · West Rise Crate-Wash Porch.** Opened an oak-framed wash porch with a stone trough, a drying rack and two hanging lanterns. Walked the six-cell doorstep from the original cobbles, read the plaque and saved the world. The Exchange cart entrance stays clear. Two views queued for Discord.
