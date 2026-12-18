@@ -1,6 +1,6 @@
 # Build queue
 
-- **Northwest Bay Salt Packing Shop · Ready for 04:00 CET, 18 December.** The west-facing walk from the Tide Room’s apron leads to the shop’s east door, with a window counter and dry storage off the main aisle. The measured plot is X112–122 / Z348–356; keep the beach, railway and existing apron untouched.
+- **[Northwest Bay Salt Packing Shop](Alderbridge.md#northwest-bay-salt-packing-shop) · Open and saved, 18 December.** Follow the existing stone apron west to the wide entry. Lanterns light the weighing counter, crates and shelf for dry sacks; the old apron and shoreline are unchanged.
 
 - **[Alderbridge Cart Mending Shelter](Alderbridge.md#alderbridge-cart-mending-shelter) · Open and saved, 18 December.** Follow the original dirt path to the short stone bend and open repair bay. The bench, dry rack and notice are in place, and the old lane bench and trees remain clear.
 
