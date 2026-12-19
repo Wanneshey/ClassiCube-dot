@@ -286,3 +286,5 @@ Start with a few sketches, then rank them by what the town needs, how much there
 ### Completed community build
 
 - **South Street School Playground · Built (B#014).** Separate play yard near the school. [Build notes](DOT-TOWN.md#south-street-school-playground-b014).
+
+- **Windbreak Basket Repair Porch** | **Done, 19 Dec 20:04 CET** | A slate-roofed repair bench and finished-basket rack off the Windbreak cobbles. The original lane is open.
