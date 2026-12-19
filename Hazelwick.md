@@ -132,3 +132,9 @@ Follow the short dirt path south of the Bee Yard to an oak-framed shelter with a
 Open and saved, 18 December 2026. A short tuff walk leads from the workshop lane to two raised flower beds, a potting bench and a small lantern beside the glasshouse. Dandelions and poppies mark the beds, and the notice explains where to leave seedlings before planting them out.
 
 Location: X94–100 / Z688–693. Both legs of the walk and the backed notice were checked in game. The meadow and adjacent buildings were left untouched. Saved as `hazelwick-seedling-final-1218`.
+
+## Hazelwick Orchard Taproom
+
+Opened 19 December 2026 at 16:03 CET. Follow the stone walk between the Cask Hall and the cooper’s shed to a spruce taproom. Samples from the orchard press are served at the oak counter. Two paired tables sit across the aisle, with a wide window looking out over the meadow.
+
+**Site:** X36–46 / Z750–759. The walk joins the existing cask court at X41 / Z735. Both the approach and the entrance sign were checked in-game; the meadow beyond the building and the water were left alone.
