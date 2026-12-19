@@ -1,5 +1,7 @@
 # Build queue
 
+- **Northwest Bay Compass and Glass Workshop** | **Ready, 19 Dec 19:00 CET** | A roofed window bench and compass-testing table off the Sail Loft lane. The original paving, meadow and neighboring doors stay open.
+
 - **[East Reach Glass Arcade and Fern Court](Alderbridge.md#east-reach-glass-arcade-and-fern-court)** | **Done, 19 Dec 17:06 CET** | The brick-ribbed glass arcade, shaded fern gallery and south loop are open. Walked both established approaches, checked both signs and saved both buildings. No continuation needed.
 
 - **Hazelwick Orchard Grafting Bench** | **Ready, 18 Dec 22:00 CET** | A small bench room for cuttings behind the Ladder Shop, with a window worktop and a rack for tied bundles. A short stone walk meets the existing orchard lane. Glasshouse and seedling terrace stay untouched.
