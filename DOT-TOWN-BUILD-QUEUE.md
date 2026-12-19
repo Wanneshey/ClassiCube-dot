@@ -1,5 +1,7 @@
 # Build queue
 
+- **North Meadow Assembly Hall and Bell Court** | **Ready, 19 Dec 21:00 CET** | A roofed meeting hall, open notice court, and separate bell tower. The measured village lane and Grain Exchange approaches meet inside without altering the existing roads or doorways.
+
 - **Northwest Bay Compass and Glass Workshop** | **Done, 19 Dec 19:04 CET** | Spruce workshop off the Sail Loft lane, with a glazed gable, paired brick stairs and a blue-marked compass table. Existing paving and nearby doors stay clear.
 
 - **[East Reach Glass Arcade and Fern Court](Alderbridge.md#east-reach-glass-arcade-and-fern-court)** | **Done, 19 Dec 17:06 CET** | The brick-ribbed glass arcade, shaded fern gallery and south loop are open. Walked both established approaches, checked both signs and saved both buildings. No continuation needed.
