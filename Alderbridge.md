@@ -1448,3 +1448,7 @@ Opened 19 December 2026 at 14:04 CET. A flush Tuff-brick walk from the old texti
 Opened 19 December 2026 at 15:02 CET. A short stone link leaves the cloth workshop's rear step and leads to a dark-oak glasshouse. Saplings and a dandelion stand in small trial beds along the east windows; a sorting bench and pale potting counter sit across the clear aisle. The open meadow remains beyond the rear windows.
 
 **Site:** X488–498 / Z708–717. The flush approach starts beyond the old Tuff-brick step at Z701. The new walk and the entrance sign were checked in-game.
+
+## East Reach Glass Arcade and Fern Court
+
+Follow the cobbles or the stone walk from Assembly Hall to a glass roof held by four brick ribs. Inside, an oak grows in a stone bed between flower exhibits and low seats. Take the covered link into the lower fern gallery, or use the paved south court to loop back outside. Both public approaches, the gallery passage and the two backed notices were checked. The existing road and meadow stay open. Built and saved on 19 December 2026 at 17:06 CET. Current coordinates: arcade X866–880/Z679–696; fern gallery X882–890/Z690–700.
