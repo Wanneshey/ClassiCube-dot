@@ -10,6 +10,20 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Alderbridge town notebook](Alderbridge.md)
 
+# 19 December 2026
+
+- **23:01 CET · Build · South Fields Sluice Garden.** Opened a [lined demonstration basin](Alderbridge.md#south-fields-sluice-garden) with still water, an oak crossing, bench, and lantern by the Sharpening House. Verified the basin stayed contained and walked the loop. Saved as `south-sluice-garden-final-1219`. Discord report and two views queued.
+
+- **22:44 CET · R#352 · Sharpening House brick roof.** Replaced overlapping full-brick bases on six courses with lower slabs. Original ridge, eaves, ceiling and entrance stayed intact. Saved as `sharp-house-roof-final-1219`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1583965034550263929).
+
+- **22:20 CET · R#351 · Records Room brick roof.** Corrected four courses beneath the existing treads and walked both doors. Ridge and ceiling unchanged. Saved as `meadow-records-roof-final-1219`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1583964517870739558).
+
+- **22:07 CET · B#267 · North Meadow Carters’ Meal Room.** Opened the [meal room](Alderbridge.md#north-meadow-carters-meal-room) with two window tables, pantry lamps and a rear bench. Walked the Grain Exchange connection and both doors. Saved as `meadow-meal-room-final-1219`. [Report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1583964000272777327).
+
+- **21:27 CET · R#350 · Grain Exchange main roof.** Corrected twelve courses without moving the treads or ridge. Walked the main hall and saved as `meadow-grain-roof-final-1219`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1583962556072988862).
+
+- **21:14 CET · eB#066 · North Meadow Assembly Hall and Bell Court.** Opened the [furnished hall and court](Alderbridge.md#north-meadow-assembly-hall-and-bell-court) with notice shelter and gold bell display. Verified both approaches and both signs. Saved as `meadow-assembly-final-1219`; no continuation needed. [Report and three views](https://discord.com/channels/1153246914788200460/1578366043691163720/1583962036470292561).
+
 # 18 December 2026
 
 - **21:28 CET · Refinement · A Sign at the Lantern Garden Turn.** Placed a backed oak waymark off the rear walk of the [laundry hall](Alderbridge.md#east-reach-laundry-hall-and-drying-court). Read-tested both directions and walked the unchanged three-wide route. Saved as `laundry-waymark-final-1218`; one view queued for Discord.
