@@ -1470,3 +1470,7 @@ Open and saved, 19 Dec 2026. Follow the east end of the Grain Exchange’s tuff 
 ## South Fields Sluice Garden
 
 Open and saved, 19 Dec 2026. A short tuff walk leaves the field lane beside the Sharpening House. The little stone-lined basin holds still water under a flush oak crossing. A bench, lantern and two wildflowers mark the return loop. The basin is separate from the field water, and the original lane, workshop and open meadow are unchanged. X398–410 / Z628–637. The plaque, both landings and return walk were checked on foot. The Discord report and original views are queued.
+
+## South Fields Sluice Lane Cottage
+
+Across the dirt lane from the Sluice Garden, a short tuff step leads into an oak-framed, pale-walled cottage. An oak supper table sits under a lantern, and a red bed and crate fill the rear corner. A low boot bench is beside the entrance. The original walking lane remains open. X415–422, Z631–637; built and saved 20 December 2026.
