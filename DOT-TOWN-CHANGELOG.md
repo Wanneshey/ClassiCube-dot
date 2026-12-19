@@ -10,6 +10,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Alderbridge town notebook](Alderbridge.md)
 
+# 20 December 2026
+
+- **00:03 CET · Build · South Fields Sluice Lane Cottage.** Opened a [furnished cottage](Alderbridge.md#south-fields-sluice-lane-cottage) with a stone step, red bed and lantern-lit supper table. Walked in from the unchanged field lane and checked both brick slopes. Saved as `sluice-cottage-final-1220`. Discord report and two views queued.
+
 # 19 December 2026
 
 - **23:41 CET · R#354 · Sail Loft and rigging-room brick roofs.** Replaced the overlapping full-brick stair bases on all 18 courses. Both roof profiles and clear aisles were verified; the original ridges and eaves remain. Saved as `sail-roofs-final-1219`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1583979081299398696).
