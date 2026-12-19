@@ -1,6 +1,6 @@
 # Build queue
 
-- **South Fields Sluice Lane Cottage** | **Ready, 20 Dec 00:00 CET** | A furnished limewashed home opposite the Sluice Garden, with a supper table, sleeping nook and short stone step. Measured X415–422/Z631–637; both existing footpaths and the garden stay untouched.
+- **[South Fields Sluice Lane Cottage](Alderbridge.md#south-fields-sluice-lane-cottage)** | **Done, 20 Dec 00:03 CET** | Open across from the Sluice Garden, with a lantern-lit supper table, boot bench and red bed. Both old paths are unchanged. X415–422/Z631–637.
 
 - **[South Fields Sluice Garden](Alderbridge.md#south-fields-sluice-garden)** | **Done, 19 Dec 23:01 CET** | A shallow lined basin, oak crossing, bench and return walk are open off the unaltered field lane. The sign and loop were checked. X398–410/Z628–637.
 
