@@ -1,5 +1,7 @@
 # Build queue
 
+- **North Meadow Carters’ Meal Room** | **Ready, 19 Dec 22:00 CET** | A low birch room with a table by each window and a rear bench. The short paved approach meets the east end of the Grain Exchange landing and stops at the room, leaving the meadow open. X728–738/Z223–231.
+
 - **[North Meadow Assembly Hall and Bell Court](Alderbridge.md#north-meadow-assembly-hall-and-bell-court)** | **Done, 19 Dec 21:14 CET** | The furnished meeting hall, lantern-lit notice shelter and gold bell tower are open. Walked both established approaches, checked both signs and saved; no continuation needed.
 
 - **Northwest Bay Compass and Glass Workshop** | **Done, 19 Dec 19:04 CET** | Spruce workshop off the Sail Loft lane, with a glazed gable, paired brick stairs and a blue-marked compass table. Existing paving and nearby doors stay clear.
