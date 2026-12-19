@@ -1436,3 +1436,11 @@ Location: X445–450 / Z608–614. The entrance notice and walk from the old lan
 ## East Reach Laundry Hall and Drying Court
 
 Opened 18 December 2026. Follow the Lamplighters’ Depot terrace into a tall birch hall with stone rinse basins, a folding counter and opposed doors. The lower drying gallery shelters the rail and benches. The southern walk goes behind the dispatch wing to the lantern garden, leaving the eastern meadow open. Hall X858–874 / Z621–633; gallery X869–877 / Z635–642. Both connections and notices were tested in-game.
+
+## South Fields Cloth Finishing House
+
+Planned for 19 December 2026, 14:00 CET. A birch workshop at the outer edge of South Fields will take finished cloth from the existing textile hall. Hang a piece on the west frame, inspect its edges in daylight at the east window, then take torn hems to the mending bench. The centre stays open between the north and south doors.
+
+**Site:** X487–499 / Z689–699 on the current 1024 × 128 × 1024 map. A flush two-wide walk will meet the existing stone apron at X492–493 / Z666. The surveyed hall, crops and field edges remain untouched.
+
+**Palette:** Tuff bricks for the walk and plinth, oak posts and lintels, birch walls, paired brick roof stairs and slab ridge, clear glass at the inspection window, and supported lanterns off the central aisle.
