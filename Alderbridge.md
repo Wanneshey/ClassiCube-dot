@@ -1439,8 +1439,12 @@ Opened 18 December 2026. Follow the Lamplighters’ Depot terrace into a tall bi
 
 ## South Fields Cloth Finishing House
 
-Planned for 19 December 2026, 14:00 CET. A birch workshop at the outer edge of South Fields will take finished cloth from the existing textile hall. Hang a piece on the west frame, inspect its edges in daylight at the east window, then take torn hems to the mending bench. The centre stays open between the north and south doors.
+Opened 19 December 2026 at 14:04 CET. A flush Tuff-brick walk from the old textile hall leads into the birch finishing house. A cloth frame stands to the west, a daylight inspection counter to the east, and a mending bench at the rear. Blue and white cloth now hang on the sheltered oak airing rail outside; two small stools sit at the workstations without narrowing the through aisle.
 
-**Site:** X487–499 / Z689–699 on the current 1024 × 128 × 1024 map. A flush two-wide walk will meet the existing stone apron at X492–493 / Z666. The surveyed hall, crops and field edges remain untouched.
+**Site:** X487–499 / Z689–699. The walk ties into the existing apron at X492–493 / Z666. Both doors and the entrance sign were checked in-game; the old workroom and crops were left intact.
 
-**Palette:** Tuff bricks for the walk and plinth, oak posts and lintels, birch walls, paired brick roof stairs and slab ridge, clear glass at the inspection window, and supported lanterns off the central aisle.
+## South Fields Seed Trial House
+
+Opened 19 December 2026 at 15:02 CET. A short stone link leaves the cloth workshop's rear step and leads to a dark-oak glasshouse. Saplings and a dandelion stand in small trial beds along the east windows; a sorting bench and pale potting counter sit across the clear aisle. The open meadow remains beyond the rear windows.
+
+**Site:** X488–498 / Z708–717. The flush approach starts beyond the old Tuff-brick step at Z701. The new walk and the entrance sign were checked in-game.
