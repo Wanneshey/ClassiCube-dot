@@ -1462,3 +1462,7 @@ Off the Sail Loft lane, behind the neighboring workshops. Follow the three-wide 
 Opened 19 December 2026. A second walk now leads from the Grain Exchange to the village meeting hall. The village-lane entrance and east doors share a wide stone aisle beneath oak beams and a steep brick roof. Split benches face a small speaker’s dais; the east court shelters a notice desk and seats, with a separate walk-through timber belfry and a static gold bell. All three entrances and both backed notices were checked. Existing paving and nearby shops are unchanged.
 
 Hall: X694–714 / Z185–203. Bell Court and belfry lie just east of the hall. The build finished in the main phase.
+
+## North Meadow Carters’ Meal Room
+
+Open and saved, 19 Dec 2026. Follow the east end of the Grain Exchange’s tuff landing to the birch room with a low brick roof. Carters can take either window table, stop at the lantern-lit pantry ledges, or sit on the back bench facing the meadow. Both open doorways were walked, and the entrance plaque was read. The new walk stops at the room; the Exchange, Records Room and the surrounding meadow are unchanged. X728–738 / Z223–231. The Discord report and both original views are queued.
