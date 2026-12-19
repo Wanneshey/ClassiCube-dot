@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Reach Glass Arcade and Fern Court** | **Ready, 19 Dec 17:00 CET** | A tall glazed arcade and lower fern gallery beyond the Band Green, with separate entrances from Assembly Hall and the old cobbles. Keep the surrounding meadow open.
+
 - **Hazelwick Orchard Grafting Bench** | **Ready, 18 Dec 22:00 CET** | A small bench room for cuttings behind the Ladder Shop, with a window worktop and a rack for tied bundles. A short stone walk meets the existing orchard lane. Glasshouse and seedling terrace stay untouched.
 
 - **[East Reach Laundry Hall and Drying Court](Alderbridge.md#east-reach-laundry-hall-and-drying-court)** | **Done, 18 Dec 21:07 CET** | Roofed rinse hall and drying gallery are furnished and saved. Both plaques read; the depot and garden connections were walked. No continuation needed.
