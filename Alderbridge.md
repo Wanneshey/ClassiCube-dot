@@ -1456,3 +1456,9 @@ Follow the cobbles or the stone walk from Assembly Hall to a glass roof held by 
 ## Northwest Bay Compass and Glass Workshop
 
 Off the Sail Loft lane, behind the neighboring workshops. Follow the three-wide tuff doorstep to a spruce room with oak posts, paired windows and a steep brick-stair roof. The window bench takes trays of glass; the pale table opposite has a blue north mark for checking a hand compass. Two lanterns light the workstations without hanging over the aisle. The backed oak sign at (116, 34, 361) explains the test. The original lane and nearby doors stay clear. Built and verified 19 Dec 2026 at 19:04 CET.
+
+## North Meadow Assembly Hall and Bell Court
+
+Opened 19 December 2026. A second walk now leads from the Grain Exchange to the village meeting hall. The village-lane entrance and east doors share a wide stone aisle beneath oak beams and a steep brick roof. Split benches face a small speaker’s dais; the east court shelters a notice desk and seats, with a separate walk-through timber belfry and a static gold bell. All three entrances and both backed notices were checked. Existing paving and nearby shops are unchanged.
+
+Hall: X694–714 / Z185–203. Bell Court and belfry lie just east of the hall. The build finished in the main phase.
