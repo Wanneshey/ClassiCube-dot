@@ -1,5 +1,7 @@
 # Build queue
 
+- **South Fields Sluice Lane Cottage** | **Ready, 20 Dec 00:00 CET** | A furnished limewashed home opposite the Sluice Garden, with a supper table, sleeping nook and short stone step. Measured X415–422/Z631–637; both existing footpaths and the garden stay untouched.
+
 - **[South Fields Sluice Garden](Alderbridge.md#south-fields-sluice-garden)** | **Done, 19 Dec 23:01 CET** | A shallow lined basin, oak crossing, bench and return walk are open off the unaltered field lane. The sign and loop were checked. X398–410/Z628–637.
 
 - **[North Meadow Carters’ Meal Room](Alderbridge.md#north-meadow-carters-meal-room)** | **Done, 19 Dec 22:07 CET** | Window tables, pantry lamps and the rear bench are open off the Grain Exchange landing. Both doors and the entrance plaque were checked. X728–738/Z223–231.
