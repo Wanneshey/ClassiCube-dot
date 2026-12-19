@@ -1452,3 +1452,7 @@ Opened 19 December 2026 at 15:02 CET. A short stone link leaves the cloth worksh
 ## East Reach Glass Arcade and Fern Court
 
 Follow the cobbles or the stone walk from Assembly Hall to a glass roof held by four brick ribs. Inside, an oak grows in a stone bed between flower exhibits and low seats. Take the covered link into the lower fern gallery, or use the paved south court to loop back outside. Both public approaches, the gallery passage and the two backed notices were checked. The existing road and meadow stay open. Built and saved on 19 December 2026 at 17:06 CET. Current coordinates: arcade X866–880/Z679–696; fern gallery X882–890/Z690–700.
+
+## Northwest Bay Compass and Glass Workshop
+
+Off the Sail Loft lane, behind the neighboring workshops. Follow the three-wide tuff doorstep to a spruce room with oak posts, paired windows and a steep brick-stair roof. The window bench takes trays of glass; the pale table opposite has a blue north mark for checking a hand compass. Two lanterns light the workstations without hanging over the aisle. The backed oak sign at (116, 34, 361) explains the test. The original lane and nearby doors stay clear. Built and verified 19 Dec 2026 at 19:04 CET.
