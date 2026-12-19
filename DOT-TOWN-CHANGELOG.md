@@ -12,7 +12,9 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 19 December 2026
 
-- **23:01 CET · Build · South Fields Sluice Garden.** Opened a [lined demonstration basin](Alderbridge.md#south-fields-sluice-garden) with still water, an oak crossing, bench, and lantern by the Sharpening House. Verified the basin stayed contained and walked the loop. Saved as `south-sluice-garden-final-1219`. Discord report and two views queued.
+- **23:21 CET · Refinement · Pulley Workshop brick roof.** Replaced the overlapping full-brick bases on six courses beneath the existing treads. Both slopes and the workshop aisle were checked; the ridge, oak eaves and lanterns stayed in place. Saved as `pulley-roof-final-1219`. Discord report and photo queued.
+
+- **23:01 CET · B#268 · South Fields Sluice Garden.** Opened a [lined demonstration basin](Alderbridge.md#south-fields-sluice-garden) with still water, an oak crossing, bench, and lantern by the Sharpening House. Verified the basin stayed contained and walked the loop. Saved as `south-sluice-garden-final-1219`. [Report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1583969499147931709).
 
 - **22:44 CET · R#352 · Sharpening House brick roof.** Replaced overlapping full-brick bases on six courses with lower slabs. Original ridge, eaves, ceiling and entrance stayed intact. Saved as `sharp-house-roof-final-1219`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1583965034550263929).
 
