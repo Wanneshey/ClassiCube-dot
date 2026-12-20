@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **14:47 CET · R#374 · A Logbook Stand at Tide Gauge Court.** Added a backed tide log on an oak stand and a flush stone apron. The old gauge, bench, lantern and main walk are unchanged; the approach was walk-tested. Saved as `tide-logbook-final-1220`. [Report and photograph](https://discord.com/channels/1153246914788200460/1578366043691163720/1584206043700007024). Discord notices 14:48:12–14:49:14 CET (about 1m 2s apart).
+
 - **14:23 CET · R#373 · Birch Gables for the Basket Yard.** Added matching birch panels and oak posts beneath both brick gables of the [Basket Weavers’ Yard](Alderbridge.md#south-meadow-basket-weavers-yard). The original stair and slab courses were unchanged, and the walk was checked from end to end. Saved as `basket-gables-final-1220`. [Report and both photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584200649665421323). Discord notices 14:26:45–14:27:48 CET (about 1m 2s apart).
 
 - **14:09 CET · B#279 · South Meadow Basket Weavers’ Yard.** Built and walked the [oak pavilion, basket racks and sorting court](Alderbridge.md#south-meadow-basket-weavers-yard). The flush tuff walk links straight to the Growers’ Exchange; both supported plaques and stair bases were checked. Saved as `basket-yard-final-1220`. [Report and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584196597443727461). Discord notices 14:10:40–14:11:42 CET (about 1m 2s apart).
