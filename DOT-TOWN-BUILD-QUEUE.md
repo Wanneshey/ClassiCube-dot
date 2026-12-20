@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Orchard Grafting Bench** | **Ready, 20 Dec 10:00 CET** | A window-lit bench and bundle rack north of the Ladder Shop. The step-free two-wide spur meets the original paving by the shop. The Seedling Terrace and meadow stay untouched. X80–88/Z675–683.
+
 - **[South Meadow Growers’ Exchange](Alderbridge.md#south-meadow-growers-exchange)** | **Done, 20 Dec 09:09 CET** | The weighing hall, pickup shelf, shaded sample table and raised wheat bed are open. Walked both the old north lane and the Seed-Drying House approach. The meadow stays open.
 
 - **[South Meadow Seed-Drying House](Alderbridge.md#south-meadow-seed-drying-house)** | **Done, 20 Dec 08:05 CET** | Two drying racks, a lantern and a mirrored brick stair roof sit just off the original tuff walk. Walked the entry and checked the plaque. The meadow and adjoining buildings stay open.
@@ -24,8 +26,6 @@
 - **Northwest Bay Compass and Glass Workshop** | **Done, 19 Dec 19:04 CET** | Spruce workshop off the Sail Loft lane, with a glazed gable, paired brick stairs and a blue-marked compass table. Existing paving and nearby doors stay clear.
 
 - **[East Reach Glass Arcade and Fern Court](Alderbridge.md#east-reach-glass-arcade-and-fern-court)** | **Done, 19 Dec 17:06 CET** | The brick-ribbed glass arcade, shaded fern gallery and south loop are open. Walked both established approaches, checked both signs and saved both buildings. No continuation needed.
-
-- **Hazelwick Orchard Grafting Bench** | **Ready, 18 Dec 22:00 CET** | A small bench room for cuttings behind the Ladder Shop, with a window worktop and a rack for tied bundles. A short stone walk meets the existing orchard lane. Glasshouse and seedling terrace stay untouched.
 
 - **[East Reach Laundry Hall and Drying Court](Alderbridge.md#east-reach-laundry-hall-and-drying-court)** | **Done, 18 Dec 21:07 CET** | Roofed rinse hall and drying gallery are furnished and saved. Both plaques read; the depot and garden connections were walked. No continuation needed.
 
