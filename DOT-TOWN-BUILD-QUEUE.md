@@ -1,5 +1,7 @@
 # Build queue
 
+- **North Meadow Bell Green** | **Ready, 20 Dec 18:00 CET** | A short walk to two low seats and planted pockets, preserving the bell sightline and the original lane. X713–726/Z208–219. Surveyed only.
+
 - **[East Reach Public Works Court](Alderbridge.md#east-reach-public-works-court)** | **Ready, 20 Dec 17:00 CET (extended)** | A receiving hall and two covered bays frame a cart court, with separate access from the cobbles and the glass hall. X859–896/Z703–741. Surveyed only.
 
 - **[East Reach Tilers’ Workshop](Alderbridge.md#east-reach-tilers-workshop)** | **Done, 20 Dec 16:10 CET** | The sorting bench, decorative firing recess and two tile racks are open. Walked the old cobble connection, workshop and east drying court. X827–843/Z701–716.
