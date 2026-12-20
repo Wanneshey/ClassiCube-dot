@@ -1,5 +1,7 @@
 # Build queue
 
+- **West Rise Sample Pavilion** | **Ready, 20 Dec 06:00 CET** | A roofed sample stall joining West Rise’s existing footpath at X411. Surveyed clear: roof X379–389/Z612–620, open east entry and two side counters. Leave the existing lane, neighboring roofs and meadow untouched.
+
 - **[North Meadow Relay Inn and Stable Court](Alderbridge.md#north-meadow-relay-inn-and-stable-court)** | **Done, 20 Dec 05:05 CET** | The furnished inn, stable, hitch court and both checked approaches are open. Saved as one build; no continuation needed.
 - **[East Reach Meadow Gate Gallery](Alderbridge.md#east-reach-meadow-gate-gallery)** | **Done, 20 Dec 04:01 CET** | The oak bench, route table and both plaques are saved. The through walk from the original paving to the meadow is clear. X777–785/Z659–666.
 - **[Hazelwick Infirmary Guest Cottage](Hazelwick.md#hazelwick-infirmary-guest-cottage)** | **Done, 20 Dec 03:06 CET** | The furnished overnight room and stone spur are open. Walked the entry and checked the roof and plaque; the infirmary lane stays clear. X250–258/Z712–719.
