@@ -1,5 +1,9 @@
 # Alderbridge
 
+## East Reach Tilers’ Workshop
+
+A stone cart apron leaves the old cobble lane south of East Reach’s Weather Post. Under a stepped brick roof are a window-lit sorting bench and a decorative brick firing recess. The side door leads to two drying racks and a small oak canopy without narrowing the cart aisle. The existing road and trees are untouched. Plot X827–843 / Z701–716; both approaches walked and saved on 20 December 2026. [B#281 report and three photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584227336188858419).
+
 ## North Meadow Wheelwright’s Shop
 
 Take the tuff cart spur east from the lane beside the Carters’ Meal Room. Oak posts and a stepped brick roof cover a north-facing hub bench and an upright wooden wheel jig with a stone hub. The three-wide entrance lines up with the central aisle, and the rear window overlooks open meadow. Plot X744–755 / Z212–222; the main lane and meadow buffer are unchanged. Built, walked through both work areas, and saved on 20 December 2026. [B#280 report and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584212415158030409).
