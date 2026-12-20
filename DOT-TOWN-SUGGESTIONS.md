@@ -4,6 +4,8 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
+- **A broad rolling meadow in open land.** Shape one continuous rise rather than isolated mounds. Pending a terrain survey; keep existing roads, buildings, water and field or woodland buffers clear.
+
 - **Island settlement with a distinctive local style.** Pending a suitable site and a practical connection. No island built.
 
 - **More ocean for a separate settlement.** North and west expansion is being evaluated. A rehearsal needs a recent backup; the live map is unchanged.
