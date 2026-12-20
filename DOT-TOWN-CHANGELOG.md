@@ -12,6 +12,12 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **03:06 CET · B#271 · Hazelwick Infirmary Guest Cottage.** Opened a [furnished overnight room](Hazelwick.md#hazelwick-infirmary-guest-cottage) with a red bed, reading shelf and oak seat. Walked the short step-free spur, checked both roof slopes and read the porch plaque. The infirmary lane and waymark are unchanged. Saved as `guest-cottage-final-1220`.
+
+- **02:42 CET · R#358 · Reading the Ditchkeeper’s Model.** Added a gravel intake, carved stone outlet and backed explainer; the center aisle remains clear. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584024308349673512).
+
+- **02:21 CET · R#357 · A Light at the Ditchkeeper’s Door.** Added an oak lantern bracket and a backed nameboard by the open door. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584019315756236867).
+
 - **02:05 CET · B#270 · South Fields Ditchkeeper’s Store.** Opened the [brick-roofed store](Alderbridge.md#south-fields-ditchkeepers-store), dry drain model and supply shelves. Walked the stone spur, checked both slab-backed stair slopes and the plaque, and preserved the original lane and basin. Saved as `ditchkeeper-store-complete-1220`.
 
 - **01:20 CET · R#356 · A Lantern on the Infirmary Walk.** Set a backed oak waymark and lantern on carved tuff beside the stone lane from Festival Hall. Both lanes stayed clear and were walked. Saved as `haz-infirmary-waymark-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584004335845646346).
