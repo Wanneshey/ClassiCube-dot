@@ -1,5 +1,9 @@
 # Alderbridge
 
+## South Meadow Growers’ Exchange
+
+From the old north lane, take the stone spur through the brick-roofed hall. Seed sacks can also come in from the Seed-Drying House on the east walk. Oak trusses carry two lanterns over the weighing stand and separate pickup counter. The south doors lead to a covered sample table and a small raised bed of wheat; beyond them, the meadow stays open. Main plot X458–473 / Z697–718. Built, walked from both routes, and saved 20 December 2026 at 09:09 CET.
+
 ## Northwest Bay Tide Gauge Court
 
 A stone walk connects the school lane and the south shop landing. The dry teaching model has a blue low-water band and a carved high-water marker. Across the clear walk are a low oak bench and a lamp. The backed plaque explains the two marks. Both approaches were walked, including the turn along the south landing, and the original paving ends, houses and shore were left alone. Current court X127–132/Z333–340. Saved 20 December at 07:03 CET.
