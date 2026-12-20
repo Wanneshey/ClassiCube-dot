@@ -12,7 +12,11 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
-- **06:07 CET · Build · West Rise Sample Pavilion.** Opened the [covered counters](Alderbridge.md#west-rise-sample-pavilion) and walked the new spur from the original footpath. Checked both mirrored roof slopes, the backed notice and the open center aisle. Saved as `west-rise-sample-final-1220`. Report and two original photos queued for Discord.
+- **06:44 CET · Refinement · Clean Eaves at the Sharpening House.** Fitted matching brick slabs directly below both original eave stair rows. The windows, roof above, plaque and walkway were left alone. Saved as `sharpening-eaves-final-1220`. Report and original photo queued for Discord.
+
+- **06:21 CET · R#363 · A Basket Ledge at West Rise.** Added a two-basket oak ledge beside the pavilion’s east opening, with a carved tuff base and a clear aisle. Saved as `sample-ledge-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584079874937585726). Discord notices 06:26:51–06:27:52 CET (1m 1s apart).
+
+- **06:07 CET · B#273 · West Rise Sample Pavilion.** Opened the [covered counters](Alderbridge.md#west-rise-sample-pavilion) and walked the new spur from the original footpath. Checked both mirrored roof slopes, the backed notice and the open center aisle. Saved as `west-rise-sample-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584077257222397974). Discord notices 06:16:27–06:17:28 CET (1m 2s apart).
 
 - **05:20 CET · R#362 · Two Signs on the Infirmary Walk.** Mounted the waymark and ward plaque flush to their oak posts. Both texts and the stone walk are unchanged. Saved as `infirmary-signs-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584064640218824785). Discord notices 05:26:19–05:27:20 CET (1m 2s apart).
 
