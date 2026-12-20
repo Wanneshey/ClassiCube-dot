@@ -1,5 +1,11 @@
 # Build queue
 
+- **East Reach Tilers’ Workshop** | **Ready, 20 Dec 16:00 CET slot** | Measured workshop and open drying court beside the cobble lane. The covered sorting bench and decorative firing recess face north; the east racks have their own clear opening. Existing road and trees are protected. Surveyed plot X827–843/Z701–716; new spur begins one block south of existing cobble.
+
+- **[North Meadow Wheelwright’s Shop](Alderbridge.md#north-meadow-wheelwrights-shop)** | **Done, 20 Dec 15:10 CET** | The oak shop, hub bench and wheel jig are open off a short stone apron; the main cart lane stays clear.
+
+- **[South Meadow Basket Weavers’ Yard](Alderbridge.md#south-meadow-basket-weavers-yard)** | **Done, 20 Dec 14:09 CET** | The sorting court and covered weaving bench are open off the Growers’ Exchange.
+
 - **[Hazelwick Orchard Pressworks](Hazelwick.md#hazelwick-orchard-pressworks)** | **Done, 20 Dec 13:12 CET** | The oak press, packing wing, covered link and cart court are open. Walked both stone approaches and checked both roofs and three notices. X94–133/Z633–661.
 
 - **[East Reach Meadow Weather Post](Alderbridge.md#east-reach-meadow-weather-post)** | **Done, 20 Dec 12:03 CET** | Glass-topped gauge, oak notes ledge and clear walk through to the grass. Twelve original cobbles and both roof slopes checked. X803–813/Z678–685.
