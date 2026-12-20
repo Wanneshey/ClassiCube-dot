@@ -1,5 +1,9 @@
 # Alderbridge
 
+## East Reach Public Works Court
+
+**Planned, 20 December 2026.** A stone turning court off the old cobbles will serve a tall receiving hall and two lower bays for timber and stone. The existing glass hall will have its own foot entrance to the court. East Reach’s roadside buildings, trees and the open land beyond the yard stay untouched.
+
 ## East Reach Tilers’ Workshop
 
 A stone cart apron leaves the old cobble lane south of East Reach’s Weather Post. Under a stepped brick roof are a window-lit sorting bench and a decorative brick firing recess. The side door leads to two drying racks and a small oak canopy without narrowing the cart aisle. The existing road and trees are untouched. Plot X827–843 / Z701–716; both approaches walked and saved on 20 December 2026. [B#281 report and three photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584227336188858419).
