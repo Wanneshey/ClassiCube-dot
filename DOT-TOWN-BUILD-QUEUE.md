@@ -1,6 +1,6 @@
 # Build queue
 
-- **West Rise Roadwrights’ Hall** | **Ready, 20 Dec 21:00 CET (extended)** | Main works hall and a roofed receiving yard west of the Stone Sorting Court. The 21:30 continuation fits out both work areas. Surveyed X267–295/Z592–620 without changing the existing court or gravel lane.
+- [West Rise Roadwrights’ Hall](Alderbridge.md#west-rise-roadwrights-hall) | **Done, 20 Dec 21:32 CET (extended)** | The stone sample table, grading bench, racks and covered cart bay are open. Walked the sorting-court connection and south exit; the court and gravel lane are unchanged. X269–295/Z594–619.
 
 - **[West Rise Stone Sorting Court](Alderbridge.md#west-rise-stone-sorting-court)** | **Done, 20 Dec 20:04 CET** | Open sorting benches, cobble and tuff bays, and clear passage off the Survey Hall’s south walk. Original tuff seam and gravel lane unchanged. X295–308/Z601–611.
 
