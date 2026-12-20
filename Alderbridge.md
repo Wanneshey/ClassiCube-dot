@@ -1494,3 +1494,7 @@ Across the dirt lane from the Sluice Garden, a short tuff step leads into an oak
 ## South Fields Ditchkeeper’s Store
 
 From Sluice Lane, follow the stone walk south of the basin to a timber store with a steep brick roof. Inside, a blue strip on a tuff bench shows the course of the drain. The supply shelves and backed plaque are open to visitors. The original dirt lane, garden and boardwalk are unchanged. X390–398, Z634–642; built, walk-tested and saved 20 December 2026.
+
+## South Meadow Seed-Drying House
+
+A short tuff step carries the existing stone walk through an oak-framed doorway. The two window-lit drying racks leave a clear center aisle, and a hanging lantern lights the work in the evening. The west window faces the open meadow; adjoining buildings and the original walk are unchanged. X476–486, Z697–703; built, walked and saved 20 December 2026 at 08:05 CET. The Discord report and both original views are queued.
