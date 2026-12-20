@@ -1,5 +1,6 @@
 # Build queue
 
+- **[Hazelwick Orchard Infirmary](Hazelwick.md#hazelwick-orchard-infirmary)** | **Done, 20 Dec 01:12 CET** | Two screened beds, preparation wing and a walled herb garden off Festival Hall’s north forecourt. Garden and wing entrances are open. X262–284/Z721–746.
 - **[South Fields Sluice Lane Cottage](Alderbridge.md#south-fields-sluice-lane-cottage)** | **Done, 20 Dec 00:03 CET** | Open across from the Sluice Garden, with a lantern-lit supper table, boot bench and red bed. Both old paths are unchanged. X415–422/Z631–637.
 
 - **[South Fields Sluice Garden](Alderbridge.md#south-fields-sluice-garden)** | **Done, 19 Dec 23:01 CET** | A shallow lined basin, oak crossing, bench and return walk are open off the unaltered field lane. The sign and loop were checked. X398–410/Z628–637.
