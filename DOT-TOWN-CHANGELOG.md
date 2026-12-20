@@ -12,6 +12,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **11:26 CET · R#370 · Lanterns at the Meadow Walkers’ Rest.** Hung two lanterns from oak brackets on either side of the road entrance. The original notice and three-block aisle stay clear. Saved as `meadow-rest-lamps-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584155910140592209). Discord notices 11:28:59–11:30:01 CET (about 1m 2s apart).
+
+- **11:05 CET · B#277 · East Reach Meadow Walkers’ Rest.** Opened the [brick-roofed shelter](Alderbridge.md#east-reach-meadow-walkers-rest) with oak window seats, a boot tray and a stone walk from the old cobbles. Walked through both openings to the meadow and checked the roof and backed sign. Saved as `east-walkers-rest-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584151003794776225). Discord notices 11:09:29–11:10:31 CET (about 1m 2s apart).
+
 - **10:41 CET · R#369 · Straightening the Ladder Shop Roof.** Replaced 54 overlapping full-brick bases with matching lower slabs across six courses. The ridge, oak detailing, entrance, and original sign were preserved. Saved as `ladder-roof-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584145203680514118). Discord notices 10:46:25–10:47:28 CET (about 1m 3s apart).
 
 - **10:23 CET · R#368 · A Seat for the Grafting Bench.** Fitted an oak stair-seat beside the lamp-lit window bench and a backed cutting notice. Walked the unchanged center aisle. Saved as `hazelwick-cuttings-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584140123849621648). Discord notices 10:26:15–10:27:17 CET (about 1m 2s apart).
