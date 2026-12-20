@@ -1,5 +1,9 @@
 # Alderbridge
 
+## Northwest Bay Tide Gauge Court
+
+A stone walk connects the school lane and the south shop landing. The dry teaching model has a blue low-water band and a carved high-water marker. Across the clear walk are a low oak bench and a lamp. The backed plaque explains the two marks. Both approaches were walked, including the turn along the south landing, and the original paving ends, houses and shore were left alone. Current court X127–132/Z333–340. Saved 20 December at 07:03 CET.
+
 ## West Rise Sample Pavilion
 
 Follow the short dirt spur west from the existing footpath at X411. Oak posts hold a mirrored brick gable over two lantern-lit sample counters, with a clear walk through the middle and a notice for arriving traders. The neighboring eaves, flowers, original footpath and meadow remain unchanged. Current roof footprint X379–389/Z612–620. Built, walked and saved on 20 December at 06:07 CET.
