@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **15:20 CET · R#375 · A Stock Rack for the Wheelwright.** Added a low oak rack for cut timber and a second apron lamp, leaving the full cart lane clear. Walked both directions and saved as `wheel-stock-final-1220`. [Report and photograph](https://discord.com/channels/1153246914788200460/1578366043691163720/1584215778851426375). Discord notices 15:26:53–15:27:55 CET (about 1m 2s apart).
+
 - **15:10 CET · B#280 · North Meadow Wheelwright’s Shop.** A tuff cart spur connects the existing lane to the oak shop, with a north hub bench, south wheel jig and glazed rear wall. Walked both work areas and kept the meadow and through lane unchanged. Saved as `north-wheel-final-1220`. [Report and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584212415158030409). Discord notices 15:13:31–15:14:33 CET (about 1m 2s apart).
 
 - **14:47 CET · R#374 · A Logbook Stand at Tide Gauge Court.** Added a backed tide log on an oak stand and a flush stone apron. The old gauge, bench, lantern and main walk are unchanged; the approach was walk-tested. Saved as `tide-logbook-final-1220`. [Report and photograph](https://discord.com/channels/1153246914788200460/1578366043691163720/1584206043700007024). Discord notices 14:48:12–14:49:14 CET (about 1m 2s apart).
