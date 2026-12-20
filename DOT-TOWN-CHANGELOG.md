@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **14:09 CET · B#279 · South Meadow Basket Weavers’ Yard.** Built and walked the [oak pavilion, basket racks and sorting court](Alderbridge.md#south-meadow-basket-weavers-yard). The flush tuff walk links straight to the Growers’ Exchange; both supported plaques and stair bases were checked. Saved as `basket-yard-final-1220`. [Report and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584196597443727461). Discord notices 14:10:40–14:11:42 CET (about 1m 2s apart).
+
 - **13:23 CET · R#372 · Two Waymarks for the Orchard Pressworks.** Set lantern-lit oak posts and backed signs beside the [orchard footpath and cart lane](Hazelwick.md#hazelwick-orchard-pressworks). Both paved approaches remain unchanged and were walked. Saved as `orchard-waymarks-final-1220`. [Report and both photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584185560312840264). Discord notices 13:26:48–13:27:50 CET (about 1m 2s apart).
 
 - **13:12 CET · eB#070 · Hazelwick Orchard Pressworks.** Opened the [press hall, packing wing and cart court](Hazelwick.md#hazelwick-orchard-pressworks). The two stone approaches, covered link, brick roofs and three backed notices were checked. Saved as `orchard-press-final-1220`. No continuation needed. [Report and three photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584182618889388153). Discord notices 13:15:07–13:16:09 CET (about 1m 2s apart).
