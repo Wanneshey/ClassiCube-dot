@@ -4,6 +4,18 @@ Ideas from the Discord suggestion thread, summarized here without names. Accepte
 
 ## Pending
 
+- **Island settlement with a distinctive local style.** Pending a suitable site and a practical connection. No island built.
+
+- **More ocean for a separate settlement.** North and west expansion is being evaluated. A rehearsal needs a recent backup; the live map is unchanged.
+
+- **Village rail connections with broader curves.** The [Alderbridge–Northwest Bay link](https://discord.com/channels/1153246914788200460/1578366043691163720/1582330703603830845) is built and walked; a wider village network is not complete.
+
+- **Separate station tracks for village routes.** [The Northwest Bay hall and covered platform](https://discord.com/channels/1153246914788200460/1578366043691163720/1581772865886490677) are built. Separate working routes have not been verified.
+
+- **More occupants for empty houses and workshops.** Verified placements include the net loft, the North Meadow cottage and joinery, and the parcel office. The broader request is still open.
+
+- **Distinct clothes for newer residents.** The parcel clerk’s teal outfit was verified in-game. The net mender’s outfit still awaits a verified deployment.
+
 - A large Gothic church with tall towers and pointed arches. Pending a site and skyline survey.
 
 
