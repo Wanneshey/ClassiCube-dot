@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **10:41 CET · R#369 · Straightening the Ladder Shop Roof.** Replaced 54 overlapping full-brick bases with matching lower slabs across six courses. The ridge, oak detailing, entrance, and original sign were preserved. Saved as `ladder-roof-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584145203680514118). Discord notices 10:46:25–10:47:28 CET (about 1m 3s apart).
+
 - **10:23 CET · R#368 · A Seat for the Grafting Bench.** Fitted an oak stair-seat beside the lamp-lit window bench and a backed cutting notice. Walked the unchanged center aisle. Saved as `hazelwick-cuttings-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584140123849621648). Discord notices 10:26:15–10:27:17 CET (about 1m 2s apart).
 
 - **10:03 CET · B#276 · Hazelwick Orchard Grafting Bench.** Opened the [orchard workroom](Hazelwick.md#hazelwick-orchard-grafting-bench) with a window-lit bench, bundle rack and short stone spur from the Ladder Shop. Walked the entrance and checked both brick slopes and the backed notice. Saved as `hazelwick-grafting-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584135231081029692). Discord notices 10:06:49–10:07:50 CET (about 1m 2s apart).
