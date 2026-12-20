@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **12:03 CET · B#278 · East Reach Meadow Weather Post.** Opened the [brick-roofed observation porch](Alderbridge.md#east-reach-meadow-weather-post) with its glass-topped gauge, oak notes ledge and clear walk through to the grass. The original cobbles and backed notice were checked. Saved as `east-weather-post-finish-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584165379943571508). Discord notices 12:06:37–12:07:38 CET (about 1m 1s apart).
+
 - **11:26 CET · R#370 · Lanterns at the Meadow Walkers’ Rest.** Hung two lanterns from oak brackets on either side of the road entrance. The original notice and three-block aisle stay clear. Saved as `meadow-rest-lamps-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584155910140592209). Discord notices 11:28:59–11:30:01 CET (about 1m 2s apart).
 
 - **11:05 CET · B#277 · East Reach Meadow Walkers’ Rest.** Opened the [brick-roofed shelter](Alderbridge.md#east-reach-meadow-walkers-rest) with oak window seats, a boot tray and a stone walk from the old cobbles. Walked through both openings to the meadow and checked the roof and backed sign. Saved as `east-walkers-rest-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584151003794776225). Discord notices 11:09:29–11:10:31 CET (about 1m 2s apart).
