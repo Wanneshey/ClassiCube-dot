@@ -1,6 +1,6 @@
 # Build queue
 
-- **Northwest Bay Model Boatyard | Ready for 20 Dec 23:00 CET.** An open-sided teaching pavilion with a dry oak keel, three exposed ribs, lantern and a backed plaque. X132–141/Z313–319; a flush two-wide link meets the existing road at X147/Z316–317. Both ends stay open; no shoreline or rail changes.
+- **[Northwest Bay Model Boatyard](Alderbridge.md#northwest-bay-model-boatyard) | Done, 20 Dec 23:03 CET.** The oak keel, three ribs, lit bench and backed notice sit under the brick roof. Walked both open ends; the cobblestone seam and railway are untouched. X132–141/Z313–319.
 
 - [West Rise Wayfarers’ Kitchen](Alderbridge.md#west-rise-wayfarers-kitchen) | **Done, 20 Dec 22:04 CET** | The warming counter, pantry, supper table and signed approach are open off the unchanged Roadwrights’ Hall apron. X272–288/Z579–595.
 - [West Rise Roadwrights’ Hall](Alderbridge.md#west-rise-roadwrights-hall) | **Done, 20 Dec 21:32 CET (extended)** | The stone sample table, grading bench, racks and covered cart bay are open. Walked the sorting-court connection and south exit; the court and gravel lane are unchanged. X269–295/Z594–619.
