@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **10:03 CET · B#276 · Hazelwick Orchard Grafting Bench.** Opened the [orchard workroom](Hazelwick.md#hazelwick-orchard-grafting-bench) with a window-lit bench, bundle rack and short stone spur from the Ladder Shop. Walked the entrance and checked both brick slopes and the backed notice. Saved as `hazelwick-grafting-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584135231081029692). Discord notices 10:06:49–10:07:50 CET (about 1m 2s apart).
+
 - **09:21 CET · R#367 · A Sign for the South Road Map Room.** Added a road-facing notice on the existing dark oak post. The indoor color key, model, roof and walkway remain unchanged. Saved as `south-road-map-room-notice-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584125241683218483). Discord notices 09:27:07–09:28:09 CET (1m 2s apart).
 
 - **09:09 CET · eB#069 · South Meadow Growers’ Exchange.** Opened the [weighing hall and demonstration court](Alderbridge.md#south-meadow-growers-exchange), with a shaded seed table, raised wheat bed and a separate pickup counter. Walked both routes and checked both brick slopes, aisle and notices. Saved as `grower-exchange-final-1220`. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584122652338032790). Discord notices 09:16:48–09:17:51 CET (1m 3s apart).
