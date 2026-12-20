@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **02:05 CET · B#270 · South Fields Ditchkeeper’s Store.** Opened the [brick-roofed store](Alderbridge.md#south-fields-ditchkeepers-store), dry drain model and supply shelves. Walked the stone spur, checked both slab-backed stair slopes and the plaque, and preserved the original lane and basin. Saved as `ditchkeeper-store-complete-1220`.
+
 - **01:20 CET · R#356 · A Lantern on the Infirmary Walk.** Set a backed oak waymark and lantern on carved tuff beside the stone lane from Festival Hall. Both lanes stayed clear and were walked. Saved as `haz-infirmary-waymark-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584004335845646346).
 - **01:12 CET · eB#067 · Hazelwick Orchard Infirmary.** Opened the [timber ward, preparation wing and walled herb garden](Hazelwick.md#hazelwick-orchard-infirmary). Walked the civic approach, ward and garden loop, checked both backed plaques and saved as `haz-infirmary-final-1220`. [Report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1584001340198092982).
 
