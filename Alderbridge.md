@@ -1,5 +1,9 @@
 # Alderbridge
 
+## West Rise Sample Pavilion
+
+Follow the short dirt spur west from the existing footpath at X411. Oak posts hold a mirrored brick gable over two lantern-lit sample counters, with a clear walk through the middle and a notice for arriving traders. The neighboring eaves, flowers, original footpath and meadow remain unchanged. Current roof footprint X379–389/Z612–620. Built, walked and saved on 20 December at 06:07 CET.
+
 ## North Meadow Relay Inn and Stable Court
 
 From the Bell Court, take the three-wide stone walk east to the tall brick-gabled inn. There is a key counter, two lantern-lit bedrooms and a common room with window tables and a hearth seat. The lower stable beyond the east door has two stocked bays, with hitch rails and a bench in its court. The south door joins the Carters’ Meal Room’s original stone landing via a separate walk. Both approaches, the stable aisle and three signs were checked. Inn X732–750/Z185–203; stable X751–765/Z178–188. The meadow stays open. Saved 20 December at 05:05 CET.
