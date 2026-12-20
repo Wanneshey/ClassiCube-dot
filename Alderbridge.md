@@ -1,5 +1,9 @@
 # Alderbridge
 
+## West Rise Stone Sorting Court
+
+The Survey Hall’s south walk now branches to two covered oak sorting benches and an open apron, with bays for cobble and cut tuff. A lantern lights the barrow passage and a backed sign marks the court. The gravel lane and original tuff seam remain unchanged. Plot X295–308 / Z601–611. Walked and saved as `stone-court-final-1220` on 20 December 2026.
+
 ## North Meadow Harness Stand
 
 The open shelter on the wheelwright’s spur has carved tuff feet, twin oak work benches and a hanging lantern under a stepped brick roof. The lane through it was walked from the old seam to the open north end; the neighbor’s entrance and grass buffer remain clear. Plot X735–741 / Z209–215. Saved as `harness-stand-final-1220` on 20 December 2026.
