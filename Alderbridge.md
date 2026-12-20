@@ -1,5 +1,9 @@
 # Alderbridge
 
+## East Reach Meadow Gate Gallery
+
+At the south end of the stone lane, an oak-framed gallery gives walkers shelter without blocking the meadow. Both open doorways line up. There is a lantern-lit oak bench on one side and an inlaid route table with a readable key on the other. The three original tuff blocks at the lane end were preserved. Walked through both doors, read both plaques and checked the paired brick stair roof. X777–785 / Z659–666. Saved 20 December at 04:01 CET.
+
 
 ## South Fields Scale Stand
 
