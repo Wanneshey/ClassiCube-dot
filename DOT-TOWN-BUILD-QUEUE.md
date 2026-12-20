@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Reach Meadow Walkers’ Rest** | **Ready, 20 Dec 11:00 CET** | A roofed rest with side seats and a boot tray, reached by a measured stone spur off the existing cobblestone road. The center stays open and the northern meadow verge stays unpaved. X787–797/Z669–678.
+
 - **[Hazelwick Orchard Grafting Bench](Hazelwick.md#hazelwick-orchard-grafting-bench)** | **Done, 20 Dec 10:03 CET** | The lit window bench, bundle rack and backed sign are open off a walked stone spur. The Ladder Shop landing, Seedling Terrace and meadow are unchanged. X80–88/Z675–683.
 
 - **[South Meadow Growers’ Exchange](Alderbridge.md#south-meadow-growers-exchange)** | **Done, 20 Dec 09:09 CET** | The weighing hall, pickup shelf, shaded sample table and raised wheat bed are open. Walked both the old north lane and the Seed-Drying House approach. The meadow stays open.
