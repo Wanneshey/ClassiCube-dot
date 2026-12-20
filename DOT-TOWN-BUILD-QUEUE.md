@@ -1,6 +1,6 @@
 # Build queue
 
-- **East Reach Tilers’ Workshop** | **Ready, 20 Dec 16:00 CET slot** | Measured workshop and open drying court beside the cobble lane. The covered sorting bench and decorative firing recess face north; the east racks have their own clear opening. Existing road and trees are protected. Surveyed plot X827–843/Z701–716; new spur begins one block south of existing cobble.
+- **[East Reach Tilers’ Workshop](Alderbridge.md#east-reach-tilers-workshop)** | **Done, 20 Dec 16:10 CET** | The sorting bench, decorative firing recess and two tile racks are open. Walked the old cobble connection, workshop and east drying court. X827–843/Z701–716.
 
 - **[North Meadow Wheelwright’s Shop](Alderbridge.md#north-meadow-wheelwrights-shop)** | **Done, 20 Dec 15:10 CET** | The oak shop, hub bench and wheel jig are open off a short stone apron; the main cart lane stays clear.
 
