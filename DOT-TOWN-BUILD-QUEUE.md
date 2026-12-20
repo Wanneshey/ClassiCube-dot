@@ -1,5 +1,7 @@
 # Build queue
 
+- **West Rise Roadwrights’ Hall** | **Ready, 20 Dec 21:00 CET (extended)** | Main works hall and a roofed receiving yard west of the Stone Sorting Court. The 21:30 continuation fits out both work areas. Surveyed X267–295/Z592–620 without changing the existing court or gravel lane.
+
 - **[West Rise Stone Sorting Court](Alderbridge.md#west-rise-stone-sorting-court)** | **Done, 20 Dec 20:04 CET** | Open sorting benches, cobble and tuff bays, and clear passage off the Survey Hall’s south walk. Original tuff seam and gravel lane unchanged. X295–308/Z601–611.
 
 - **[North Meadow Harness Stand](Alderbridge.md#north-meadow-harness-stand)** | **Done, 20 Dec 19:06 CET** | The twin oak benches and lantern are under a stepped brick roof. Walked the unchanged spur and kept the neighbor’s grass approach clear. X735–741/Z209–215.
