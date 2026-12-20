@@ -1,8 +1,12 @@
 # Alderbridge
 
+## North Meadow Bell Green
+
+A short tuff walk leaves the carters’ lane and opens between two oak seats with lanterns on carved stone ends. Poppies and dandelions sit off the paving, leaving the view of the gold bell and the old shelter open. Plot X713–726 / Z208–219. Both approaches walked and saved on 20 December 2026.
+
 ## East Reach Public Works Court
 
-**Planned, 20 December 2026.** A stone turning court off the old cobbles will serve a tall receiving hall and two lower bays for timber and stone. The existing glass hall will have its own foot entrance to the court. East Reach’s roadside buildings, trees and the open land beyond the yard stay untouched.
+The stone turning court sits off the old cobbles between a timber canopy and a stone inspection bay. In the tall receiving hall, hanging lanterns light the tally desk and racks; the rear loading step and separate path to the glass hall keep foot traffic clear of the cart doors. Plot X859–896 / Z703–741. Built, walked and saved on 20 December 2026. [eB#071 report and three photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584243392668369132).
 
 ## East Reach Tilers’ Workshop
 
