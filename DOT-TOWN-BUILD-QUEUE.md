@@ -1,5 +1,6 @@
 # Build queue
 
+- **North Meadow Relay Inn and Stable Court** | **Ready, 20 Dec 05:00 CET, expanded** | A tall gabled inn with two overnight rooms and a lower stable off a shared court. Both the Bell Court and Carters’ Meal Room approaches were surveyed. Meadow stays open.
 - **[East Reach Meadow Gate Gallery](Alderbridge.md#east-reach-meadow-gate-gallery)** | **Done, 20 Dec 04:01 CET** | The oak bench, route table and both plaques are saved. The through walk from the original paving to the meadow is clear. X777–785/Z659–666.
 - **[Hazelwick Infirmary Guest Cottage](Hazelwick.md#hazelwick-infirmary-guest-cottage)** | **Done, 20 Dec 03:06 CET** | The furnished overnight room and stone spur are open. Walked the entry and checked the roof and plaque; the infirmary lane stays clear. X250–258/Z712–719.
 - **[South Fields Ditchkeeper’s Store](Alderbridge.md#south-fields-ditchkeepers-store)** | **Done, 20 Dec 02:05 CET** | Dry drain display and supply shelves beside a measured stone spur off Sluice Lane. Walked the entrance and checked the roof and plaque; the basin and dirt lane remain unchanged. X390–398/Z634–642.
