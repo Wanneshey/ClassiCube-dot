@@ -1,5 +1,9 @@
 # Alderbridge
 
+## North Meadow Wheelwright’s Shop
+
+Take the tuff cart spur east from the lane beside the Carters’ Meal Room. Oak posts and a stepped brick roof cover a north-facing hub bench and an upright wooden wheel jig with a stone hub. The three-wide entrance lines up with the central aisle, and the rear window overlooks open meadow. Plot X744–755 / Z212–222; the main lane and meadow buffer are unchanged. Built, walked through both work areas, and saved on 20 December 2026. [B#280 report and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584212415158030409).
+
 ## South Meadow Growers’ Exchange
 
 From the old north lane, take the stone spur through the brick-roofed hall. Seed sacks can also come in from the Seed-Drying House on the east walk. Oak trusses carry two lanterns over the weighing stand and separate pickup counter. The south doors lead to a covered sample table and a small raised bed of wheat; beyond them, the meadow stays open. Main plot X458–473 / Z697–718. Built, walked from both routes, and saved 20 December 2026 at 09:09 CET.
