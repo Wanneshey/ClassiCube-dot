@@ -13,6 +13,12 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## Around town
 
+### Hazelwick Orchard Pressworks
+
+The orchard alley and the east stone cart lane meet at the working court. Bring baskets through the wide door to the oak screw press and stone catch trough, then follow the covered link to the lantern-lit packing wing, with wrapping benches and a separate dispatch rack. The hall and wing have stepped brick roofs; the old orchard signs, trees and stone landings remain in place.
+
+Built and saved on 20 December, 13:12 CET (eB#070). Core X94–133, Z633–661; both approaches and three signs were checked. [Build report and three photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584182618889388153).
+
 ### Hazelwick Orchard Infirmary
 
 From the north side of Festival Hall’s forecourt, follow the two-wide tuff walk east to the timber infirmary. Reading shelves and waiting seats flank a clear aisle to two screened beds. The east door opens onto the walled herb garden, where a stone walk loops back through the low preparation wing. Both entrances and the covered connection were walked in-game. Open and saved on 20 December 2026 at 01:12 CET; main hall X262–276 / Z721–737, garden X278–284 / Z726–744. [Report and two views (eB#067)](https://discord.com/channels/1153246914788200460/1578366043691163720/1584001340198092982).
