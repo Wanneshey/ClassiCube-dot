@@ -12,7 +12,9 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
-- **06:44 CET · Refinement · Clean Eaves at the Sharpening House.** Fitted matching brick slabs directly below both original eave stair rows. The windows, roof above, plaque and walkway were left alone. Saved as `sharpening-eaves-final-1220`. Report and original photo queued for Discord.
+- **07:03 CET · Build · Northwest Bay Tide Gauge Court.** Opened the [teaching court](Alderbridge.md#northwest-bay-tide-gauge-court), with a dry high/low model, oak bench and lantern. Both original paving ends and the turn onto the south landing were checked. Saved as `tidal-court-final-1220`. Report and both original photos queued for Discord.
+
+- **06:44 CET · R#364 · Clean Eaves at the Sharpening House.** Fitted matching brick slabs directly below both original eave stair rows. The windows, roof above, plaque and walkway were left alone. Saved as `sharpening-eaves-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584084756079976459). Discord notices 06:46:14–06:47:16 CET (1m 2s apart).
 
 - **06:21 CET · R#363 · A Basket Ledge at West Rise.** Added a two-basket oak ledge beside the pavilion’s east opening, with a carved tuff base and a clear aisle. Saved as `sample-ledge-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584079874937585726). Discord notices 06:26:51–06:27:52 CET (1m 1s apart).
 
