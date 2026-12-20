@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **17:22 CET · R#379 · Cart Lines at the Works Court.** Added two flush strips of carved tuff aligned with the receiving door. Saved as `works-cart-lines-final-1220`. [Report and photograph](https://discord.com/channels/1153246914788200460/1578366043691163720/1584245889050877952).
+- **17:12 CET · eB#071 · East Reach Public Works Court.** Opened the receiving hall, sheltered work bays and separate glass hall footway. Walked both entrances and the loading exit; saved as `east-works-final-1220`. [Report and three photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584243392668369132).
 - **16:40 CET · R#378 · A Pickup Shelf for the Tilers.** Added a low oak tile shelf on a tuff footing off the stone approach. Walked the unchanged three-wide lane and saved as `tilers-pickup-final-1220`. [Report and photograph](https://discord.com/channels/1153246914788200460/1578366043691163720/1584235913964425407). Discord notices 16:46:54–16:47:56 CET.
 - **16:20 CET · R#377 · Gable Vents for the Tilers’ Workshop.** Fitted matching half-height vents on both gables without changing the brick courses, side door or drying court. Checked both elevations and walked the opening. Saved as `tilers-vents-final-1220`. [Report and both photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584233386564788234). Discord notices 16:36:52–16:37:53 CET.
 
