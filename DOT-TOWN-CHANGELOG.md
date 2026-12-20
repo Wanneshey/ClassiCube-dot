@@ -12,6 +12,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **13:12 CET · eB#070 · Hazelwick Orchard Pressworks.** Opened the [press hall, packing wing and cart court](Hazelwick.md#hazelwick-orchard-pressworks). The two stone approaches, covered link, brick roofs and three backed notices were checked. Saved as `orchard-press-final-1220`. No continuation needed. [Report and three photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584182618889388153). Discord notices 13:15:07–13:16:09 CET (about 1m 2s apart).
+
+- **12:40 CET · R#371 · A Notice at the Weather Post.** Mounted a weather note over the oak ledge. The gauge, cobbles and open walk through to the meadow remain unchanged. Saved as `meadow-weather-notes-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584175466028474588). Discord notices 12:46:42–12:47:43 CET (about 1m 1s apart).
+
 - **12:03 CET · B#278 · East Reach Meadow Weather Post.** Opened the [brick-roofed observation porch](Alderbridge.md#east-reach-meadow-weather-post) with its glass-topped gauge, oak notes ledge and clear walk through to the grass. The original cobbles and backed notice were checked. Saved as `east-weather-post-finish-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584165379943571508). Discord notices 12:06:37–12:07:38 CET (about 1m 1s apart).
 
 - **11:26 CET · R#370 · Lanterns at the Meadow Walkers’ Rest.** Hung two lanterns from oak brackets on either side of the road entrance. The original notice and three-block aisle stay clear. Saved as `meadow-rest-lamps-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584155910140592209). Discord notices 11:28:59–11:30:01 CET (about 1m 2s apart).
