@@ -12,7 +12,9 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
-- **05:05 CET · Expanded Build · North Meadow Relay Inn and Stable Court.** Opened the [inn and stable court](Alderbridge.md#north-meadow-relay-inn-and-stable-court), with two furnished bedrooms, an inn hearth, covered stable bays and hitch rails. Walked both existing connections and checked all three signs and both roofs. Saved as `relay-inn-final-1220`. No continuation needed.
+- **05:20 CET · Refinement · Two Signs on the Infirmary Walk.** Mounted the waymark and ward plaque flush to their oak posts. Both texts and the stone walk are unchanged. Saved as `infirmary-signs-final-1220`.
+
+- **05:05 CET · eB#068 · North Meadow Relay Inn and Stable Court.** Opened the [inn and stable court](Alderbridge.md#north-meadow-relay-inn-and-stable-court), with two furnished bedrooms, an inn hearth, covered stable bays and hitch rails. Walked both existing connections and checked all three signs and both roofs. Saved as `relay-inn-final-1220`. No continuation needed. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584060093190639646). Discord notices 05:08:15–05:09:16 CET (1m 2s apart).
 
 - **04:40 CET · R#361 · The Guest Cottage Nameboard.** Mounted the [cottage sign](Hazelwick.md#hazelwick-infirmary-guest-cottage) flush with the oak post without changing the text, seat or route. Saved as `guest-plaque-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584055195808169994). Discord notices 04:48:46–04:49:49 CET (1m 2s apart).
 
