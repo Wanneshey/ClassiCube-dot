@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **16:10 CET · B#281 · East Reach Tilers’ Workshop.** Joined the old cobble lane to a brick-roofed sorting room, decorative firing recess and a separate drying court with two racks. Both doors and the original road seam were checked on foot. Saved as `east-tilers-final-1220`. [Report and three photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584227336188858419). Discord notices 16:12:49–16:13:50 CET (about 1m 2s apart).
+
 - **15:40 CET · R#376 · A Resting Bay at West Rise Sample Pavilion.** Added a recessed oak bench and a carved tuff lantern stand off the unchanged dirt path. Walked the pocket and original route through the pavilion. Saved as `west-rise-bench-final-1220`. [Report and photograph](https://discord.com/channels/1153246914788200460/1578366043691163720/1584220718843957248). Discord notices 15:46:30–15:47:33 CET (about 1m 3s apart).
 
 - **15:20 CET · R#375 · A Stock Rack for the Wheelwright.** Added a low oak rack for cut timber and a second apron lamp, leaving the full cart lane clear. Walked both directions and saved as `wheel-stock-final-1220`. [Report and photograph](https://discord.com/channels/1153246914788200460/1578366043691163720/1584215778851426375). Discord notices 15:26:53–15:27:55 CET (about 1m 2s apart).
