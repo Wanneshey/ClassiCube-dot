@@ -1,5 +1,9 @@
 # Alderbridge
 
+## West Rise Roadwrights’ Hall
+
+The sorting court’s stone apron leads west to a steep brick-roofed hall and a smaller covered receiving bay. Indoors, rough stone, cobble and cut tuff sit side by side on the sample table; the grading bench and two storage racks stay clear of both doors. Two paving swatches are set into the forecourt, and the south exit opens to a short stone landing. Plot X269–295 / Z594–619. Walked both routes and saved on 20 December 2026.
+
 ## West Rise Stone Sorting Court
 
 The Survey Hall’s south walk now branches to two covered oak sorting benches and an open apron, with bays for cobble and cut tuff. A lantern lights the barrow passage and a backed sign marks the court. The gravel lane and original tuff seam remain unchanged. Plot X295–308 / Z601–611. Walked and saved as `stone-court-final-1220` on 20 December 2026.
