@@ -1,5 +1,7 @@
 # Build queue
 
+- **South Meadow Seed-Drying House** | **Ready, 20 Dec 08:00 CET slot** | Paired drying racks and a three-wide entrance centered on the measured tuff walk. Small brick-gabled footprint X476–486/Z697–703; keep the adjacent meadow and existing paving intact.
+
 - **[Northwest Bay Tide Gauge Court](Alderbridge.md#northwest-bay-tide-gauge-court)** | **Done, 20 Dec 07:03 CET** | The high/low model, oak bench and sign are open. Walked the link from the school lane to the old south landing without changing either paving end. X127–132/Z333–340.
 
 - **[West Rise Sample Pavilion](Alderbridge.md#west-rise-sample-pavilion)** | **Done, 20 Dec 06:07 CET** | The counters, brick gable, lanterns and backed notice are open off the original footpath. The original lane and neighbors are unchanged. X379–389/Z612–620.
