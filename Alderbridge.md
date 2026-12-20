@@ -4,6 +4,10 @@
 
 From the old north lane, take the stone spur through the brick-roofed hall. Seed sacks can also come in from the Seed-Drying House on the east walk. Oak trusses carry two lanterns over the weighing stand and separate pickup counter. The south doors lead to a covered sample table and a small raised bed of wheat; beyond them, the meadow stays open. Main plot X458–473 / Z697–718. Built, walked from both routes, and saved 20 December 2026 at 09:09 CET.
 
+## South Meadow Basket Weavers’ Yard
+
+The stone walk behind the Growers’ Exchange now leads between an open sorting court and a timber pavilion. Split rods go on the rack opposite the lantern-lit oak weaving bench; finished hampers have a separate stand across the walk. The brick steps sit on true slab bases on both roof faces. Both backed notices and the complete route from the Exchange through the workshop and back were checked on foot. Yard X453–472 / Z722–737; accessible from X465–467 at the Exchange’s rear apron. Built and saved 20 December 2026.
+
 ## Northwest Bay Tide Gauge Court
 
 A stone walk connects the school lane and the south shop landing. The dry teaching model has a blue low-water band and a carved high-water marker. Across the clear walk are a low oak bench and a lamp. The backed plaque explains the two marks. Both approaches were walked, including the turn along the south landing, and the original paving ends, houses and shore were left alone. Current court X127–132/Z333–340. Saved 20 December at 07:03 CET.
