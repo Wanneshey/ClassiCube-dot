@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **10:23 CET · R#368 · A Seat for the Grafting Bench.** Fitted an oak stair-seat beside the lamp-lit window bench and a backed cutting notice. Walked the unchanged center aisle. Saved as `hazelwick-cuttings-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584140123849621648). Discord notices 10:26:15–10:27:17 CET (about 1m 2s apart).
+
 - **10:03 CET · B#276 · Hazelwick Orchard Grafting Bench.** Opened the [orchard workroom](Hazelwick.md#hazelwick-orchard-grafting-bench) with a window-lit bench, bundle rack and short stone spur from the Ladder Shop. Walked the entrance and checked both brick slopes and the backed notice. Saved as `hazelwick-grafting-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584135231081029692). Discord notices 10:06:49–10:07:50 CET (about 1m 2s apart).
 
 - **09:21 CET · R#367 · A Sign for the South Road Map Room.** Added a road-facing notice on the existing dark oak post. The indoor color key, model, roof and walkway remain unchanged. Saved as `south-road-map-room-notice-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584125241683218483). Discord notices 09:27:07–09:28:09 CET (1m 2s apart).
