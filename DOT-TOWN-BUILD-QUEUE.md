@@ -1,5 +1,7 @@
 # Build queue
 
+- **North Meadow Harness Stand** | **Ready, 20 Dec 19:00 CET** | Open work shelter with a strap rail and brushing bench off the wheelwright’s existing spur. Surveyed X735–741/Z209–216; the old lane, doors and meadow remain open.
+
 - **[North Meadow Bell Green](Alderbridge.md#north-meadow-bell-green)** | **Done, 20 Dec 18:05 CET** | Two low oak seats, lanterns and flowers frame a clear view of the bell. The old lane and shelter are unchanged. X713–726/Z208–219.
 
 - **[East Reach Public Works Court](Alderbridge.md#east-reach-public-works-court)** | **Done, 20 Dec 17:12 CET (extended)** | The receiving hall, timber canopy, stone bay and separate glass hall walk are open. X859–896/Z703–741.
