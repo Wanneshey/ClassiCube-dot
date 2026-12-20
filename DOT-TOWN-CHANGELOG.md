@@ -12,6 +12,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+## 23:03 CET · B#286 · Northwest Bay Model Boatyard
+
+Three oak ribs and a cutaway keel sit under an open brick pavilion off the school road. Walked both ends and checked the notice; the cobbles, shore and railway were untouched. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584331554501566656).
+
 ## 22:04 CET · B#285 · West Rise Wayfarers’ Kitchen
 
 A warm stop off the West Rise road, with a brick warming counter, a long supper table and a clear aisle for carrying food. The kitchen, approach and both roof slopes were checked in-game and saved. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584316605578346639).
