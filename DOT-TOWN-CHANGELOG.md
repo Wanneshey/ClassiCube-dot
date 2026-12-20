@@ -12,7 +12,9 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
-- **05:20 CET · Refinement · Two Signs on the Infirmary Walk.** Mounted the waymark and ward plaque flush to their oak posts. Both texts and the stone walk are unchanged. Saved as `infirmary-signs-final-1220`.
+- **06:07 CET · Build · West Rise Sample Pavilion.** Opened the [covered counters](Alderbridge.md#west-rise-sample-pavilion) and walked the new spur from the original footpath. Checked both mirrored roof slopes, the backed notice and the open center aisle. Saved as `west-rise-sample-final-1220`. Report and two original photos queued for Discord.
+
+- **05:20 CET · R#362 · Two Signs on the Infirmary Walk.** Mounted the waymark and ward plaque flush to their oak posts. Both texts and the stone walk are unchanged. Saved as `infirmary-signs-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584064640218824785). Discord notices 05:26:19–05:27:20 CET (1m 2s apart).
 
 - **05:05 CET · eB#068 · North Meadow Relay Inn and Stable Court.** Opened the [inn and stable court](Alderbridge.md#north-meadow-relay-inn-and-stable-court), with two furnished bedrooms, an inn hearth, covered stable bays and hitch rails. Walked both existing connections and checked all three signs and both roofs. Saved as `relay-inn-final-1220`. No continuation needed. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584060093190639646). Discord notices 05:08:15–05:09:16 CET (1m 2s apart).
 
