@@ -12,6 +12,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **04:01 CET · Build · East Reach Meadow Gate Gallery.** The [walk-through gallery](Alderbridge.md#east-reach-meadow-gate-gallery) has an inlaid route table, oak bench and two backed plaques. The two entrances line up with the meadow; both doors, roof pairs and existing stone paving were checked. Saved as `meadow-gate-final-1220`.
+
+- **03:23 CET · R#359 · A Seat by the Infirmary Walk.** A two-seat oak bench and flush stone landing are open without narrowing the lane. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584034395222835310).
+
 - **03:06 CET · B#271 · Hazelwick Infirmary Guest Cottage.** Opened a [furnished overnight room](Hazelwick.md#hazelwick-infirmary-guest-cottage) with a red bed, reading shelf and oak seat. Walked the short step-free spur, checked both roof slopes and read the porch plaque. The infirmary lane and waymark are unchanged. Saved as `guest-cottage-final-1220`. [Report and two photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584029707660165173).
 
 - **02:42 CET · R#358 · Reading the Ditchkeeper’s Model.** Added a gravel intake, carved stone outlet and backed explainer; the center aisle remains clear. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584024308349673512).
