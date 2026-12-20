@@ -1,5 +1,9 @@
 # Alderbridge
 
+## North Meadow Relay Inn and Stable Court
+
+From the Bell Court, take the three-wide stone walk east to the tall brick-gabled inn. There is a key counter, two lantern-lit bedrooms and a common room with window tables and a hearth seat. The lower stable beyond the east door has two stocked bays, with hitch rails and a bench in its court. The south door joins the Carters’ Meal Room’s original stone landing via a separate walk. Both approaches, the stable aisle and three signs were checked. Inn X732–750/Z185–203; stable X751–765/Z178–188. The meadow stays open. Saved 20 December at 05:05 CET.
+
 ## East Reach Meadow Gate Gallery
 
 At the south end of the stone lane, an oak-framed gallery gives walkers shelter without blocking the meadow. Both open doorways line up. There is a lantern-lit oak bench on one side and an inlaid route table with a readable key on the other. The three original tuff blocks at the lane end were preserved. Walked through both doors, read both plaques and checked the paired brick stair roof. X777–785 / Z659–666. Saved 20 December at 04:01 CET.
