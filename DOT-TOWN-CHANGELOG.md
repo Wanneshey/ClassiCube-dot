@@ -12,9 +12,13 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
-- **08:05 CET · Build · South Meadow Seed-Drying House.** Opened the [seed house](Alderbridge.md#south-meadow-seed-drying-house) with paired drying racks, a hanging lantern and a mirrored brick stair roof. Walked both directions from the preserved tuff passage and read the plaque. Saved as `seed-house-final-1220`. Report and both original photos queued for Discord.
+- **09:09 CET · Extended Build · South Meadow Growers’ Exchange.** Opened the [weighing hall and demonstration court](Alderbridge.md#south-meadow-growers-exchange), with a shaded seed table, raised wheat bed and a separate pickup counter. Walked both routes and checked both brick slopes, aisle and notices. Saved as `grower-exchange-final-1220`. Report and three original photos queued for Discord.
 
-- **07:40 CET · Refinement · A Clearer Tide Gauge Plaque.** Turned the existing oak plaque toward the school walk without changing its wording, tide model or three-wide route. Saved as `tidal-plaque-final-0740`. Report and photo queued.
+- **08:45 CET · R#366 · A Lantern at the Seed House Door.** Hung a lantern from an oak beam on the approach; the original lane, sign and roof remain unchanged. Saved as `seed-door-lamp-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584117954872872960). Discord notices 08:58:10–08:59:11 CET (1m 2s apart).
+
+- **08:05 CET · B#275 · South Meadow Seed-Drying House.** Opened the [seed house](Alderbridge.md#south-meadow-seed-drying-house) with paired drying racks, a hanging lantern and a mirrored brick stair roof. Walked both directions from the preserved tuff passage and read the plaque. Saved as `seed-house-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584108133301747806). Discord notices 08:19:08–08:20:10 CET (1m 1s apart).
+
+- **07:40 CET · R#365 · A Clearer Tide Gauge Plaque.** Turned the existing oak plaque toward the school walk without changing its wording, tide model or three-wide route. Saved as `tidal-plaque-final-0740`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584100035162013777). Discord notices 07:46:56–07:47:59 CET (about 1m 3s apart).
 
 - **07:03 CET · B#274 · Northwest Bay Tide Gauge Court.** Opened the [teaching court](Alderbridge.md#northwest-bay-tide-gauge-court), with a dry high/low model, oak bench and lantern. Both original paving ends and the turn onto the south landing were checked. Saved as `tidal-court-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584089880869478501). Discord notices 07:06:37–07:07:38 CET (1m 2s apart).
 
