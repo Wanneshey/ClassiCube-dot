@@ -12,7 +12,9 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
-- **09:09 CET · Extended Build · South Meadow Growers’ Exchange.** Opened the [weighing hall and demonstration court](Alderbridge.md#south-meadow-growers-exchange), with a shaded seed table, raised wheat bed and a separate pickup counter. Walked both routes and checked both brick slopes, aisle and notices. Saved as `grower-exchange-final-1220`. Report and three original photos queued for Discord.
+- **09:21 CET · R#367 · A Sign for the South Road Map Room.** Added a road-facing notice on the existing dark oak post. The indoor color key, model, roof and walkway remain unchanged. Saved as `south-road-map-room-notice-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584125241683218483). Discord notices 09:27:07–09:28:09 CET (1m 2s apart).
+
+- **09:09 CET · eB#069 · South Meadow Growers’ Exchange.** Opened the [weighing hall and demonstration court](Alderbridge.md#south-meadow-growers-exchange), with a shaded seed table, raised wheat bed and a separate pickup counter. Walked both routes and checked both brick slopes, aisle and notices. Saved as `grower-exchange-final-1220`. [Report and three photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584122652338032790). Discord notices 09:16:48–09:17:51 CET (1m 3s apart).
 
 - **08:45 CET · R#366 · A Lantern at the Seed House Door.** Hung a lantern from an oak beam on the approach; the original lane, sign and roof remain unchanged. Saved as `seed-door-lamp-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584117954872872960). Discord notices 08:58:10–08:59:11 CET (1m 2s apart).
 
