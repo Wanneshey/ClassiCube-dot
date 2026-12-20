@@ -1,5 +1,7 @@
 # Build queue
 
+- **East Reach Meadow Weather Post** | **Ready, 20 Dec 12:00 CET slot** | Open-sided brick-roofed porch with a rain display and notes ledge. Surveyed plot X803–813/Z678–685, six grass blocks for the approach and twelve original cobbles to preserve. Keep the three-wide route to the meadow open.
+
 - **[East Reach Meadow Walkers’ Rest](Alderbridge.md#east-reach-meadow-walkers-rest)** | **Done, 20 Dec 11:05 CET** | Open from the cobblestone spur through to the grass. The boot tray, lantern-lit side seats and backed notice were checked. X787–797/Z669–678.
 
 - **[Hazelwick Orchard Grafting Bench](Hazelwick.md#hazelwick-orchard-grafting-bench)** | **Done, 20 Dec 10:03 CET** | The lit window bench, bundle rack and backed sign are open off a walked stone spur. The Ladder Shop landing, Seedling Terrace and meadow are unchanged. X80–88/Z675–683.
