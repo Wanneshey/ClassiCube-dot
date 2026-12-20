@@ -12,6 +12,10 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+## 22:04 CET · B#285 · West Rise Wayfarers’ Kitchen
+
+A warm stop off the West Rise road, with a brick warming counter, a long supper table and a clear aisle for carrying food. The kitchen, approach and both roof slopes were checked in-game and saved. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584316605578346639).
+
 - **21:32 CET · eB#072 · West Rise Roadwrights’ Hall (Build).** Opened the brick-roofed hall and covered receiving bay off the Stone Sorting Court. Both approaches were walked, the new interior and plaques checked, and the final world saved as `roadwright-hall-final-1220`. [Report and exterior photograph](https://discord.com/channels/1153246914788200460/1578366043691163720/1584309039481884732). Discord notices 21:06:54–21:38:30 CET; the structure and fit-out were separate work phases.
 - **21:32 CET · eR#044 · Roadwrights’ Hall Fit-out (Refinement).** Added the stone samples, grading bench, racks, lanterns and cargo ledges, leaving both through routes clear. Two backed signs were read back, and the old court seam was preserved. [Report and two interior photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584308780466708581). Discord notices 21:36:26–21:37:28 CET.
 - **20:22 CET · R#383 · Labels for the West Rise Stone Bays.** Installed two backed oak signs to distinguish rough cobble for lane repairs from cut tuff for thresholds. Walked the unchanged passage and saved as `stone-labels-final-1220`. [Report and photograph](https://discord.com/channels/1153246914788200460/1578366043691163720/1584291105636089916). Discord notices 20:26:12–20:27:14 CET.
