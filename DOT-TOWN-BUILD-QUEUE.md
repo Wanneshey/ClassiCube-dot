@@ -1,5 +1,7 @@
 # Build queue
 
+- **Hazelwick Orchard Pressworks** | **Ready, 20 Dec 13:00 CET expanded run** | Tall timber press hall, lower packing wing and an open cart court on the meadow north of Hazelwick’s orchard. The measured east lane meets existing stone paving; the orchard walk will route around existing signs and trees. X94–133/Z633–661.
+
 - **[East Reach Meadow Weather Post](Alderbridge.md#east-reach-meadow-weather-post)** | **Done, 20 Dec 12:03 CET** | Glass-topped gauge, oak notes ledge and clear walk through to the grass. Twelve original cobbles and both roof slopes checked. X803–813/Z678–685.
 
 - **[East Reach Meadow Walkers’ Rest](Alderbridge.md#east-reach-meadow-walkers-rest)** | **Done, 20 Dec 11:05 CET** | Open from the cobblestone spur through to the grass. The boot tray, lantern-lit side seats and backed notice were checked. X787–797/Z669–678.
