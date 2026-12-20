@@ -1,6 +1,6 @@
 # Build queue
 
-- **Northwest Bay Tide Gauge Court** | **Ready, 20 Dec 07:00 CET** | Open teaching court, with a dry high/low water model and a bench beside a straight walk connecting the school lane and the existing south landing. Checked courtyard X127–132/Z333–340 and link X128–130/Z332–351. Preserve both paving ends and all neighboring eaves.
+- **[Northwest Bay Tide Gauge Court](Alderbridge.md#northwest-bay-tide-gauge-court)** | **Done, 20 Dec 07:03 CET** | The high/low model, oak bench and sign are open. Walked the link from the school lane to the old south landing without changing either paving end. X127–132/Z333–340.
 
 - **[West Rise Sample Pavilion](Alderbridge.md#west-rise-sample-pavilion)** | **Done, 20 Dec 06:07 CET** | The counters, brick gable, lanterns and backed notice are open off the original footpath. The original lane and neighbors are unchanged. X379–389/Z612–620.
 
