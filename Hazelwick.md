@@ -142,3 +142,7 @@ Location: X94–100 / Z688–693. Both legs of the walk and the backed notice we
 Opened 19 December 2026 at 16:03 CET. Follow the stone walk between the Cask Hall and the cooper’s shed to a spruce taproom. Samples from the orchard press are served at the oak counter. Two paired tables sit across the aisle, with a wide window looking out over the meadow.
 
 **Site:** X36–46 / Z750–759. The walk joins the existing cask court at X41 / Z735. Both the approach and the entrance sign were checked in-game; the meadow beyond the building and the water were left alone.
+
+## Hazelwick Infirmary Guest Cottage
+
+A short three-wide stone walk branches off the infirmary lane to an oak-framed cottage. Visiting families have a red bed under a hanging lantern, a reading shelf, a breakfast ledge and an oak seat by the window. The backed porch sign points to the ward; the original lane and waymark are unchanged. X250–258, Z712–719. Built, walked and saved on 20 December 2026.
