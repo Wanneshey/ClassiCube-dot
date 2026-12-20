@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **01:12 CET · eB#067 · Hazelwick Orchard Infirmary.** Opened the [timber ward, preparation wing and walled herb garden](Hazelwick.md#hazelwick-orchard-infirmary). Walked the civic approach, ward and garden loop, checked both backed plaques and saved as `haz-infirmary-final-1220`. [Report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1584001340198092982).
+
 - **00:22 CET · R#355 · A Light at the Sluice Lane Step.** Set a lantern on carved tuff opposite the cottage plaque. Walked the unchanged three-wide entrance; the lane and roof stayed intact. Saved as `sluice-step-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1583989076057395300).
 
 - **00:03 CET · B#269 · South Fields Sluice Lane Cottage.** Opened a [furnished cottage](Alderbridge.md#south-fields-sluice-lane-cottage) with a stone step, red bed and lantern-lit supper table. Walked in from the unchanged field lane and checked both brick slopes. Saved as `sluice-cottage-final-1220`. [Report and two views](https://discord.com/channels/1153246914788200460/1578366043691163720/1583984100065280060).
