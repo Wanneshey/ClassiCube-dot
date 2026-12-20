@@ -12,7 +12,11 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
-- **07:03 CET · Build · Northwest Bay Tide Gauge Court.** Opened the [teaching court](Alderbridge.md#northwest-bay-tide-gauge-court), with a dry high/low model, oak bench and lantern. Both original paving ends and the turn onto the south landing were checked. Saved as `tidal-court-final-1220`. Report and both original photos queued for Discord.
+- **08:05 CET · Build · South Meadow Seed-Drying House.** Opened the [seed house](Alderbridge.md#south-meadow-seed-drying-house) with paired drying racks, a hanging lantern and a mirrored brick stair roof. Walked both directions from the preserved tuff passage and read the plaque. Saved as `seed-house-final-1220`. Report and both original photos queued for Discord.
+
+- **07:40 CET · Refinement · A Clearer Tide Gauge Plaque.** Turned the existing oak plaque toward the school walk without changing its wording, tide model or three-wide route. Saved as `tidal-plaque-final-0740`. Report and photo queued.
+
+- **07:03 CET · B#274 · Northwest Bay Tide Gauge Court.** Opened the [teaching court](Alderbridge.md#northwest-bay-tide-gauge-court), with a dry high/low model, oak bench and lantern. Both original paving ends and the turn onto the south landing were checked. Saved as `tidal-court-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584089880869478501). Discord notices 07:06:37–07:07:38 CET (1m 2s apart).
 
 - **06:44 CET · R#364 · Clean Eaves at the Sharpening House.** Fitted matching brick slabs directly below both original eave stair rows. The windows, roof above, plaque and walkway were left alone. Saved as `sharpening-eaves-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584084756079976459). Discord notices 06:46:14–06:47:16 CET (1m 2s apart).
 
