@@ -1474,3 +1474,7 @@ Open and saved, 19 Dec 2026. A short tuff walk leaves the field lane beside the 
 ## South Fields Sluice Lane Cottage
 
 Across the dirt lane from the Sluice Garden, a short tuff step leads into an oak-framed, pale-walled cottage. An oak supper table sits under a lantern, and a red bed and crate fill the rear corner. A low boot bench is beside the entrance. The original walking lane remains open. X415–422, Z631–637; built and saved 20 December 2026.
+
+## South Fields Ditchkeeper’s Store
+
+From Sluice Lane, follow the stone walk south of the basin to a timber store with a steep brick roof. Inside, a blue strip on a tuff bench shows the course of the drain. The supply shelves and backed plaque are open to visitors. The original dirt lane, garden and boardwalk are unchanged. X390–398, Z634–642; built, walk-tested and saved 20 December 2026.
