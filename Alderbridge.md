@@ -1,5 +1,9 @@
 # Alderbridge
 
+## Northwest Bay Model Boatyard
+
+Off the school road, a flush tuff walk passes through a timber shelter with both ends open. A cutaway oak keel and three ribs face a low stool ledge and a hanging lantern. The backed notice explains where to look. The original cobbles, shore and railway are untouched. Pavilion X132–141/Z313–319; walked from the road and saved on 20 December 2026.
+
 ## West Rise Wayfarers’ Kitchen
 
 Turn north from the Roadwrights’ Hall’s stone apron, then west along the short tuff walk. The spruce kitchen has a brick warming counter, a lantern-lit pantry and an oak supper table with benches. The three-wide entrance and aisle are clear, and the meadow beyond the north windows is untouched. Plot X272–288 / Z579–595. Walked and saved on 20 December 2026.
