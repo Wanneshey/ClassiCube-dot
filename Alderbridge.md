@@ -1,5 +1,9 @@
 # Alderbridge
 
+## West Rise Wayfarers’ Kitchen
+
+Turn north from the Roadwrights’ Hall’s stone apron, then west along the short tuff walk. The spruce kitchen has a brick warming counter, a lantern-lit pantry and an oak supper table with benches. The three-wide entrance and aisle are clear, and the meadow beyond the north windows is untouched. Plot X272–288 / Z579–595. Walked and saved on 20 December 2026.
+
 ## West Rise Roadwrights’ Hall
 
 The sorting court’s stone apron leads west to a steep brick-roofed hall and a smaller covered receiving bay. Indoors, rough stone, cobble and cut tuff sit side by side on the sample table; the grading bench and two storage racks stay clear of both doors. Two paving swatches are set into the forecourt, and the south exit opens to a short stone landing. Plot X269–295 / Z594–619. Walked both routes and saved on 20 December 2026.
