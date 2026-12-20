@@ -16,6 +16,10 @@ Follow the short dirt spur west from the existing footpath at X411. Oak posts ho
 
 From the Bell Court, take the three-wide stone walk east to the tall brick-gabled inn. There is a key counter, two lantern-lit bedrooms and a common room with window tables and a hearth seat. The lower stable beyond the east door has two stocked bays, with hitch rails and a bench in its court. The south door joins the Carters’ Meal Room’s original stone landing via a separate walk. Both approaches, the stable aisle and three signs were checked. Inn X732–750/Z185–203; stable X751–765/Z178–188. The meadow stays open. Saved 20 December at 05:05 CET.
 
+## East Reach Meadow Weather Post
+
+East of the Walkers’ Rest, a short stone spur from the original cobbles leads beneath an oak-framed brick roof. A glass-topped rain gauge stands across from a low oak notes ledge, with a lantern above the road entrance. The gauge is a display; the center of the porch stays open through to the meadow. Both stair slopes, the backed notice and the through-walk were checked. X803–813/Z678–685, saved 20 December at 12:03 CET.
+
 ## East Reach Meadow Walkers’ Rest
 
 A short stone spur from the original cobblestone road leads into a brick-roofed rest. Beneath the paired windows are oak seats, two lanterns and a boot tray. The center stays open from the road to the grass beyond the north opening. Walked both openings, checked the backed sign, and saved on 20 December at 11:05 CET. X787–797/Z669–678; adjoining paving and meadow were left intact.
