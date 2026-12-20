@@ -12,7 +12,9 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
-- **04:01 CET · Build · East Reach Meadow Gate Gallery.** The [walk-through gallery](Alderbridge.md#east-reach-meadow-gate-gallery) has an inlaid route table, oak bench and two backed plaques. The two entrances line up with the meadow; both doors, roof pairs and existing stone paving were checked. Saved as `meadow-gate-final-1220`.
+- **04:18 CET · Refinement · Lamps at the Meadow Gate.** Added paired hanging lanterns and a backed waymark on the gallery’s meadow entrance, with the three-wide route unchanged. Saved as `meadow-gate-lamps-final-1220`.
+
+- **04:01 CET · B#272 · East Reach Meadow Gate Gallery.** The [walk-through gallery](Alderbridge.md#east-reach-meadow-gate-gallery) has an inlaid route table, oak bench and two backed plaques. The two entrances line up with the meadow; both doors, roof pairs and existing stone paving were checked. Saved as `meadow-gate-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584044612727865464). Discord notices 04:06:43–04:07:45 CET (1m 2s apart).
 
 - **03:23 CET · R#359 · A Seat by the Infirmary Walk.** A two-seat oak bench and flush stone landing are open without narrowing the lane. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584034395222835310).
 
