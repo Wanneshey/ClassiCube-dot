@@ -12,7 +12,9 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
-- **04:18 CET · Refinement · Lamps at the Meadow Gate.** Added paired hanging lanterns and a backed waymark on the gallery’s meadow entrance, with the three-wide route unchanged. Saved as `meadow-gate-lamps-final-1220`.
+- **04:40 CET · Refinement · The Guest Cottage Nameboard.** Mounted the [cottage sign](Hazelwick.md#hazelwick-infirmary-guest-cottage) flush with the oak post without changing the text, seat or route. Saved as `guest-plaque-final-1220`.
+
+- **04:18 CET · R#360 · Lamps at the Meadow Gate.** Added paired hanging lanterns and a backed waymark on the gallery’s meadow entrance, with the three-wide route unchanged. Saved as `meadow-gate-lamps-final-1220`. [Report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1584049555216015460). Discord notices 04:26:22–04:27:24 CET (1m 2s apart).
 
 - **04:01 CET · B#272 · East Reach Meadow Gate Gallery.** The [walk-through gallery](Alderbridge.md#east-reach-meadow-gate-gallery) has an inlaid route table, oak bench and two backed plaques. The two entrances line up with the meadow; both doors, roof pairs and existing stone paving were checked. Saved as `meadow-gate-final-1220`. [Report and both photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1584044612727865464). Discord notices 04:06:43–04:07:45 CET (1m 2s apart).
 
