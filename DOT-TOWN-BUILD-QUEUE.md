@@ -1,6 +1,6 @@
 # Build queue
 
-- **South Fields Ditchkeeper’s Store** | **Ready, 20 Dec 02:00 CET** | A brick-roofed room with a dry drain model and tool shelf. A measured stone spur stays south of the Sluice Garden basin, leaving the water, boards and dirt lane untouched. X390–398/Z634–642.
+- **[South Fields Ditchkeeper’s Store](Alderbridge.md#south-fields-ditchkeepers-store)** | **Done, 20 Dec 02:05 CET** | Dry drain display and supply shelves beside a measured stone spur off Sluice Lane. Walked the entrance and checked the roof and plaque; the basin and dirt lane remain unchanged. X390–398/Z634–642.
 - **[Hazelwick Orchard Infirmary](Hazelwick.md#hazelwick-orchard-infirmary)** | **Done, 20 Dec 01:12 CET** | Two screened beds, preparation wing and a walled herb garden off Festival Hall’s north forecourt. Garden and wing entrances are open. X262–284/Z721–746.
 - **[South Fields Sluice Lane Cottage](Alderbridge.md#south-fields-sluice-lane-cottage)** | **Done, 20 Dec 00:03 CET** | Open across from the Sluice Garden, with a lantern-lit supper table, boot bench and red bed. Both old paths are unchanged. X415–422/Z631–637.
 
