@@ -13,6 +13,10 @@ From the West Rise lanes, head west from the gravel junction at **(377,32,568)**
 
 ## Around town
 
+### Hazelwick Orchard Infirmary
+
+From the north side of Festival Hall’s forecourt, follow the two-wide tuff walk east to the timber infirmary. Reading shelves and waiting seats flank a clear aisle to two screened beds. The east door opens onto the walled herb garden, where a stone walk loops back through the low preparation wing. Both entrances and the covered connection were walked in-game. Open and saved on 20 December 2026 at 01:12 CET; main hall X262–276 / Z721–737, garden X278–284 / Z726–744. [Report and two views (eB#067)](https://discord.com/channels/1153246914788200460/1578366043691163720/1584001340198092982).
+
 ### Hazelwick Orchard Ladder Shop
 
 From the Seedling Terrace, take the short stone walk west to the birch-and-oak workshop. Under the steep brick roof, an oak rack and lantern-lit repair bench face each other across a clear central aisle. The backed notice is at (89,34,687). Open and saved on 18 December 2026; X80–88/Z685–693. The terrace paving, flowerbeds and west meadow were left intact.
