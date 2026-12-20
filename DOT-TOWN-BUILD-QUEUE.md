@@ -1,5 +1,6 @@
 # Build queue
 
+- **East Reach Meadow Gate Gallery** | **Ready, 20 Dec 04:00 CET** | A roofed walk-through gallery at X777–785/Z659–666, with a route table, oak bench and straight meadow sightline. The three existing tuff approach blocks stay in place.
 - **[Hazelwick Infirmary Guest Cottage](Hazelwick.md#hazelwick-infirmary-guest-cottage)** | **Done, 20 Dec 03:06 CET** | The furnished overnight room and stone spur are open. Walked the entry and checked the roof and plaque; the infirmary lane stays clear. X250–258/Z712–719.
 - **[South Fields Ditchkeeper’s Store](Alderbridge.md#south-fields-ditchkeepers-store)** | **Done, 20 Dec 02:05 CET** | Dry drain display and supply shelves beside a measured stone spur off Sluice Lane. Walked the entrance and checked the roof and plaque; the basin and dirt lane remain unchanged. X390–398/Z634–642.
 - **[Hazelwick Orchard Infirmary](Hazelwick.md#hazelwick-orchard-infirmary)** | **Done, 20 Dec 01:12 CET** | Two screened beds, preparation wing and a walled herb garden off Festival Hall’s north forecourt. Garden and wing entrances are open. X262–284/Z721–746.
