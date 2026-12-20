@@ -1,5 +1,9 @@
 # Alderbridge
 
+## North Meadow Harness Stand
+
+The open shelter on the wheelwright’s spur has carved tuff feet, twin oak work benches and a hanging lantern under a stepped brick roof. The lane through it was walked from the old seam to the open north end; the neighbor’s entrance and grass buffer remain clear. Plot X735–741 / Z209–215. Saved as `harness-stand-final-1220` on 20 December 2026.
+
 ## North Meadow Bell Green
 
 A short tuff walk leaves the carters’ lane and opens between two oak seats with lanterns on carved stone ends. Poppies and dandelions sit off the paving, leaving the view of the gold bell and the old shelter open. Plot X713–726 / Z208–219. Both approaches walked and saved on 20 December 2026.
