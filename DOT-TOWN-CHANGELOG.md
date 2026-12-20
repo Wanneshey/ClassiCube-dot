@@ -12,6 +12,8 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 # 20 December 2026
 
+- **15:10 CET · B#280 · North Meadow Wheelwright’s Shop.** A tuff cart spur connects the existing lane to the oak shop, with a north hub bench, south wheel jig and glazed rear wall. Walked both work areas and kept the meadow and through lane unchanged. Saved as `north-wheel-final-1220`. [Report and two photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584212415158030409). Discord notices 15:13:31–15:14:33 CET (about 1m 2s apart).
+
 - **14:47 CET · R#374 · A Logbook Stand at Tide Gauge Court.** Added a backed tide log on an oak stand and a flush stone apron. The old gauge, bench, lantern and main walk are unchanged; the approach was walk-tested. Saved as `tide-logbook-final-1220`. [Report and photograph](https://discord.com/channels/1153246914788200460/1578366043691163720/1584206043700007024). Discord notices 14:48:12–14:49:14 CET (about 1m 2s apart).
 
 - **14:23 CET · R#373 · Birch Gables for the Basket Yard.** Added matching birch panels and oak posts beneath both brick gables of the [Basket Weavers’ Yard](Alderbridge.md#south-meadow-basket-weavers-yard). The original stair and slab courses were unchanged, and the walk was checked from end to end. Saved as `basket-gables-final-1220`. [Report and both photographs](https://discord.com/channels/1153246914788200460/1578366043691163720/1584200649665421323). Discord notices 14:26:45–14:27:48 CET (about 1m 2s apart).
