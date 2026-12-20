@@ -1,6 +1,6 @@
 # Build queue
 
-- **West Rise Stone Sorting Court** | **Ready, 20 Dec 20:00 CET** | Covered sorting benches and two sample bays off the Survey Hall’s south walk, with the original gravel lane unchanged. Surveyed X295–309/Z601–611.
+- **[West Rise Stone Sorting Court](Alderbridge.md#west-rise-stone-sorting-court)** | **Done, 20 Dec 20:04 CET** | Open sorting benches, cobble and tuff bays, and clear passage off the Survey Hall’s south walk. Original tuff seam and gravel lane unchanged. X295–308/Z601–611.
 
 - **[North Meadow Harness Stand](Alderbridge.md#north-meadow-harness-stand)** | **Done, 20 Dec 19:06 CET** | The twin oak benches and lantern are under a stepped brick roof. Walked the unchanged spur and kept the neighbor’s grass approach clear. X735–741/Z209–215.
 
