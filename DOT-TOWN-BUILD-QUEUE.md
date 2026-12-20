@@ -1,5 +1,7 @@
 # Build queue
 
+- **South Meadow Growers’ Exchange** | **Ready, 20 Dec 09:00 CET** | Brick-roofed weighing and seed exchange hall with a south demonstration court. The north tuff lane and Seed-Drying House landing were measured and walked. Keep the surrounding meadow open. X458–473/Z697–718.
+
 - **[South Meadow Seed-Drying House](Alderbridge.md#south-meadow-seed-drying-house)** | **Done, 20 Dec 08:05 CET** | Two drying racks, a lantern and a mirrored brick stair roof sit just off the original tuff walk. Walked the entry and checked the plaque. The meadow and adjoining buildings stay open.
 
 - **[Northwest Bay Tide Gauge Court](Alderbridge.md#northwest-bay-tide-gauge-court)** | **Done, 20 Dec 07:03 CET** | The high/low model, oak bench and sign are open. Walked the link from the school lane to the old south landing without changing either paving end. X127–132/Z333–340.
