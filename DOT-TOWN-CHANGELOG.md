@@ -10,6 +10,24 @@ Dot Town changes, newest first. Times are Belgian local time and show when the c
 
 [Alderbridge town notebook](Alderbridge.md)
 
+# 21 December 2026
+
+## 02:04 CET · B#287 · West Rise Millstone Court
+
+A stone board set into the ground has three rings and 24 red clay playing points. A plaque explains the mill, and an oak-slat shelter shades the waiting bench. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1586707992739450930).
+
+## 01:32 CET · eB#073 · Northwest Bay Sail and Rigging Hall
+
+The cobbled road through the railway arch leads to two open approaches. A tall brick gable shelters a lamp-lit cutting table and folded canvas; a side door opens to the lower rigging shed. The existing road and tracks were left in place. [Discord report and photo](https://discord.com/channels/1153246914788200460/1578366043691163720/1586706225473650832).
+
+### 01:32 CET · eR#045 · Sail and Rigging Hall continuation
+
+Canvas samples, reels and supply crates mark the cutting room and rigging yard; the public walk through the court was kept clear. [Discord continuation and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1586705960255234139).
+
+## 00:04 CET · North Meadow Mile Porch
+
+A brick gable shelters the through-walk from Bell Green, with three waymarks, a bench and a lantern. [Discord report and photos](https://discord.com/channels/1153246914788200460/1578366043691163720/1586704666727551066). The Discord post also used B#286; it is separate from the Model Boatyard below.
+
 # 20 December 2026
 
 ## 23:03 CET · B#286 · Northwest Bay Model Boatyard
